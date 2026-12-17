@@ -1,0 +1,668 @@
+[
+  {
+    "id": "0x00043",
+    "offset": 67,
+    "type": "title",
+    "original": "College�EFamily",
+    "translation": "Faculdade - Família"
+  },
+  {
+    "id": "0x00075",
+    "offset": 117,
+    "type": "dialogue",
+    "original": "Dad, Mom, and I decide to visit Kana today.",
+    "translation": "Meu pai, minha mãe e eu decidimos visitar a Kana hoje.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x000fe",
+    "offset": 254,
+    "type": "dialogue",
+    "original": "We want Kana to have some memories as a member of the family.",
+    "translation": "Queremos que a Kana tenha algumas lembranças como parte da família.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00191",
+    "offset": 401,
+    "type": "dialogue",
+    "original": "I run into Yumi on our way to the hospital.",
+    "translation": "Encontro a Yumi no caminho para o hospital.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0025a",
+    "offset": 602,
+    "type": "dialogue",
+    "original": "Yumi:\"Hey, Taka.\"",
+    "translation": "Yumi:\"Oi, Taka.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5501"
+  },
+  {
+    "id": "0x0029d",
+    "offset": 669,
+    "type": "dialogue",
+    "original": "Taka:\"Uh...\"",
+    "translation": "Taka:\"É...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x002e8",
+    "offset": 744,
+    "type": "dialogue",
+    "original": "Oh, not now.",
+    "translation": "Ah, agora não.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00333",
+    "offset": 819,
+    "type": "dialogue",
+    "original": "Yumi:\"Family trip, huh?\"",
+    "translation": "Yumi:\"Passeio em família, é?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5502"
+  },
+  {
+    "id": "0x00384",
+    "offset": 900,
+    "type": "dialogue",
+    "original": "Taka:\"Sort of...\"",
+    "translation": "Taka:\"Mais ou menos...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x003be",
+    "offset": 958,
+    "type": "dialogue",
+    "original": "Dad:\"And who is this young lady?\"",
+    "translation": "Pai:\"E quem é essa jovem?\"",
+    "speaker_box": "0b000000",
+    "voice": "Etc5298"
+  },
+  {
+    "id": "0x0043c",
+    "offset": 1084,
+    "type": "dialogue",
+    "original": "Dad asks me.",
+    "translation": "Meu pai me pergunta.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0046c",
+    "offset": 1132,
+    "type": "dialogue",
+    "original": "Yumi introduces herself before I can say a word. She sounds like she's prepared for this ahead of time.",
+    "translation": "A Yumi se apresenta antes que eu consiga dizer uma palavra. Parece até que ela ensaiou isso antes.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x005aa",
+    "offset": 1450,
+    "type": "dialogue",
+    "original": "Yumi:\"Hi, my name is Yumi Kashima. Taka and I have a clean and honest relationship.\"",
+    "translation": "Yumi:\"Oi, meu nome é Yumi Kashima. O Taka e eu temos um relacionamento limpo e honesto.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5503"
+  },
+  {
+    "id": "0x0068f",
+    "offset": 1679,
+    "type": "dialogue",
+    "original": "My parents are amazed.",
+    "translation": "Meus pais ficam surpresos.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00740",
+    "offset": 1856,
+    "type": "dialogue",
+    "original": "Mom:\"Today's girls are pretty daring. You remember our time?\"",
+    "translation": "Mãe:\"As garotas de hoje em dia são bem ousadas. Você se lembra do nosso tempo?\"",
+    "speaker_box": "0b000000",
+    "voice": "Etc5299"
+  },
+  {
+    "id": "0x007dc",
+    "offset": 2012,
+    "type": "dialogue",
+    "original": "Dad:\"Yup. It was quite a big fuss when we tried to tell our parents.\"",
+    "translation": "Pai:\"Aham. Foi o maior alvoroço quando tentamos contar para os nossos pais.\"",
+    "speaker_box": "0b000000",
+    "voice": "Etc5300"
+  },
+  {
+    "id": "0x008a3",
+    "offset": 2211,
+    "type": "dialogue",
+    "original": "My parents' reactions aren't that bad, I guess.",
+    "translation": "A reação dos meus pais até que não é tão ruim, eu acho.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00919",
+    "offset": 2329,
+    "type": "dialogue",
+    "original": "I was expecting more tension.",
+    "translation": "Eu esperava mais tensão.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0096b",
+    "offset": 2411,
+    "type": "dialogue",
+    "original": "Looks like I worried too much.",
+    "translation": "Parece que eu me preocupei demais.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00a16",
+    "offset": 2582,
+    "type": "dialogue",
+    "original": "Yumi:\"How long did you know each other before you finally got married?\"",
+    "translation": "Yumi:\"Por quanto tempo vocês se conheciam antes de finalmente se casarem?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5504"
+  },
+  {
+    "id": "0x00ae1",
+    "offset": 2785,
+    "type": "dialogue",
+    "original": "Yumi is already becoming a member of our family.",
+    "translation": "A Yumi já está virando membro da nossa família.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00b59",
+    "offset": 2905,
+    "type": "dialogue",
+    "original": "What a girl.",
+    "translation": "Que garota.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00ba4",
+    "offset": 2980,
+    "type": "dialogue",
+    "original": "Dad:\"Quite a while, Yumi.\"",
+    "translation": "Pai:\"Por bastante tempo, Yumi.\"",
+    "speaker_box": "0b000000",
+    "voice": "Etc5301"
+  },
+  {
+    "id": "0x00bf9",
+    "offset": 3065,
+    "type": "dialogue",
+    "original": "Mom:\"We got engaged after I had Taka. Can you imagine the reactions we got?\"",
+    "translation": "Mãe:\"Nós ficamos noivos depois que eu tive o Taka. Dá para imaginar a reação que recebemos?\"",
+    "speaker_box": "0b000000",
+    "voice": "Etc5302"
+  },
+  {
+    "id": "0x00cce",
+    "offset": 3278,
+    "type": "dialogue",
+    "original": "Mother's acting like a good mother-in-law.",
+    "translation": "Minha mãe está agindo como uma boa sogra.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00d3a",
+    "offset": 3386,
+    "type": "dialogue",
+    "original": "I think Mother likes Yumi.",
+    "translation": "Acho que minha mãe gostou da Yumi.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00da1",
+    "offset": 3489,
+    "type": "dialogue",
+    "original": "Mom:\"You said it's an honest relationship. That's good and you have to keep it that way.\"",
+    "translation": "Mãe:\"Você disse que é um relacionamento honesto. Isso é bom e vocês têm que manter assim.\"",
+    "speaker_box": "0b000000",
+    "voice": "Etc5303"
+  },
+  {
+    "id": "0x00eb1",
+    "offset": 3761,
+    "type": "dialogue",
+    "original": "Yumi:\"But of course. Right, Taka?\"",
+    "translation": "Yumi:\"Mas é claro. Não é, Taka?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5505"
+  },
+  {
+    "id": "0x00f16",
+    "offset": 3862,
+    "type": "dialogue",
+    "original": "Taka:\"Huh? Uh, right...\"",
+    "translation": "Taka:\"Hã? É, sim...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00f79",
+    "offset": 3961,
+    "type": "dialogue",
+    "original": "I stutter in surprise. Father doesn't miss it.",
+    "translation": "Gaguejo de surpresa. Meu pai não deixa passar.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00fed",
+    "offset": 4077,
+    "type": "dialogue",
+    "original": "...He's not as dumb as he pretends to be.",
+    "translation": "...Ele não é tão bobo quanto finge ser.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01072",
+    "offset": 4210,
+    "type": "dialogue",
+    "original": "Mom:\"Yes, that's right.\"",
+    "translation": "Mãe:\"Sim, isso mesmo.\"",
+    "speaker_box": "0b000000",
+    "voice": "Etc5304"
+  },
+  {
+    "id": "0x010de",
+    "offset": 4318,
+    "type": "dialogue",
+    "original": "Mother doesn't have a clue.",
+    "translation": "Minha mãe não faz ideia de nada.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01147",
+    "offset": 4423,
+    "type": "dialogue",
+    "original": "Dad:\"Anyway, the future happiness of our family is secured.\"",
+    "translation": "Pai:\"De qualquer forma, a felicidade futura da nossa família está garantida.\"",
+    "speaker_box": "0b000000",
+    "voice": "Etc5305"
+  },
+  {
+    "id": "0x011fc",
+    "offset": 4604,
+    "type": "dialogue",
+    "original": "Father seems amused.",
+    "translation": "Meu pai parece se divertir.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0123c",
+    "offset": 4668,
+    "type": "dialogue",
+    "original": "Secured? I don't think so.",
+    "translation": "Garantida? Acho que não.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x012a3",
+    "offset": 4771,
+    "type": "dialogue",
+    "original": "Future happiness?",
+    "translation": "Felicidade futura?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x012f8",
+    "offset": 4856,
+    "type": "dialogue",
+    "original": "How can he think about the future of our family at a time like this?",
+    "translation": "Como ele consegue pensar no futuro da nossa família em uma hora dessas?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01399",
+    "offset": 5017,
+    "type": "dialogue",
+    "original": "While...Kana is dying.",
+    "translation": "Enquanto... a Kana está morrendo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x013f8",
+    "offset": 5112,
+    "type": "dialogue",
+    "original": "Taka:\"Yumi, sorry to interrupt you, but we're going to visit Kana at the hospital.\"",
+    "translation": "Taka:\"Yumi, desculpa te interromper, mas nós estamos indo visitar a Kana no hospital.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x014b7",
+    "offset": 5303,
+    "type": "dialogue",
+    "original": "Yumi:\"Your sister?\"",
+    "translation": "Yumi:\"Sua irmã?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5506"
+  },
+  {
+    "id": "0x014fe",
+    "offset": 5374,
+    "type": "dialogue",
+    "original": "Taka:\"Yes, so please...\"",
+    "translation": "Taka:\"Sim, então por favor...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01546",
+    "offset": 5446,
+    "type": "dialogue",
+    "original": "Yumi:\"May I join you?\"",
+    "translation": "Yumi:\"Posso ir junto?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5507"
+  },
+  {
+    "id": "0x01593",
+    "offset": 5523,
+    "type": "dialogue",
+    "original": "Taka:\"What?\"",
+    "translation": "Taka:\"Quê?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x015c3",
+    "offset": 5571,
+    "type": "dialogue",
+    "original": "Yumi:\"Yes, I think it's good for your sister. The more, the merrier.\"",
+    "translation": "Yumi:\"Sim, acho que faz bem para a sua irmã. Quanto mais gente, melhor.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5508"
+  },
+  {
+    "id": "0x0166f",
+    "offset": 5743,
+    "type": "dialogue",
+    "original": "Mom:\"That's a good idea. Don't you think so?\"",
+    "translation": "Mãe:\"É uma boa ideia. Você não acha?\"",
+    "speaker_box": "0b000000",
+    "voice": "Etc5306"
+  },
+  {
+    "id": "0x01705",
+    "offset": 5893,
+    "type": "dialogue",
+    "original": "Mother agrees to the damn idea.",
+    "translation": "Minha mãe concorda com essa maldita ideia.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01776",
+    "offset": 6006,
+    "type": "dialogue",
+    "original": "Dad:\"Sounds good to me.\"",
+    "translation": "Pai:\"Por mim tudo bem.\"",
+    "speaker_box": "0b000000",
+    "voice": "Etc5307"
+  },
+  {
+    "id": "0x017c7",
+    "offset": 6087,
+    "type": "dialogue",
+    "original": "Taka:\"......\"",
+    "translation": "Taka:\"......\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x017fe",
+    "offset": 6142,
+    "type": "dialogue",
+    "original": "Yumi gives me a wink as I stand there stunned.",
+    "translation": "A Yumi dá uma piscadela para mim enquanto eu fico ali parado, atônito.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x018df",
+    "offset": 6367,
+    "type": "dialogue",
+    "original": "Dad:\"Mother and I will go see the doctor first. You two go to Kana's room.\"",
+    "translation": "Pai:\"Sua mãe e eu vamos falar com o médico primeiro. Vocês dois vão para o quarto da Kana.\"",
+    "speaker_box": "0b000000",
+    "voice": "Etc5308"
+  },
+  {
+    "id": "0x019b2",
+    "offset": 6578,
+    "type": "dialogue",
+    "original": "They head to the doctor's office.",
+    "translation": "Eles vão em direção à sala do médico.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01a0c",
+    "offset": 6668,
+    "type": "dialogue",
+    "original": "Yumi and I go to the room.",
+    "translation": "A Yumi e eu vamos para o quarto.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01a58",
+    "offset": 6744,
+    "type": "dialogue",
+    "original": "I really don't want Kana to see Yumi.",
+    "translation": "Eu realmente não quero que a Kana veja a Yumi.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01b11",
+    "offset": 6929,
+    "type": "dialogue",
+    "original": "Taka:\"How did you manage to act like that?\"",
+    "translation": "Taka:\"Como você conseguiu atuar daquele jeito?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01b7f",
+    "offset": 7039,
+    "type": "dialogue",
+    "original": "Yumi:\"Maybe I'm a natural at acting.\"",
+    "translation": "Yumi:\"Talvez eu tenha talento natural para atuar.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5509"
+  },
+  {
+    "id": "0x01bea",
+    "offset": 7146,
+    "type": "dialogue",
+    "original": "Taka:\"...You practiced, didn't you?\"",
+    "translation": "Taka:\"...Você praticou, não praticou?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01c86",
+    "offset": 7302,
+    "type": "dialogue",
+    "original": "Yumi:\"Correct.\"",
+    "translation": "Yumi:\"Acertou.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5510"
+  },
+  {
+    "id": "0x01cc5",
+    "offset": 7365,
+    "type": "dialogue",
+    "original": "Taka:\"......\"",
+    "translation": "Taka:\"......\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01d12",
+    "offset": 7442,
+    "type": "dialogue",
+    "original": "We finally get to the room.",
+    "translation": "Finalmente chegamos ao quarto.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01d7b",
+    "offset": 7547,
+    "type": "dialogue",
+    "original": "Taka:\"...Are you sure you want to come in?\"",
+    "translation": "Taka:\"...Tem certeza de que quer entrar?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01e25",
+    "offset": 7717,
+    "type": "dialogue",
+    "original": "Yumi:\"You brought me here.\"",
+    "translation": "Yumi:\"Você me trouxe até aqui.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5511"
+  },
+  {
+    "id": "0x01e7c",
+    "offset": 7804,
+    "type": "dialogue",
+    "original": "Taka:\"No, I didn't.\"",
+    "translation": "Taka:\"Não, eu não trouxe.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01ebc",
+    "offset": 7868,
+    "type": "dialogue",
+    "original": "Yumi:\"Is this the way to treat your girlfriend?\"",
+    "translation": "Yumi:\"É assim que você trata a sua namorada?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5512"
+  },
+  {
+    "id": "0x01f3d",
+    "offset": 7997,
+    "type": "dialogue",
+    "original": "Taka:\"...We need to talk.\"",
+    "translation": "Taka:\"...Nós precisamos conversar.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01f89",
+    "offset": 8073,
+    "type": "dialogue",
+    "original": "Yumi:\"Oh?\"",
+    "translation": "Yumi:\"Ah, é?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5513"
+  },
+  {
+    "id": "0x01fd9",
+    "offset": 8153,
+    "type": "dialogue",
+    "original": "Taka:\"Kana has a bit of a 'brother complex.' She's pretty hooked on me, so please don't call yourself my girlfriend in front of her.\"",
+    "translation": "Taka:\"A Kana tem um pouco de 'complexo de irmão'. Ela é bem apegada a mim, então por favor não diga que é minha namorada na frente dela.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x020fc",
+    "offset": 8444,
+    "type": "dialogue",
+    "original": "Yumi:\"Then how do I introduce myself to her?\"",
+    "translation": "Yumi:\"Então como eu me apresento para ela?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5514"
+  },
+  {
+    "id": "0x02177",
+    "offset": 8567,
+    "type": "dialogue",
+    "original": "Taka:\"One of my college friends.\"",
+    "translation": "Taka:\"Como uma amiga minha da faculdade.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0220d",
+    "offset": 8717,
+    "type": "dialogue",
+    "original": "Yumi:\"Oh, come on!\"",
+    "translation": "Yumi:\"Ah, qual é!\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5515"
+  },
+  {
+    "id": "0x02254",
+    "offset": 8788,
+    "type": "dialogue",
+    "original": "Taka:\"Please.\"",
+    "translation": "Taka:\"Por favor.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x022a3",
+    "offset": 8867,
+    "type": "dialogue",
+    "original": "Yumi reluctantly agrees to my strongly-worded request.",
+    "translation": "A Yumi concorda a contragosto com o meu pedido firme.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02342",
+    "offset": 9026,
+    "type": "dialogue",
+    "original": "Yumi:\"...OK. But only this time, got it?\"",
+    "translation": "Yumi:\"...Tudo bem. Mas só dessa vez, entendeu?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5516"
+  },
+  {
+    "id": "0x023b5",
+    "offset": 9141,
+    "type": "dialogue",
+    "original": "Taka:\"Yes, your highness.\"",
+    "translation": "Taka:\"Sim, majestade.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0243d",
+    "offset": 9277,
+    "type": "dialogue",
+    "original": "Yumi:\"And will you do it with me later? As payment.\"",
+    "translation": "Yumi:\"E você vai fazer aquilo comigo depois? Como pagamento.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5517"
+  },
+  {
+    "id": "0x024c6",
+    "offset": 9414,
+    "type": "dialogue",
+    "original": "Taka:\"You have a one-track mind.\"",
+    "translation": "Taka:\"Você só pensa em uma coisa.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02555",
+    "offset": 9557,
+    "type": "dialogue",
+    "original": "Kana must hear our voices.",
+    "translation": "A Kana deve ter ouvido as nossas vozes.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x025a1",
+    "offset": 9633,
+    "type": "dialogue",
+    "original": "I hear her moving inside the room.",
+    "translation": "Ouço ela se mexendo dentro do quarto.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x025fd",
+    "offset": 9725,
+    "type": "dialogue",
+    "original": "Her footsteps echo inside the room.",
+    "translation": "Os passos dela ecoam lá dentro.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0a1c9",
+    "offset": 41417,
+    "type": "dialogue",
+    "original": "GDL ERROR. ABORT THIS PROCESS.",
+    "translation": "ERRO DE GDL. ABORTANDO ESTE PROCESSO."
+  }
+]

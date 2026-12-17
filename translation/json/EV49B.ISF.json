@@ -1,0 +1,1527 @@
+[
+  {
+    "id": "0x00047",
+    "offset": 71,
+    "type": "title",
+    "original": "College�EKana's Unexpected Return",
+    "translation": "Faculdade - Retorno de Kana"
+  },
+  {
+    "id": "0x0008b",
+    "offset": 139,
+    "type": "dialogue",
+    "original": "I decide to work part time at a moving company.",
+    "translation": "Decido fazer um bico em uma empresa de mudanças.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0011c",
+    "offset": 284,
+    "type": "dialogue",
+    "original": "Even though I'm taking a break from school, Kana would be worried if I visited her too frequently.",
+    "translation": "Mesmo dando um tempo da faculdade, a Kana ficaria preocupada se eu a visitasse com muita frequência.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x001f9",
+    "offset": 505,
+    "type": "dialogue",
+    "original": "I don't feel like playing around.",
+    "translation": "Não estou com vontade de ficar à toa.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00253",
+    "offset": 595,
+    "type": "dialogue",
+    "original": "The reason I'm working is because it pays well, and I'll have money for Kana if it's ever needed.",
+    "translation": "O motivo de eu estar trabalhando é porque paga bem, e assim terei dinheiro para a Kana caso seja necessário.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00349",
+    "offset": 841,
+    "type": "dialogue",
+    "original": "The job doesn't require that much strength, and I'm able to do it well enough.",
+    "translation": "O trabalho não exige tanta força, e consigo dar conta dele muito bem.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x003fe",
+    "offset": 1022,
+    "type": "dialogue",
+    "original": "My job won't be too hard.",
+    "translation": "Meu trabalho não vai ser tão pesado.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00463",
+    "offset": 1123,
+    "type": "dialogue",
+    "original": "My first assignment is a five-story apartment.",
+    "translation": "Meu primeiro serviço é em um prédio de cinco andares.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x004f2",
+    "offset": 1266,
+    "type": "dialogue",
+    "original": "With no elevator.",
+    "translation": "Sem elevador.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00547",
+    "offset": 1351,
+    "type": "dialogue",
+    "original": "As we get to the apartment, the customer already has boxes piled up waiting for us to move.",
+    "translation": "Quando chegamos ao apartamento, o cliente já tem caixas empilhadas esperando para carregarmos.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00616",
+    "offset": 1558,
+    "type": "dialogue",
+    "original": "There're so many boxes. It reminds me of the block-piling game that used to be popular at the arcade.",
+    "translation": "Tem tantas caixas. Isso me lembra aquele jogo de empilhar blocos que fazia sucesso nos fliperamas.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00714",
+    "offset": 1812,
+    "type": "dialogue",
+    "original": "There are only 4 of us to get all of this moved.",
+    "translation": "Somos só 4 para carregar tudo isso.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0078c",
+    "offset": 1932,
+    "type": "dialogue",
+    "original": "We still have the fridge, the television and other big stuff left.",
+    "translation": "Ainda temos a geladeira, a televisão e outras coisas grandes para levar.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00844",
+    "offset": 2116,
+    "type": "dialogue",
+    "original": "The work is a lot harder than I thought it would be.",
+    "translation": "O trabalho é bem mais pesado do que eu pensava que seria.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x008df",
+    "offset": 2271,
+    "type": "dialogue",
+    "original": "We have trouble moving some of the big items down the stairs, and we eventually pull it down with a rope.",
+    "translation": "Temos dificuldade para descer alguns dos itens grandes pelas escadas e acabamos descendo tudo com uma corda.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x009e5",
+    "offset": 2533,
+    "type": "dialogue",
+    "original": "We started early in the morning and finish at 2:00p.m.",
+    "translation": "Começamos bem cedo de manhã e terminamos às 14h.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00a69",
+    "offset": 2665,
+    "type": "dialogue",
+    "original": "After packing, we take the load to the customer's new house, carry all the stuff inside, and finish around 4:00p.m. (We're lucky: it's on the first floor.)",
+    "translation": "Depois de empacotar tudo, levamos a carga para a casa nova do cliente, colocamos tudo lá dentro e terminamos por volta das 16h. (Demos sorte: fica no primeiro andar.)",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00bd3",
+    "offset": 3027,
+    "type": "dialogue",
+    "original": "This is hard work, but one of my co-workers tells me that cases like this rarely happen. Believing him, I go back to work the next day.",
+    "translation": "É um trabalho pesado, mas um dos meus colegas me diz que casos assim raramente acontecem. Acreditando nele, volto ao trabalho no dia seguinte.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00cfa",
+    "offset": 3322,
+    "type": "dialogue",
+    "original": "Around the fifth day, I start to get used to the work and my work gets easier.",
+    "translation": "Por volta do quinto dia, começo a me acostumar com o serviço e o trabalho fica mais fácil.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00dca",
+    "offset": 3530,
+    "type": "dialogue",
+    "original": "Kana:\"What you couldn't do yesterday can be accomplished today.\"",
+    "translation": "Kana:\"O que você não conseguia fazer ontem pode ser alcançado hoje.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2131"
+  },
+  {
+    "id": "0x00e87",
+    "offset": 3719,
+    "type": "dialogue",
+    "original": "I can understand what she meant now.",
+    "translation": "Agora consigo entender o que ela queria dizer.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00f54",
+    "offset": 3924,
+    "type": "dialogue",
+    "original": "Work is over for the day and I leave for home.",
+    "translation": "O expediente acaba por hoje e vou para casa.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00fc8",
+    "offset": 4040,
+    "type": "dialogue",
+    "original": "When I arrive at home, I turn on the TV and open up a can of beer.",
+    "translation": "Quando chego em casa, ligo a TV e abro uma lata de cerveja.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01065",
+    "offset": 4197,
+    "type": "dialogue",
+    "original": "Beer tastes good after you've worked hard.",
+    "translation": "Cerveja tem um gosto ótimo depois que você trabalha duro.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01132",
+    "offset": 4402,
+    "type": "dialogue",
+    "original": "Taka:\"Yes!?\"",
+    "translation": "Taka:\"Pois não!?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x011d3",
+    "offset": 4563,
+    "type": "dialogue",
+    "original": "I open the door, and it's Kana.",
+    "translation": "Abro a porta e é a Kana.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01244",
+    "offset": 4676,
+    "type": "dialogue",
+    "original": "Kana:\"I'm back.\"",
+    "translation": "Kana:\"Voltei.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2132"
+  },
+  {
+    "id": "0x01285",
+    "offset": 4741,
+    "type": "dialogue",
+    "original": "Taka:\"......\"",
+    "translation": "Taka:\"......\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x012d2",
+    "offset": 4818,
+    "type": "dialogue",
+    "original": "At first, I thought I was seeing things.",
+    "translation": "No começo, achei que estava tendo alucinações.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0133a",
+    "offset": 4922,
+    "type": "dialogue",
+    "original": "Kana is standing in front of me with a smile.",
+    "translation": "A Kana está parada na minha frente com um sorriso.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x013ac",
+    "offset": 5036,
+    "type": "dialogue",
+    "original": "Not understanding what's going on, I stand there for a few seconds.",
+    "translation": "Sem entender o que está acontecendo, fico ali parado por alguns segundos.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01466",
+    "offset": 5222,
+    "type": "dialogue",
+    "original": "Taka:\"Kana?\"",
+    "translation": "Taka:\"Kana?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01496",
+    "offset": 5270,
+    "type": "dialogue",
+    "original": "Kana:\"I have some luggage...\"",
+    "translation": "Kana:\"Eu trouxe algumas coisas...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2133"
+  },
+  {
+    "id": "0x01538",
+    "offset": 5432,
+    "type": "dialogue",
+    "original": "I look behind her and see a taxi waiting.",
+    "translation": "Olho atrás dela e vejo um táxi esperando.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x015a2",
+    "offset": 5538,
+    "type": "dialogue",
+    "original": "She must have some stuff in the back.",
+    "translation": "Ela deve ter algumas coisas no banco de trás.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0165b",
+    "offset": 5723,
+    "type": "dialogue",
+    "original": "Kana:\"I can't carry it all by myself...\"",
+    "translation": "Kana:\"Não consigo carregar tudo sozinha...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2134"
+  },
+  {
+    "id": "0x016cc",
+    "offset": 5836,
+    "type": "dialogue",
+    "original": "Taka:\"Alright.\"",
+    "translation": "Taka:\"Tudo bem.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01702",
+    "offset": 5890,
+    "type": "dialogue",
+    "original": "Kana:\"I have to pay for the taxi too...\"",
+    "translation": "Kana:\"Também preciso pagar o táxi...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2135"
+  },
+  {
+    "id": "0x01773",
+    "offset": 6003,
+    "type": "dialogue",
+    "original": "Taka:\"I know.\"",
+    "translation": "Taka:\"Eu sei.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x017ee",
+    "offset": 6126,
+    "type": "dialogue",
+    "original": "I go to my room to get some money.",
+    "translation": "Vou ao meu quarto pegar um pouco de dinheiro.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01876",
+    "offset": 6262,
+    "type": "dialogue",
+    "original": "I take the two boxes from the taxi.",
+    "translation": "Pego as duas caixas do táxi.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x018d4",
+    "offset": 6356,
+    "type": "dialogue",
+    "original": "From the weight, I can tell they are books.",
+    "translation": "Pelo peso, dá para perceber que são livros.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0195d",
+    "offset": 6493,
+    "type": "dialogue",
+    "original": "After the taxi leaves, I ask Kana,",
+    "translation": "Depois que o táxi vai embora, pergunto para a Kana:",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01a10",
+    "offset": 6672,
+    "type": "dialogue",
+    "original": "Taka:\"What's up with the hospital?\"",
+    "translation": "Taka:\"O que houve com o hospital?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01a6e",
+    "offset": 6766,
+    "type": "dialogue",
+    "original": "Kana:\"They let me out.\"",
+    "translation": "Kana:\"Eles me deixaram sair.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2136"
+  },
+  {
+    "id": "0x01abd",
+    "offset": 6845,
+    "type": "dialogue",
+    "original": "Taka:\"Let you out?\"",
+    "translation": "Taka:\"Deixaram você sair?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01afb",
+    "offset": 6907,
+    "type": "dialogue",
+    "original": "Kana:\"Yeah.\"",
+    "translation": "Kana:\"Sim.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2137"
+  },
+  {
+    "id": "0x01b4f",
+    "offset": 6991,
+    "type": "dialogue",
+    "original": "Is she in any condition to leave?",
+    "translation": "Ela tem condições de sair?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01ba9",
+    "offset": 7081,
+    "type": "dialogue",
+    "original": "I start to wonder.",
+    "translation": "Começo a me perguntar.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01c00",
+    "offset": 7168,
+    "type": "dialogue",
+    "original": "Don't tell me she ran away!?",
+    "translation": "Não me diga que ela fugiu!?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01c6b",
+    "offset": 7275,
+    "type": "dialogue",
+    "original": "Or did a miracle happen?",
+    "translation": "Ou será que aconteceu um milagre?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01cfa",
+    "offset": 7418,
+    "type": "dialogue",
+    "original": "As soon as we enter the house, I quickly call the hospital.",
+    "translation": "Assim que entramos em casa, ligo depressa para o hospital.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01d89",
+    "offset": 7561,
+    "type": "dialogue",
+    "original": "I ask for Miki.",
+    "translation": "Peço para falar com a Miki.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01dda",
+    "offset": 7642,
+    "type": "dialogue",
+    "original": "Miki picks up.",
+    "translation": "A Miki atende.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01e29",
+    "offset": 7721,
+    "type": "dialogue",
+    "original": "Taka:\"Um, why is Kana...\"",
+    "translation": "Taka:\"Hum, por que a Kana...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01e73",
+    "offset": 7795,
+    "type": "dialogue",
+    "original": "Miki:\"About that...\"",
+    "translation": "Miki:\"Sobre isso...\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0163"
+  },
+  {
+    "id": "0x01ed7",
+    "offset": 7895,
+    "type": "dialogue",
+    "original": "I ask her for details.",
+    "translation": "Peço detalhes a ela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01f36",
+    "offset": 7990,
+    "type": "dialogue",
+    "original": "Taka:\"She got permission to leave for two days?\"",
+    "translation": "Taka:\"Ela recebeu permissão para sair por dois dias?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01fae",
+    "offset": 8110,
+    "type": "dialogue",
+    "original": "Miki:\"Yes, haven't your parents told you about it?\"",
+    "translation": "Miki:\"Sim, os seus pais não contaram para você?\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0164"
+  },
+  {
+    "id": "0x02050",
+    "offset": 8272,
+    "type": "dialogue",
+    "original": "My parents aren't home.",
+    "translation": "Meus pais não estão em casa.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02096",
+    "offset": 8342,
+    "type": "dialogue",
+    "original": "That's why Kana is cooking in the kitchen.",
+    "translation": "É por isso que a Kana está fazendo comida na cozinha.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02102",
+    "offset": 8450,
+    "type": "dialogue",
+    "original": "My dad is late from work, but where is my mom?",
+    "translation": "Meu pai se atrasou no trabalho, mas onde está a minha mãe?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02191",
+    "offset": 8593,
+    "type": "dialogue",
+    "original": "Taka:\"Is it safe for her to be home now?\"",
+    "translation": "Taka:\"É seguro para ela ficar em casa agora?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x021fb",
+    "offset": 8699,
+    "type": "dialogue",
+    "original": "Miki:\"......\"",
+    "translation": "Miki:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0165"
+  },
+  {
+    "id": "0x02236",
+    "offset": 8758,
+    "type": "dialogue",
+    "original": "Taka:\"Miki?\"",
+    "translation": "Taka:\"Miki?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02266",
+    "offset": 8806,
+    "type": "dialogue",
+    "original": "Miki:\"We don't know when she'll be able to go home again, so we decided right now would be a good time. Kana also requested it.\"",
+    "translation": "Miki:\"Não sabemos quando ela vai poder ir para casa de novo, então decidimos que agora seria um bom momento. A Kana também pediu.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0166"
+  },
+  {
+    "id": "0x02388",
+    "offset": 9096,
+    "type": "dialogue",
+    "original": "Taka:\"Kana requested it? I see.\"",
+    "translation": "Taka:\"A Kana pediu? Entendi.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x023e0",
+    "offset": 9184,
+    "type": "dialogue",
+    "original": "Miki:\"If something happens, we're ready for her. However, we think she'll be fine for two days.\"",
+    "translation": "Miki:\"Se acontecer alguma coisa, estamos prontos para recebê-la. Mas achamos que ela vai ficar bem por dois dias.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0167"
+  },
+  {
+    "id": "0x024dd",
+    "offset": 9437,
+    "type": "dialogue",
+    "original": "OK...",
+    "translation": "Tudo bem...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0251a",
+    "offset": 9498,
+    "type": "dialogue",
+    "original": "Miki:\"Even the doctor said right now is the best time for her to go home.\"",
+    "translation": "Miki:\"Até o médico disse que agora é o melhor momento para ela ir para casa.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0168"
+  },
+  {
+    "id": "0x025d0",
+    "offset": 9680,
+    "type": "dialogue",
+    "original": "Taka:\"I see...\"",
+    "translation": "Taka:\"Entendi...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02621",
+    "offset": 9761,
+    "type": "dialogue",
+    "original": "Even if it's for a short time, she can have a normal life. What's wrong with that?",
+    "translation": "Mesmo que seja por pouco tempo, ela pode ter uma vida normal. O que há de errado nisso?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x026de",
+    "offset": 9950,
+    "type": "dialogue",
+    "original": "I feel a bit relieved.",
+    "translation": "Sinto-me um pouco aliviado.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0273d",
+    "offset": 10045,
+    "type": "dialogue",
+    "original": "Miki:\"If you want to do something for her, now is the time.\"",
+    "translation": "Miki:\"Se você quiser fazer alguma coisa por ela, a hora é agora.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0169"
+  },
+  {
+    "id": "0x027d7",
+    "offset": 10199,
+    "type": "dialogue",
+    "original": "Taka:\"Yes, I understand, thank you.\"",
+    "translation": "Taka:\"Sim, eu entendo, obrigado.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02837",
+    "offset": 10295,
+    "type": "dialogue",
+    "original": "Miki:\"Have fun with her all day tomorrow and come to the hospital the day after, alright?\"",
+    "translation": "Miki:\"Divirta-se com ela o dia todo amanhã e venha para o hospital depois de amanhã, está bem?\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0170"
+  },
+  {
+    "id": "0x0290d",
+    "offset": 10509,
+    "type": "dialogue",
+    "original": "Taka:\"No problem.\"",
+    "translation": "Taka:\"Sem problema.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02964",
+    "offset": 10596,
+    "type": "dialogue",
+    "original": "Kana:\"Oniichan, dinner is ready.\"",
+    "translation": "Kana:\"Oniichan, o jantar está pronto.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2138"
+  },
+  {
+    "id": "0x029e2",
+    "offset": 10722,
+    "type": "dialogue",
+    "original": "Kana sounds cheerful.",
+    "translation": "A Kana parece animada.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02a6f",
+    "offset": 10863,
+    "type": "dialogue",
+    "original": "We eat together, take separate baths, and now we're watching TV together.",
+    "translation": "Jantamos juntos, tomamos banho separados e agora estamos vendo TV juntos.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02b61",
+    "offset": 11105,
+    "type": "dialogue",
+    "original": "Kana giggles as she watches TV.",
+    "translation": "A Kana dá risadinhas enquanto assiste à TV.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02bb7",
+    "offset": 11191,
+    "type": "dialogue",
+    "original": "It makes me feel peaceful.",
+    "translation": "Isso me traz paz.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02c03",
+    "offset": 11267,
+    "type": "dialogue",
+    "original": "All the little things in my daily routine are all precious moments for Kana.",
+    "translation": "Todas as pequenas coisas da minha rotina diária são momentos preciosos para a Kana.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02cb4",
+    "offset": 11444,
+    "type": "dialogue",
+    "original": "Kana notices me looking at her and looks towards me.",
+    "translation": "A Kana percebe que estou olhando para ela e vira na minha direção.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02d4f",
+    "offset": 11599,
+    "type": "dialogue",
+    "original": "Kana:\"What?\"",
+    "translation": "Kana:\"O que foi?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2139"
+  },
+  {
+    "id": "0x02d88",
+    "offset": 11656,
+    "type": "dialogue",
+    "original": "Taka:\"Oh, nothing.\"",
+    "translation": "Taka:\"Ah, nada.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02dc6",
+    "offset": 11718,
+    "type": "dialogue",
+    "original": "Kana:\"Is there something on my face?\"",
+    "translation": "Kana:\"Tem alguma coisa no meu rosto?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2140"
+  },
+  {
+    "id": "0x02e31",
+    "offset": 11825,
+    "type": "dialogue",
+    "original": "Taka:\"Your eyes, nose, and mouth.\"",
+    "translation": "Taka:\"Seus olhos, nariz e boca.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02e8d",
+    "offset": 11917,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2141"
+  },
+  {
+    "id": "0x02ec8",
+    "offset": 11976,
+    "type": "dialogue",
+    "original": "Taka:\"Are you having fun?\"",
+    "translation": "Taka:\"Está se divertindo?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02f14",
+    "offset": 12052,
+    "type": "dialogue",
+    "original": "Kana:\"What?\"",
+    "translation": "Kana:\"Quê?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2142"
+  },
+  {
+    "id": "0x02f4d",
+    "offset": 12109,
+    "type": "dialogue",
+    "original": "Taka:\"Are you enjoying yourself right now?\"",
+    "translation": "Taka:\"Está gostando de ficar aqui agora?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02fd6",
+    "offset": 12246,
+    "type": "dialogue",
+    "original": "Kana smiles and answers,",
+    "translation": "A Kana sorri e responde:",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03039",
+    "offset": 12345,
+    "type": "dialogue",
+    "original": "Kana:\"Yes, and this sofa makes me feel relaxed.\"",
+    "translation": "Kana:\"Sim, e esse sofá me deixa relaxada.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2143"
+  },
+  {
+    "id": "0x030d5",
+    "offset": 12501,
+    "type": "dialogue",
+    "original": "The sofa's been in the family for over 10 years.",
+    "translation": "Esse sofá está na família há mais de 10 anos.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03168",
+    "offset": 12648,
+    "type": "dialogue",
+    "original": "We always sit on this sofa to watch TV.",
+    "translation": "Sempre nos sentamos nesse sofá para assistir à TV.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x031ce",
+    "offset": 12750,
+    "type": "dialogue",
+    "original": "It's getting old, and it's not a very comfortable sofa anymore. But to Kana, it means a lot.",
+    "translation": "Está ficando velho e já não é um sofá muito confortável. Mas, para a Kana, significa muito.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x032ba",
+    "offset": 12986,
+    "type": "dialogue",
+    "original": "Taka:\"You can relax all day tomorrow.\"",
+    "translation": "Taka:\"Você pode relaxar o dia inteiro amanhã.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0331e",
+    "offset": 13086,
+    "type": "dialogue",
+    "original": "Kana:\"Yeah.\"",
+    "translation": "Kana:\"É.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2144"
+  },
+  {
+    "id": "0x03372",
+    "offset": 13170,
+    "type": "dialogue",
+    "original": "After our short conversation, we turn our eyes back to the TV.",
+    "translation": "Depois da nossa conversa curta, voltamos os olhos para a TV.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03407",
+    "offset": 13319,
+    "type": "dialogue",
+    "original": "For some reason, Kana looks more grown up.",
+    "translation": "Por algum motivo, a Kana parece mais crescida.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03473",
+    "offset": 13427,
+    "type": "dialogue",
+    "original": "Her personality hasn't changed, but she seems more mature.",
+    "translation": "A personalidade dela não mudou, mas ela parece mais madura.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0351a",
+    "offset": 13594,
+    "type": "dialogue",
+    "original": "Maybe her hospital life helped her to mature. Seeing her so strong makes me proud of her.",
+    "translation": "Talvez a vida no hospital a tenha ajudado a amadurecer. Vê-la tão forte me deixa orgulhoso dela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03600",
+    "offset": 13824,
+    "type": "dialogue",
+    "original": "We watch TV together.",
+    "translation": "Assistimos à TV juntos.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03642",
+    "offset": 13890,
+    "type": "dialogue",
+    "original": "The time quietly goes by.",
+    "translation": "O tempo passa em silêncio.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x036d3",
+    "offset": 14035,
+    "type": "dialogue",
+    "original": "Around 10:00p.m., Kana yawns.",
+    "translation": "Por volta das 22h, a Kana boceja.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0377c",
+    "offset": 14204,
+    "type": "dialogue",
+    "original": "Taka:\"Tired already?\"",
+    "translation": "Taka:\"Já está cansada?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x037be",
+    "offset": 14270,
+    "type": "dialogue",
+    "original": "Kana:\"This is the time when the lights go out at the hospital.\"",
+    "translation": "Kana:\"Esse é o horário em que as luzes se apagam no hospital.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2145"
+  },
+  {
+    "id": "0x0385e",
+    "offset": 14430,
+    "type": "dialogue",
+    "original": "Taka:\"Are you feeling alright?\"",
+    "translation": "Taka:\"Está se sentindo bem?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x038b4",
+    "offset": 14516,
+    "type": "dialogue",
+    "original": "Kana:\"Yes, I think I can sleep comfortably tonight.\"",
+    "translation": "Kana:\"Sim, acho que vou conseguir dormir confortavelmente hoje à noite.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2146"
+  },
+  {
+    "id": "0x03958",
+    "offset": 14680,
+    "type": "dialogue",
+    "original": "She leaves the living room.",
+    "translation": "Ela sai da sala.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x039c1",
+    "offset": 14785,
+    "type": "dialogue",
+    "original": "Kana:\"Good night.\"",
+    "translation": "Kana:\"Boa noite.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2147"
+  },
+  {
+    "id": "0x03a63",
+    "offset": 14947,
+    "type": "dialogue",
+    "original": "I hear Kana walking up the stairs.",
+    "translation": "Ouço a Kana subindo as escadas.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03abf",
+    "offset": 15039,
+    "type": "dialogue",
+    "original": "I'm sad and relieved at the same time.",
+    "translation": "Estou triste e aliviado ao mesmo tempo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03b3e",
+    "offset": 15166,
+    "type": "dialogue",
+    "original": "Nothing productive was accomplished, but it was a precious day for Kana.",
+    "translation": "Nada de produtivo foi feito, mas foi um dia precioso para a Kana.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03be7",
+    "offset": 15335,
+    "type": "dialogue",
+    "original": "A day she was able to spend like a normal person.",
+    "translation": "Um dia que ela pôde passar como uma pessoa normal.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03c7c",
+    "offset": 15484,
+    "type": "dialogue",
+    "original": "Kana still has one more day.",
+    "translation": "A Kana ainda tem mais um dia.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03ccc",
+    "offset": 15564,
+    "type": "dialogue",
+    "original": "Where should I take Kana tomorrow?",
+    "translation": "Aonde eu deveria levar a Kana amanhã?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03d43",
+    "offset": 15683,
+    "type": "dialogue",
+    "original": "The beach!",
+    "translation": "À praia!",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03de4",
+    "offset": 15844,
+    "type": "dialogue",
+    "original": "Kana:\"I want to see the ocean.\"",
+    "translation": "Kana:\"Eu quero ver o oceano.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2148"
+  },
+  {
+    "id": "0x03e43",
+    "offset": 15939,
+    "type": "dialogue",
+    "original": "Taka:\"The ocean...\"",
+    "translation": "Taka:\"O oceano...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03e81",
+    "offset": 16001,
+    "type": "dialogue",
+    "original": "Kana:\"I've never seen it before.\"",
+    "translation": "Kana:\"Eu nunca vi antes.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2149"
+  },
+  {
+    "id": "0x03ee4",
+    "offset": 16100,
+    "type": "dialogue",
+    "original": "Taka:\"...I see.\"",
+    "translation": "Taka:\"...Entendi.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03f1c",
+    "offset": 16156,
+    "type": "dialogue",
+    "original": "Kana:\"But...maybe it's difficult.\"",
+    "translation": "Kana:\"Mas... talvez seja difícil.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2150"
+  },
+  {
+    "id": "0x03f81",
+    "offset": 16257,
+    "type": "dialogue",
+    "original": "Taka:\"Don't worry. I'll talk to your doctor. Let's go see the ocean, you and me.\"",
+    "translation": "Taka:\"Não se preocupe. Vou falar com o seu médico. Vamos ver o oceano, você e eu.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04057",
+    "offset": 16471,
+    "type": "dialogue",
+    "original": "Kana:\"...Are you sure?\"",
+    "translation": "Kana:\"...Tem certeza?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2151"
+  },
+  {
+    "id": "0x040a6",
+    "offset": 16550,
+    "type": "dialogue",
+    "original": "Taka:\"I promise.\"",
+    "translation": "Taka:\"Eu prometo.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x040e0",
+    "offset": 16608,
+    "type": "dialogue",
+    "original": "Kana:\"Wow...you'll never get something unless you ask for it.\"",
+    "translation": "Kana:\"Nossa... você nunca consegue nada se não pedir.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2152"
+  },
+  {
+    "id": "0x0417e",
+    "offset": 16766,
+    "type": "dialogue",
+    "original": "Taka:\"Yes, you've got to be aggressive.\"",
+    "translation": "Taka:\"Sim, você tem que ter atitude.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x041e6",
+    "offset": 16870,
+    "type": "dialogue",
+    "original": "Kana:\"...Yeah.\"",
+    "translation": "Kana:\"...É.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2153"
+  },
+  {
+    "id": "0x0429a",
+    "offset": 17050,
+    "type": "dialogue",
+    "original": "If I'm going to take her tomorrow, there's no need to tell her now.",
+    "translation": "Se vou levá-la amanhã, não há necessidade de contar agora.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04339",
+    "offset": 17209,
+    "type": "dialogue",
+    "original": "However, I want her to have a happy dream.",
+    "translation": "Mas quero que ela tenha um sonho feliz.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x043a5",
+    "offset": 17317,
+    "type": "dialogue",
+    "original": "There's only one solution, then.",
+    "translation": "Então só há uma saída.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04418",
+    "offset": 17432,
+    "type": "dialogue",
+    "original": "Taka:\"I guess I should tell her now...\"",
+    "translation": "Taka:\"Acho melhor eu contar para ela agora...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04499",
+    "offset": 17561,
+    "type": "dialogue",
+    "original": "I get up from the sofa.",
+    "translation": "Levanto-me do sofá.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04540",
+    "offset": 17728,
+    "type": "dialogue",
+    "original": "Taka:\"Kana, I'm coming in.\"",
+    "translation": "Taka:\"Kana, estou entrando.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0458e",
+    "offset": 17806,
+    "type": "dialogue",
+    "original": "Kana:\"OK!\"",
+    "translation": "Kana:\"Pode entrar!\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2154"
+  },
+  {
+    "id": "0x04624",
+    "offset": 17956,
+    "type": "dialogue",
+    "original": "The room is dark.",
+    "translation": "O quarto está escuro.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0465e",
+    "offset": 18014,
+    "type": "dialogue",
+    "original": "Under the moon light, I see a small, white face.",
+    "translation": "Sob a luz da lua, vejo um rosto pequeno e branco.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x046d6",
+    "offset": 18134,
+    "type": "dialogue",
+    "original": "My heart jumps.",
+    "translation": "Meu coração dá um salto.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04727",
+    "offset": 18215,
+    "type": "dialogue",
+    "original": "Taka:\"......\"",
+    "translation": "Taka:\"......\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04759",
+    "offset": 18265,
+    "type": "dialogue",
+    "original": "Kana:\"What's wrong, Oniichan?\"",
+    "translation": "Kana:\"O que foi, Oniichan?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2155"
+  },
+  {
+    "id": "0x047b6",
+    "offset": 18358,
+    "type": "dialogue",
+    "original": "Taka:\"Nothing...\"",
+    "translation": "Taka:\"Nada...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0480b",
+    "offset": 18443,
+    "type": "dialogue",
+    "original": "My heart is beating fast.",
+    "translation": "Meu coração está batendo rápido.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04855",
+    "offset": 18517,
+    "type": "dialogue",
+    "original": "It's like I'm suddenly caught between two worlds, the real one and the over-worldly.",
+    "translation": "É como se eu estivesse de repente preso entre dois mundos, o real e o sobrenatural.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04931",
+    "offset": 18737,
+    "type": "dialogue",
+    "original": "Kana looks at me.",
+    "translation": "A Kana olha para mim.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04986",
+    "offset": 18822,
+    "type": "dialogue",
+    "original": "Taka:\"About tomorrow...\"",
+    "translation": "Taka:\"Sobre amanhã...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x049ce",
+    "offset": 18894,
+    "type": "dialogue",
+    "original": "Kana:\"Yeah?\"",
+    "translation": "Kana:\"Sim?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2156"
+  },
+  {
+    "id": "0x04a25",
+    "offset": 18981,
+    "type": "choice",
+    "original": "Get some rest.",
+    "translation": "Descanse um pouco."
+  },
+  {
+    "id": "0x04a47",
+    "offset": 19015,
+    "type": "choice",
+    "original": "Want to go to the beach?",
+    "translation": "Quer ir à praia?"
+  },
+  {
+    "id": "0x04ab2",
+    "offset": 19122,
+    "type": "dialogue",
+    "original": "Maybe now is not the best time to take her out.",
+    "translation": "Talvez agora não seja o melhor momento para levá-la para sair.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04b43",
+    "offset": 19267,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2157"
+  },
+  {
+    "id": "0x04b99",
+    "offset": 19353,
+    "type": "dialogue",
+    "original": "Kana frowns.",
+    "translation": "A Kana franze a testa.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04be4",
+    "offset": 19428,
+    "type": "dialogue",
+    "original": "Taka:\"Is there anything you want to do?\"",
+    "translation": "Taka:\"Tem alguma coisa que você queira fazer?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04c67",
+    "offset": 19559,
+    "type": "dialogue",
+    "original": "Kana closes her eyes and thinks.",
+    "translation": "A Kana fecha os olhos e pensa.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04cbf",
+    "offset": 19647,
+    "type": "dialogue",
+    "original": "A few seconds later, she answers,",
+    "translation": "Alguns segundos depois, ela responde:",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04d34",
+    "offset": 19764,
+    "type": "dialogue",
+    "original": "Kana:\"No, nothing.\"",
+    "translation": "Kana:\"Não, nada.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2158"
+  },
+  {
+    "id": "0x04d7b",
+    "offset": 19835,
+    "type": "dialogue",
+    "original": "Taka:\"I'll stay with you all day tomorrow.\"",
+    "translation": "Taka:\"Vou ficar com você o dia todo amanhã.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04de9",
+    "offset": 19945,
+    "type": "dialogue",
+    "original": "Kana:\"Thank you, Oniichan.\"",
+    "translation": "Kana:\"Obrigada, Oniichan.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2159"
+  },
+  {
+    "id": "0x04e40",
+    "offset": 20032,
+    "type": "dialogue",
+    "original": "Taka:\"Good night...\"",
+    "translation": "Taka:\"Boa noite...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04eb1",
+    "offset": 20145,
+    "type": "dialogue",
+    "original": "I feel like I forgot to say something.",
+    "translation": "Sinto que me esqueci de dizer alguma coisa.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04f15",
+    "offset": 20245,
+    "type": "dialogue",
+    "original": "Maybe I haven't forgotten.",
+    "translation": "Talvez eu não tenha esquecido.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04f61",
+    "offset": 20321,
+    "type": "dialogue",
+    "original": "I just have a feeling that she should stay home tomorrow.",
+    "translation": "Só tenho a sensação de que ela deveria ficar em casa amanhã.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05060",
+    "offset": 20576,
+    "type": "dialogue",
+    "original": "The next day, we spend time together in my room.",
+    "translation": "No dia seguinte, passamos o tempo juntos no meu quarto.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x050f3",
+    "offset": 20723,
+    "type": "dialogue",
+    "original": "Dad gives Kana some words of encouragement and leaves for work with Mom.",
+    "translation": "Meu pai dá algumas palavras de incentivo para a Kana e sai para trabalhar com a minha mãe.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0519c",
+    "offset": 20892,
+    "type": "dialogue",
+    "original": "Since I didn't have to work, we talk all day.",
+    "translation": "Como eu não precisei trabalhar, conversamos o dia inteiro.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0520e",
+    "offset": 21006,
+    "type": "dialogue",
+    "original": "The time flies by.",
+    "translation": "O tempo voa.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05291",
+    "offset": 21137,
+    "type": "dialogue",
+    "original": "Kana:\"And then, Miki said...\"",
+    "translation": "Kana:\"E aí, a Miki disse...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2160"
+  },
+  {
+    "id": "0x05307",
+    "offset": 21255,
+    "type": "dialogue",
+    "original": "Kana tells me about her life at the hospital.",
+    "translation": "A Kana me conta sobre a vida dela no hospital.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05394",
+    "offset": 21396,
+    "type": "dialogue",
+    "original": "Maybe it was a wasted day.",
+    "translation": "Talvez tenha sido um dia desperdiçado.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x053fb",
+    "offset": 21499,
+    "type": "dialogue",
+    "original": "However, Kana must be treasuring every moment of it.",
+    "translation": "No entanto, a Kana deve estar guardando cada momento dele com carinho.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05496",
+    "offset": 21654,
+    "type": "dialogue",
+    "original": "Our parents come back a little after 11:00p.m.",
+    "translation": "Nossos pais voltam pouco depois das 23h.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05563",
+    "offset": 21859,
+    "type": "dialogue",
+    "original": "The next day, Kana returns to the hospital.",
+    "translation": "No dia seguinte, a Kana retorna ao hospital.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x055f8",
+    "offset": 22008,
+    "type": "dialogue",
+    "original": "It's a promise we made before.",
+    "translation": "É uma promessa que fizemos antes.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05667",
+    "offset": 22119,
+    "type": "dialogue",
+    "original": "Kana:\"(Nods)\"",
+    "translation": "Kana:\"(Assente)\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2161"
+  },
+  {
+    "id": "0x056bd",
+    "offset": 22205,
+    "type": "dialogue",
+    "original": "I can see Kana nodding through the dark.",
+    "translation": "Consigo ver a Kana assentindo no escuro.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05740",
+    "offset": 22336,
+    "type": "dialogue",
+    "original": "Taka:\"Remember our promise?\"",
+    "translation": "Taka:\"Lembra da nossa promessa?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05790",
+    "offset": 22416,
+    "type": "dialogue",
+    "original": "Kana:\"Yes.\"",
+    "translation": "Kana:\"Sim.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2162"
+  },
+  {
+    "id": "0x057c7",
+    "offset": 22471,
+    "type": "dialogue",
+    "original": "Taka:\"It's going to be cold, so wear something warm.\"",
+    "translation": "Taka:\"Vai fazer frio, então vista algo quentinho.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05849",
+    "offset": 22601,
+    "type": "dialogue",
+    "original": "Kana:\"OK.\"",
+    "translation": "Kana:\"Está bem.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2163"
+  },
+  {
+    "id": "0x05899",
+    "offset": 22681,
+    "type": "dialogue",
+    "original": "Kana smiles back.",
+    "translation": "A Kana sorri de volta.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x058ee",
+    "offset": 22766,
+    "type": "dialogue",
+    "original": "Taka:\"Now, get some rest.\"",
+    "translation": "Taka:\"Agora, descanse um pouco.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05955",
+    "offset": 22869,
+    "type": "dialogue",
+    "original": "I close her door.",
+    "translation": "Fecho a porta dela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0598f",
+    "offset": 22927,
+    "type": "dialogue",
+    "original": "I can't let her waste a second of her life.",
+    "translation": "Não posso deixar que ela desperdice um segundo da sua vida.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05a1c",
+    "offset": 23068,
+    "type": "dialogue",
+    "original": "Our parents come back a little after 11:00p.m.",
+    "translation": "Nossos pais voltam pouco depois das 23h.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0d62d",
+    "offset": 54829,
+    "type": "dialogue",
+    "original": "GDL ERROR. ABORT THIS PROCESS.",
+    "translation": "ERRO DE GDL. ABORTAR ESTE PROCESSO."
+  }
+]

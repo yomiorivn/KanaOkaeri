@@ -1,0 +1,1718 @@
+[
+  {
+    "id": "0x00047",
+    "offset": 71,
+    "type": "title",
+    "original": "College�EKana in Gym Clothes",
+    "translation": "Faculdade - Roupa de Ginástica"
+  },
+  {
+    "id": "0x00086",
+    "offset": 134,
+    "type": "dialogue",
+    "original": "She's wearing...",
+    "translation": "Ela está usando...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x000d9",
+    "offset": 217,
+    "type": "dialogue",
+    "original": "Gym clothes.",
+    "translation": "Roupa de ginástica.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00124",
+    "offset": 292,
+    "type": "dialogue",
+    "original": "Taka:\"You don't have anything else to wear?\"",
+    "translation": "Taka:\"Não tem mais nada para vestir?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00194",
+    "offset": 404,
+    "type": "dialogue",
+    "original": "Kana:\"I don't get to wear these too often... Ha-ha-ha.\"",
+    "translation": "Kana:\"Não tenho muitas chances de usar isso... Ha-ha-ha.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1498"
+  },
+  {
+    "id": "0x0023f",
+    "offset": 575,
+    "type": "dialogue",
+    "original": "Kana embarrassingly laughs.",
+    "translation": "A Kana ri sem graça.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x002a8",
+    "offset": 680,
+    "type": "dialogue",
+    "original": "Taka:\"Well, actually, it doesn't matter what you wear. I'll put a reverse card out. It's your turn, Kana.\"",
+    "translation": "Taka:\"Bom, na verdade não importa o que você vista. Vou jogar uma carta de inversão. É a sua vez, Kana.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00395",
+    "offset": 917,
+    "type": "dialogue",
+    "original": "Kana:\"Okay, but don't you think it's meaningless to put this card out now?\"",
+    "translation": "Kana:\"Certo, mas não acha que não faz sentido jogar essa carta agora?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1499"
+  },
+  {
+    "id": "0x0044d",
+    "offset": 1101,
+    "type": "dialogue",
+    "original": "Taka:\"It's good to get rid of cards you have.\"",
+    "translation": "Taka:\"É bom ir se livrando das cartas que você tem.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x004c1",
+    "offset": 1217,
+    "type": "dialogue",
+    "original": "Kana:\"Well, here's a 4.\"",
+    "translation": "Kana:\"Bom, aqui vai um 4.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1500"
+  },
+  {
+    "id": "0x00512",
+    "offset": 1298,
+    "type": "dialogue",
+    "original": "Taka:\"5.\"",
+    "translation": "Taka:\"5.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0053c",
+    "offset": 1340,
+    "type": "dialogue",
+    "original": "Kana:\"7.\"",
+    "translation": "Kana:\"7.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1501"
+  },
+  {
+    "id": "0x0056f",
+    "offset": 1391,
+    "type": "dialogue",
+    "original": "Taka:\"Oh...\"",
+    "translation": "Taka:\"Ah...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x005ba",
+    "offset": 1466,
+    "type": "dialogue",
+    "original": "I think a while and realize I can't win.",
+    "translation": "Penso um pouco e percebo que não consigo ganhar.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0063d",
+    "offset": 1597,
+    "type": "dialogue",
+    "original": "Taka:\"OK, I guess I lose.\"",
+    "translation": "Taka:\"Certo, acho que perdi.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00689",
+    "offset": 1673,
+    "type": "dialogue",
+    "original": "Kana:\"Yes! This is my second victory!\"",
+    "translation": "Kana:\"Isso! Essa é a minha segunda vitória!\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1502"
+  },
+  {
+    "id": "0x006f6",
+    "offset": 1782,
+    "type": "dialogue",
+    "original": "Taka:\"We need more people to play this game.\"",
+    "translation": "Taka:\"Precisamos de mais gente para jogar esse jogo.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00768",
+    "offset": 1896,
+    "type": "dialogue",
+    "original": "Kana:\"Heh-heh.\"",
+    "translation": "Kana:\"He-he.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1503"
+  },
+  {
+    "id": "0x007c2",
+    "offset": 1986,
+    "type": "dialogue",
+    "original": "I throw away the cards and lay down.",
+    "translation": "Jogo as cartas de lado e me deito.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0083d",
+    "offset": 2109,
+    "type": "dialogue",
+    "original": "It will take a while to finish Kana's laundry.",
+    "translation": "Vai demorar um pouco para terminar a roupa da Kana.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x008b1",
+    "offset": 2225,
+    "type": "dialogue",
+    "original": "She put on her gym clothes and came to my room about ten minutes ago.",
+    "translation": "Ela vestiu a roupa de ginástica e veio para o meu quarto há uns dez minutos.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00954",
+    "offset": 2388,
+    "type": "dialogue",
+    "original": "We're trying to kill time by playing cards.",
+    "translation": "Estamos tentando matar o tempo jogando cartas.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x009dd",
+    "offset": 2525,
+    "type": "dialogue",
+    "original": "Taka:\"Aren't you cold?\"",
+    "translation": "Taka:\"Não está com frio?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00a23",
+    "offset": 2595,
+    "type": "dialogue",
+    "original": "Kana:\"......(She shakes her head)\"",
+    "translation": "Kana:\"......(Ela balança a cabeça)\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1504"
+  },
+  {
+    "id": "0x00a88",
+    "offset": 2696,
+    "type": "dialogue",
+    "original": "Taka:\"You'll catch a cold if you get cold after taking a bath.\"",
+    "translation": "Taka:\"Você vai pegar um resfriado se passar frio depois do banho.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00b1f",
+    "offset": 2847,
+    "type": "dialogue",
+    "original": "Kana:\"I'm OK. I'm completely dry.\"",
+    "translation": "Kana:\"Estou bem. Já estou completamente seca.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1505"
+  },
+  {
+    "id": "0x00b84",
+    "offset": 2948,
+    "type": "dialogue",
+    "original": "Taka:\"Oh...\"",
+    "translation": "Taka:\"Ah...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00bb4",
+    "offset": 2996,
+    "type": "dialogue",
+    "original": "Kana:\"I'd better wear these clothes... It's a waste not to wear them.\"",
+    "translation": "Kana:\"É melhor usar essa roupa... É desperdício não usar.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1506"
+  },
+  {
+    "id": "0x00c62",
+    "offset": 3170,
+    "type": "dialogue",
+    "original": "Taka:\"But you aren't wearing any panties...\"",
+    "translation": "Taka:\"Mas você não está usando calcinha...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00cf1",
+    "offset": 3313,
+    "type": "dialogue",
+    "original": "I suddenly shut my mouth.",
+    "translation": "Fecho a boca na hora.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00d56",
+    "offset": 3414,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1507"
+  },
+  {
+    "id": "0x00dac",
+    "offset": 3500,
+    "type": "dialogue",
+    "original": "Kana blushes and looks down at the floor.",
+    "translation": "A Kana cora e olha para o chão.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00e16",
+    "offset": 3606,
+    "type": "dialogue",
+    "original": "I think Yumi's affecting me...",
+    "translation": "Acho que a Yumi está me influenciando...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00e85",
+    "offset": 3717,
+    "type": "dialogue",
+    "original": "I try to say something, but I can't.",
+    "translation": "Tento dizer alguma coisa, mas não consigo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00ee5",
+    "offset": 3813,
+    "type": "dialogue",
+    "original": "A weird atmosphere is floating between us. I have to do something.",
+    "translation": "Um clima estranho paira entre nós. Preciso fazer alguma coisa.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00f82",
+    "offset": 3970,
+    "type": "dialogue",
+    "original": "I open my mouth, but no words come out.",
+    "translation": "Abro a boca, mas não sai nenhuma palavra.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00fe8",
+    "offset": 4072,
+    "type": "dialogue",
+    "original": "Shit...",
+    "translation": "Merda...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0100e",
+    "offset": 4110,
+    "type": "dialogue",
+    "original": "These kind of situations are increasing the more mature Kana becomes.",
+    "translation": "Essas situações estão acontecendo cada vez mais conforme a Kana fica mais madura.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x010cc",
+    "offset": 4300,
+    "type": "dialogue",
+    "original": "It's hard to keep her out of my thoughts.",
+    "translation": "É difícil tirá-la dos meus pensamentos.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01151",
+    "offset": 4433,
+    "type": "dialogue",
+    "original": "It's OK for me to be conscious of Kana, but the problem is with what kind of feelings I'm conscious of.",
+    "translation": "Tudo bem eu reparar na Kana, mas o problema é com que tipo de sentimentos estou reparando nela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01253",
+    "offset": 4691,
+    "type": "dialogue",
+    "original": "I'm struggling with myself when Kana tells me,",
+    "translation": "Estou lutando comigo mesmo quando a Kana me diz:",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x012e6",
+    "offset": 4838,
+    "type": "dialogue",
+    "original": "Kana:\"I had fun today...\"",
+    "translation": "Kana:\"Me diverti hoje...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1508"
+  },
+  {
+    "id": "0x01354",
+    "offset": 4948,
+    "type": "dialogue",
+    "original": "She's smiling.",
+    "translation": "Ela está sorrindo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01388",
+    "offset": 5000,
+    "type": "dialogue",
+    "original": "I'm relieved.",
+    "translation": "Fico aliviado.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x013ba",
+    "offset": 5050,
+    "type": "dialogue",
+    "original": "Suddenly, my mouth starts to move.",
+    "translation": "De repente, minha boca começa a se mexer.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01431",
+    "offset": 5169,
+    "type": "dialogue",
+    "original": "Taka:\"That's good. You sometimes have to get some fresh, outside air. It's good for your health.\"",
+    "translation": "Taka:\"Que bom. Às vezes você precisa respirar um pouco de ar puro lá fora. Faz bem para a sua saúde.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0150c",
+    "offset": 5388,
+    "type": "dialogue",
+    "original": "Kana:\"My health...\"",
+    "translation": "Kana:\"Minha saúde...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1509"
+  },
+  {
+    "id": "0x01553",
+    "offset": 5459,
+    "type": "dialogue",
+    "original": "Taka:\"Let's go out again, OK, Kana...?\"",
+    "translation": "Taka:\"Vamos sair de novo, está bem, Kana...?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x015b9",
+    "offset": 5561,
+    "type": "dialogue",
+    "original": "Kana:\"Yes, I want to if I can.\"",
+    "translation": "Kana:\"Sim, eu quero, se puder.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1510"
+  },
+  {
+    "id": "0x01618",
+    "offset": 5656,
+    "type": "dialogue",
+    "original": "Taka:\"Why don't we go to the forest park next time?\"",
+    "translation": "Taka:\"Por que a gente não vai ao parque florestal da próxima vez?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01698",
+    "offset": 5784,
+    "type": "dialogue",
+    "original": "Kana:\"Forest park?\"",
+    "translation": "Kana:\"Parque florestal?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1511"
+  },
+  {
+    "id": "0x016df",
+    "offset": 5855,
+    "type": "dialogue",
+    "original": "Taka:\"It's a fun place. You'll like it there.\"",
+    "translation": "Taka:\"É um lugar divertido. Você vai gostar de lá.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01753",
+    "offset": 5971,
+    "type": "dialogue",
+    "original": "Kana:\"Is it a forest?\"",
+    "translation": "Kana:\"É uma floresta?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1512"
+  },
+  {
+    "id": "0x017a0",
+    "offset": 6048,
+    "type": "dialogue",
+    "original": "Taka:\"It's a sports park. They have a lot of sports equipment in the mountains.\"",
+    "translation": "Taka:\"É um parque de esportes. Tem vários equipamentos esportivos nas montanhas.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01874",
+    "offset": 6260,
+    "type": "dialogue",
+    "original": "Kana:\"Really...\"",
+    "translation": "Kana:\"Sério...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1513"
+  },
+  {
+    "id": "0x018b5",
+    "offset": 6325,
+    "type": "dialogue",
+    "original": "Taka:\"You can play and run all day. Then, you can have bamboo sprout soup when you finally reach the goal.\"",
+    "translation": "Taka:\"Dá para brincar e correr o dia todo. Depois, dá para tomar sopa de broto de bambu quando você finalmente chega ao final.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x019a4",
+    "offset": 6564,
+    "type": "dialogue",
+    "original": "Kana:\"It sounds like a fun place.\"",
+    "translation": "Kana:\"Parece um lugar divertido.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1514"
+  },
+  {
+    "id": "0x01a09",
+    "offset": 6665,
+    "type": "dialogue",
+    "original": "Taka:\"They have a bike course there too. You can rent bicycles. The air around there is very clean. It'll be good for you.\"",
+    "translation": "Taka:\"Tem uma pista de bicicleta lá também. Dá para alugar bicicletas. O ar lá é muito limpo. Vai fazer bem para você.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01b18",
+    "offset": 6936,
+    "type": "dialogue",
+    "original": "Kana:\"Yes...\"",
+    "translation": "Kana:\"Sim...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1515"
+  },
+  {
+    "id": "0x01b53",
+    "offset": 6995,
+    "type": "dialogue",
+    "original": "Taka:\"The water is clean too. You should try some.\"",
+    "translation": "Taka:\"A água é limpa também. Você devia experimentar.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01bd1",
+    "offset": 7121,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1516"
+  },
+  {
+    "id": "0x01c0c",
+    "offset": 7180,
+    "type": "dialogue",
+    "original": "Taka:\"OK?\"",
+    "translation": "Taka:\"Está bem?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01c38",
+    "offset": 7224,
+    "type": "dialogue",
+    "original": "Kana:\"......(She nods)\"",
+    "translation": "Kana:\"......(Ela assente)\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1517"
+  },
+  {
+    "id": "0x01ca6",
+    "offset": 7334,
+    "type": "dialogue",
+    "original": "She looks down at the floor.",
+    "translation": "Ela olha para o chão.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01cf6",
+    "offset": 7414,
+    "type": "dialogue",
+    "original": "It's strange.",
+    "translation": "É estranho.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01d43",
+    "offset": 7491,
+    "type": "dialogue",
+    "original": "Taka:\"What's wrong...?\"",
+    "translation": "Taka:\"O que houve...?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01d89",
+    "offset": 7561,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1518"
+  },
+  {
+    "id": "0x01dc4",
+    "offset": 7620,
+    "type": "dialogue",
+    "original": "Taka:\"Are you okay?\"",
+    "translation": "Taka:\"Você está bem?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01e04",
+    "offset": 7684,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1519"
+  },
+  {
+    "id": "0x01e8a",
+    "offset": 7818,
+    "type": "dialogue",
+    "original": "I look into her face and I'm shocked.",
+    "translation": "Olho para o rosto dela e fico em choque.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01f07",
+    "offset": 7943,
+    "type": "dialogue",
+    "original": "I don't know the reason at all.",
+    "translation": "Não sei o motivo de jeito nenhum.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01f5d",
+    "offset": 8029,
+    "type": "dialogue",
+    "original": "Did I say something wrong?",
+    "translation": "Será que disse alguma coisa errada?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01fa9",
+    "offset": 8105,
+    "type": "dialogue",
+    "original": "Was there something wrong with my attitude?",
+    "translation": "Teve alguma coisa errada na minha atitude?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02032",
+    "offset": 8242,
+    "type": "dialogue",
+    "original": "Drops of water fall on her lap.",
+    "translation": "Gotas de água caem no colo dela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x020a3",
+    "offset": 8355,
+    "type": "dialogue",
+    "original": "Kana's crying...",
+    "translation": "A Kana está chorando...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x020f6",
+    "offset": 8438,
+    "type": "dialogue",
+    "original": "Taka:\"Why!?\"",
+    "translation": "Taka:\"Por quê!?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02126",
+    "offset": 8486,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1520"
+  },
+  {
+    "id": "0x0217c",
+    "offset": 8572,
+    "type": "dialogue",
+    "original": "She's silently weeping.",
+    "translation": "Ela está chorando em silêncio.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x021dd",
+    "offset": 8669,
+    "type": "dialogue",
+    "original": "Taka:\"Kana, what's wrong...?\"",
+    "translation": "Taka:\"Kana, o que houve...?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0222f",
+    "offset": 8751,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1521"
+  },
+  {
+    "id": "0x0226a",
+    "offset": 8810,
+    "type": "dialogue",
+    "original": "Taka:\"Do you feel pain?\"",
+    "translation": "Taka:\"Está sentindo dor?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x022b2",
+    "offset": 8882,
+    "type": "dialogue",
+    "original": "Kana:\"......(She shakes her head)\"",
+    "translation": "Kana:\"......(Ela balança a cabeça)\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1522"
+  },
+  {
+    "id": "0x02332",
+    "offset": 9010,
+    "type": "dialogue",
+    "original": "She's telling me no.",
+    "translation": "Ela está me dizendo que não.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02372",
+    "offset": 9074,
+    "type": "dialogue",
+    "original": "What's making her cry?",
+    "translation": "O que a está fazendo chorar?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x023d1",
+    "offset": 9169,
+    "type": "dialogue",
+    "original": "Taka:\"Did I say something to you hurt you?\"",
+    "translation": "Taka:\"Eu disse alguma coisa que te magoou?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0243f",
+    "offset": 9279,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1523"
+  },
+  {
+    "id": "0x02495",
+    "offset": 9365,
+    "type": "dialogue",
+    "original": "She doesn't answer my question.",
+    "translation": "Ela não responde à minha pergunta.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x024eb",
+    "offset": 9451,
+    "type": "dialogue",
+    "original": "Does she realize?",
+    "translation": "Será que ela percebeu?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02525",
+    "offset": 9509,
+    "type": "dialogue",
+    "original": "Does she know what's happening to her own body?",
+    "translation": "Será que ela sabe o que está acontecendo com o próprio corpo?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0259b",
+    "offset": 9627,
+    "type": "dialogue",
+    "original": "Clouds of anxiety cross my mind.",
+    "translation": "Nuvens de ansiedade atravessam a minha mente.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x025f3",
+    "offset": 9715,
+    "type": "dialogue",
+    "original": "However, I don't know how I can ask her.",
+    "translation": "Mas não sei como perguntar a ela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0265b",
+    "offset": 9819,
+    "type": "dialogue",
+    "original": "Confused, all I can do is put my hand on her small shoulder.",
+    "translation": "Confuso, tudo o que posso fazer é colocar a mão no ombro pequeno dela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02707",
+    "offset": 9991,
+    "type": "dialogue",
+    "original": "Taka:\"Kana...\"",
+    "translation": "Taka:\"Kana...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0273b",
+    "offset": 10043,
+    "type": "dialogue",
+    "original": "Kana:\"No..., it's not like that...\"",
+    "translation": "Kana:\"Não..., não é isso...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1524"
+  },
+  {
+    "id": "0x027a2",
+    "offset": 10146,
+    "type": "dialogue",
+    "original": "Taka:\"What?\"",
+    "translation": "Taka:\"O quê?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x027d2",
+    "offset": 10194,
+    "type": "dialogue",
+    "original": "Kana:\"It's not your fault...\"",
+    "translation": "Kana:\"Não é culpa sua...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1525"
+  },
+  {
+    "id": "0x0282d",
+    "offset": 10285,
+    "type": "dialogue",
+    "original": "Taka:\"Then why are you suddenly crying?\"",
+    "translation": "Taka:\"Então por que está chorando de repente?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02895",
+    "offset": 10389,
+    "type": "dialogue",
+    "original": "Kana:\"I don't know... Tears just suddenly came up...\"",
+    "translation": "Kana:\"Não sei... As lágrimas só vieram de repente...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1526"
+  },
+  {
+    "id": "0x02920",
+    "offset": 10528,
+    "type": "dialogue",
+    "original": "Taka:\"You don't know why...? I don't understand you... I'm confused...\"",
+    "translation": "Taka:\"Não sabe por quê...? Não entendo você... Estou confuso...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x029c7",
+    "offset": 10695,
+    "type": "dialogue",
+    "original": "Kana:\"I'm sorry...\"",
+    "translation": "Kana:\"Me desculpa...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1527"
+  },
+  {
+    "id": "0x02a29",
+    "offset": 10793,
+    "type": "dialogue",
+    "original": "Possibly...",
+    "translation": "Será que...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02a57",
+    "offset": 10839,
+    "type": "dialogue",
+    "original": "Kana's body may realize the truth...",
+    "translation": "O corpo da Kana percebeu a verdade...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02ad2",
+    "offset": 10962,
+    "type": "dialogue",
+    "original": "I know it sounds strange.",
+    "translation": "Sei que parece estranho.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02b1c",
+    "offset": 11036,
+    "type": "dialogue",
+    "original": "Animals sense their time of death.",
+    "translation": "Os animais sentem quando a hora da morte se aproxima.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02b78",
+    "offset": 11128,
+    "type": "dialogue",
+    "original": "Something deep inside of Kana may know all about her condition...",
+    "translation": "Algo lá no fundo da Kana pode saber tudo sobre a condição dela...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02c13",
+    "offset": 11283,
+    "type": "dialogue",
+    "original": "That's why she suddenly started crying...",
+    "translation": "É por isso que ela começou a chorar de repente...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02c98",
+    "offset": 11416,
+    "type": "dialogue",
+    "original": "I can do only one thing right now. I don't know how much I can console Kana by doing this, but there's nothing else I can do for her.",
+    "translation": "Só consigo fazer uma coisa agora. Não sei o quanto consigo consolar a Kana fazendo isso, mas não há mais nada que eu possa fazer por ela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02e02",
+    "offset": 11778,
+    "type": "dialogue",
+    "original": "I gently hold Kana's head.",
+    "translation": "Seguro a cabeça da Kana com delicadeza.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02e69",
+    "offset": 11881,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1528"
+  },
+  {
+    "id": "0x02ea4",
+    "offset": 11940,
+    "type": "dialogue",
+    "original": "Taka:\"You shouldn't think negative thoughts. You can't defeat your sickness if you're pessimistic.\"",
+    "translation": "Taka:\"Não devia ter pensamentos negativos. Você não pode vencer a doença se for pessimista.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02f83",
+    "offset": 12163,
+    "type": "dialogue",
+    "original": "Kana:\"......(She nods)\"",
+    "translation": "Kana:\"......(Ela assente)\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1529"
+  },
+  {
+    "id": "0x02fed",
+    "offset": 12269,
+    "type": "dialogue",
+    "original": "She nods her head in my arms.",
+    "translation": "Ela assente nos meus braços.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0305a",
+    "offset": 12378,
+    "type": "dialogue",
+    "original": "Taka:\"I'm sure it won't be much fun going back to the hospital tomorrow, but I'll visit you all the time.\"",
+    "translation": "Taka:\"Tenho certeza de que não vai ser muito divertido voltar para o hospital amanhã, mas vou te visitar o tempo todo.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03147",
+    "offset": 12615,
+    "type": "dialogue",
+    "original": "Kana:\"......(She nods twice)\"",
+    "translation": "Kana:\"......(Ela assente duas vezes)\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1530"
+  },
+  {
+    "id": "0x031a2",
+    "offset": 12706,
+    "type": "dialogue",
+    "original": "Taka:\"We can talk about lots of stuff. Let's think about fun things, read funny comic books, and laugh... Then, your sickness may go away...\"",
+    "translation": "Taka:\"Podemos conversar sobre um monte de coisas. Vamos pensar em coisas divertidas, ler quadrinhos engraçados e rir... Aí a sua doença pode ir embora...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x032d5",
+    "offset": 13013,
+    "type": "dialogue",
+    "original": "Kana:\"Yes...\"",
+    "translation": "Kana:\"Sim...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1531"
+  },
+  {
+    "id": "0x03310",
+    "offset": 13072,
+    "type": "dialogue",
+    "original": "Taka:\"You don't feel pain, right?\"",
+    "translation": "Taka:\"Não sente dor, né?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0336c",
+    "offset": 13164,
+    "type": "dialogue",
+    "original": "Kana:\"No, I don't feel any pain.\"",
+    "translation": "Kana:\"Não, não sinto nenhuma dor.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1532"
+  },
+  {
+    "id": "0x033ea",
+    "offset": 13290,
+    "type": "dialogue",
+    "original": "I'm relieved.",
+    "translation": "Fico aliviado.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0341c",
+    "offset": 13340,
+    "type": "dialogue",
+    "original": "As I hold her in my arms, time passes.",
+    "translation": "Enquanto a seguro nos meus braços, o tempo passa.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03480",
+    "offset": 13440,
+    "type": "dialogue",
+    "original": "I feel comfortable smelling her shampooed hair.",
+    "translation": "Me sinto bem com o cheiro do cabelo lavado dela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03511",
+    "offset": 13585,
+    "type": "dialogue",
+    "original": "Comfortable?",
+    "translation": "Bem?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0355c",
+    "offset": 13660,
+    "type": "dialogue",
+    "original": "Yes. I feel so comfortable. I feel happy every time I touch her.",
+    "translation": "Sim. Me sinto tão bem. Fico feliz toda vez que toco nela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x035f5",
+    "offset": 13813,
+    "type": "dialogue",
+    "original": "I don't want to let go of her.",
+    "translation": "Não quero soltá-la.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03649",
+    "offset": 13897,
+    "type": "dialogue",
+    "original": "I hold her tighter.",
+    "translation": "Eu a aperto mais forte.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x036a2",
+    "offset": 13986,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1533"
+  },
+  {
+    "id": "0x036f8",
+    "offset": 14072,
+    "type": "dialogue",
+    "original": "Kana doesn't try to resist at all. She doesn't look like she's surprised.",
+    "translation": "A Kana não tenta resistir nem um pouco. Ela não parece surpresa.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x037a3",
+    "offset": 14243,
+    "type": "dialogue",
+    "original": "This isn't usual for a brother and sister.",
+    "translation": "Isso não é normal para um irmão e uma irmã.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0380f",
+    "offset": 14351,
+    "type": "dialogue",
+    "original": "We're too close.",
+    "translation": "Estamos perto demais.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03847",
+    "offset": 14407,
+    "type": "dialogue",
+    "original": "This is very natural for us.",
+    "translation": "Isso é muito natural para nós.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x038b2",
+    "offset": 14514,
+    "type": "dialogue",
+    "original": "However,",
+    "translation": "Porém,",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x038f5",
+    "offset": 14581,
+    "type": "dialogue",
+    "original": "Why is my heart beating so fast?",
+    "translation": "Por que o meu coração está batendo tão rápido?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03968",
+    "offset": 14696,
+    "type": "dialogue",
+    "original": "Kana:\"Your heart is beating very fast, Oniichan.\"",
+    "translation": "Kana:\"Seu coração está batendo muito rápido, Oniichan.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1534"
+  },
+  {
+    "id": "0x03a06",
+    "offset": 14854,
+    "type": "dialogue",
+    "original": "Kana talks to me.",
+    "translation": "A Kana fala comigo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03a5b",
+    "offset": 14939,
+    "type": "dialogue",
+    "original": "Taka:\"Usually, it doesn't beat this fast...\"",
+    "translation": "Taka:\"Normalmente não bate tão rápido assim...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03acb",
+    "offset": 15051,
+    "type": "dialogue",
+    "original": "Kana:\"Really...?\"",
+    "translation": "Kana:\"Sério...?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1535"
+  },
+  {
+    "id": "0x03b0e",
+    "offset": 15118,
+    "type": "dialogue",
+    "original": "Taka:\"Yes...\"",
+    "translation": "Taka:\"Sim...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03b40",
+    "offset": 15168,
+    "type": "dialogue",
+    "original": "Kana:\"Why is it beating so fast now?\"",
+    "translation": "Kana:\"Por que está batendo tão rápido agora?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1536"
+  },
+  {
+    "id": "0x03bab",
+    "offset": 15275,
+    "type": "dialogue",
+    "original": "Taka:\"Because I'm stupid.\"",
+    "translation": "Taka:\"Porque eu sou idiota.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03bf7",
+    "offset": 15351,
+    "type": "dialogue",
+    "original": "Kana:\"What...?\"",
+    "translation": "Kana:\"O quê...?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1537"
+  },
+  {
+    "id": "0x03c36",
+    "offset": 15414,
+    "type": "dialogue",
+    "original": "Taka:\"......\"",
+    "translation": "Taka:\"......\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03c83",
+    "offset": 15491,
+    "type": "dialogue",
+    "original": "Because I'm hopelessly stupid.",
+    "translation": "Porque sou um idiota sem jeito.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03cf2",
+    "offset": 15602,
+    "type": "dialogue",
+    "original": "Because I'm the most stupid person in the world.",
+    "translation": "Porque sou a pessoa mais idiota do mundo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03d85",
+    "offset": 15749,
+    "type": "dialogue",
+    "original": "Because I'm one of the top 10 dumbest brothers in the world.",
+    "translation": "Porque sou um dos 10 irmãos mais idiotas do mundo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03e31",
+    "offset": 15921,
+    "type": "dialogue",
+    "original": "Taka:\"Don't ask...\"",
+    "translation": "Taka:\"Não pergunta...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03e6f",
+    "offset": 15983,
+    "type": "dialogue",
+    "original": "Kana:\"But...I can hear.\"",
+    "translation": "Kana:\"Mas... dá para ouvir.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1538"
+  },
+  {
+    "id": "0x03edb",
+    "offset": 16091,
+    "type": "dialogue",
+    "original": "SQUEEZE.",
+    "translation": "APERTO.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03f1e",
+    "offset": 16158,
+    "type": "dialogue",
+    "original": "Kana squeezes my shirt.",
+    "translation": "A Kana aperta a minha camisa.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03f7f",
+    "offset": 16255,
+    "type": "dialogue",
+    "original": "Taka:\"......\"",
+    "translation": "Taka:\"......\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03fb1",
+    "offset": 16305,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1539"
+  },
+  {
+    "id": "0x04007",
+    "offset": 16391,
+    "type": "dialogue",
+    "original": "Kana moves her body a little and I smell something.",
+    "translation": "A Kana mexe um pouco o corpo e eu sinto um cheiro.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04085",
+    "offset": 16517,
+    "type": "dialogue",
+    "original": "It's the mixed scent of mothballs and Kana's sweet body odor.",
+    "translation": "É o cheiro misturado de naftalina com o aroma doce do corpo da Kana.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04133",
+    "offset": 16691,
+    "type": "dialogue",
+    "original": "It hurts.",
+    "translation": "Dói.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0415d",
+    "offset": 16733,
+    "type": "dialogue",
+    "original": "It's also comfortable.",
+    "translation": "Também é reconfortante.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x041bc",
+    "offset": 16828,
+    "type": "dialogue",
+    "original": "Holding her against me like this feels nice, but it's also hard.",
+    "translation": "Segurá-la junto a mim assim é bom, mas também é difícil.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04255",
+    "offset": 16981,
+    "type": "dialogue",
+    "original": "I want to keep holding her, but I can't.",
+    "translation": "Quero continuar segurando ela, mas não posso.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x042d8",
+    "offset": 17112,
+    "type": "dialogue",
+    "original": "However, I'd better finish this.",
+    "translation": "Mas é melhor eu acabar com isso.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04330",
+    "offset": 17200,
+    "type": "dialogue",
+    "original": "So I make up my mind, readying my words.",
+    "translation": "Então tomo coragem, preparando as palavras.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x043b3",
+    "offset": 17331,
+    "type": "dialogue",
+    "original": "Taka:\"Take care of yourself in the hospital, OK?\"",
+    "translation": "Taka:\"Se cuida no hospital, está bem?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04448",
+    "offset": 17480,
+    "type": "dialogue",
+    "original": "I let go of her.",
+    "translation": "Eu a solto.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04480",
+    "offset": 17536,
+    "type": "dialogue",
+    "original": "Kana seems a bit let down at my words.",
+    "translation": "A Kana parece um pouco decepcionada com as minhas palavras.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0452b",
+    "offset": 17707,
+    "type": "dialogue",
+    "original": "Kana:\"I don't want to go back to the hospital.\"",
+    "translation": "Kana:\"Não quero voltar para o hospital.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1540"
+  },
+  {
+    "id": "0x045aa",
+    "offset": 17834,
+    "type": "dialogue",
+    "original": "Taka:\"What?\"",
+    "translation": "Taka:\"O quê?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x045da",
+    "offset": 17882,
+    "type": "dialogue",
+    "original": "Kana:\"I want to stay home... I want to live like normal people do... I want to go to school, play, and eat my favorite food...\"",
+    "translation": "Kana:\"Quero ficar em casa... Quero viver como as pessoas normais vivem... Quero ir à escola, brincar e comer a minha comida favorita...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1541"
+  },
+  {
+    "id": "0x046fa",
+    "offset": 18170,
+    "type": "dialogue",
+    "original": "Taka:\"Kana...\"",
+    "translation": "Taka:\"Kana...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0472e",
+    "offset": 18222,
+    "type": "dialogue",
+    "original": "Kana:\"I want to stay with you, Oniichan...\"",
+    "translation": "Kana:\"Quero ficar com você, Oniichan...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1542"
+  },
+  {
+    "id": "0x047c0",
+    "offset": 18368,
+    "type": "dialogue",
+    "original": "Kana starts crying again.",
+    "translation": "A Kana começa a chorar de novo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0480a",
+    "offset": 18442,
+    "type": "dialogue",
+    "original": "She's crying like a baby.",
+    "translation": "Está chorando como um bebê.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04854",
+    "offset": 18516,
+    "type": "dialogue",
+    "original": "Kana doesn't know how to hide her feelings. She's so weak.",
+    "translation": "A Kana não sabe esconder os sentimentos. Ela é tão fraca.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x048fb",
+    "offset": 18683,
+    "type": "dialogue",
+    "original": "Taka:\"Don't cry!\"",
+    "translation": "Taka:\"Não chora!\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04935",
+    "offset": 18741,
+    "type": "dialogue",
+    "original": "Kana:\"Ah...\"",
+    "translation": "Kana:\"Ah...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1543"
+  },
+  {
+    "id": "0x04989",
+    "offset": 18825,
+    "type": "dialogue",
+    "original": "Being yelled at, Kana retracts inwardly.",
+    "translation": "Ao levar uma bronca, a Kana se encolhe por dentro.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04a0c",
+    "offset": 18956,
+    "type": "dialogue",
+    "original": "Taka:\"Don't cry anymore, okay...?\"",
+    "translation": "Taka:\"Não chora mais, está bem...?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04a68",
+    "offset": 19048,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1544"
+  },
+  {
+    "id": "0x04aa3",
+    "offset": 19107,
+    "type": "dialogue",
+    "original": "Taka:\"I told you. I'll visit you at the hospital. I'll bring whatever you want and tell you whatever you want to listen to...\"",
+    "translation": "Taka:\"Eu já disse. Vou visitar você no hospital. Vou levar tudo o que você quiser e contar tudo o que quiser ouvir...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04bb8",
+    "offset": 19384,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1545"
+  },
+  {
+    "id": "0x04bf3",
+    "offset": 19443,
+    "type": "dialogue",
+    "original": "Taka:\"So don't behave like a child, OK? You don't like Miki?\"",
+    "translation": "Taka:\"Então não aja como criança, está bem? Você não gosta da Miki?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04c86",
+    "offset": 19590,
+    "type": "dialogue",
+    "original": "Kana:\"......(She shakes her head)\"",
+    "translation": "Kana:\"......(Ela balança a cabeça)\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1546"
+  },
+  {
+    "id": "0x04d06",
+    "offset": 19718,
+    "type": "dialogue",
+    "original": "Taka:\"Wasn't today fun?\"",
+    "translation": "Taka:\"Hoje não foi divertido?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04d4e",
+    "offset": 19790,
+    "type": "dialogue",
+    "original": "Kana:\"......(She shakes her head)\"",
+    "translation": "Kana:\"......(Ela balança a cabeça)\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1547"
+  },
+  {
+    "id": "0x04db3",
+    "offset": 19891,
+    "type": "dialogue",
+    "original": "Taka:\"How about yesterday? Do you think you wasted your time?\"",
+    "translation": "Taka:\"E ontem? Acha que desperdiçou o seu tempo?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04e48",
+    "offset": 20040,
+    "type": "dialogue",
+    "original": "Kana:\"......(She shakes her head)\"",
+    "translation": "Kana:\"......(Ela balança a cabeça)\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1548"
+  },
+  {
+    "id": "0x04ead",
+    "offset": 20141,
+    "type": "dialogue",
+    "original": "Taka:\"Then, show a little more confidence. Tell Miki and the doctor that you had fun, okay?\"",
+    "translation": "Taka:\"Então mostra um pouco mais de confiança. Diz para a Miki e para o médico que você se divertiu, está bem?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04f7e",
+    "offset": 20350,
+    "type": "dialogue",
+    "original": "Kana:\"......(She nods)\"",
+    "translation": "Kana:\"......(Ela assente)\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1549"
+  },
+  {
+    "id": "0x04ffe",
+    "offset": 20478,
+    "type": "dialogue",
+    "original": "An electric alarm sound tells us the dryer's done.",
+    "translation": "Um bipe eletrônico avisa que a secadora terminou.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05095",
+    "offset": 20629,
+    "type": "dialogue",
+    "original": "Taka:\"Go and change your clothes. I'll make you your favorite hot milk.\"",
+    "translation": "Taka:\"Vá trocar de roupa. Vou preparar o seu leite quente favorito.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0513e",
+    "offset": 20798,
+    "type": "dialogue",
+    "original": "Kana:\"Really...?\"",
+    "translation": "Kana:\"Sério...?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1550"
+  },
+  {
+    "id": "0x05181",
+    "offset": 20865,
+    "type": "dialogue",
+    "original": "Taka:\"Yeah.\"",
+    "translation": "Taka:\"É.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x051cc",
+    "offset": 20940,
+    "type": "dialogue",
+    "original": "I nod my head. Kana forces herself to smile.",
+    "translation": "Balanço a cabeça. A Kana força um sorriso.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05257",
+    "offset": 21079,
+    "type": "dialogue",
+    "original": "Kana:\"I'll go change my clothes.\"",
+    "translation": "Kana:\"Vou trocar de roupa.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1551"
+  },
+  {
+    "id": "0x05301",
+    "offset": 21249,
+    "type": "dialogue",
+    "original": "Kana rubs her eyes and stands up.",
+    "translation": "A Kana esfrega os olhos e se levanta.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0535b",
+    "offset": 21339,
+    "type": "dialogue",
+    "original": "She sniffs and goes down the stairs.",
+    "translation": "Ela funga e desce as escadas.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x053d6",
+    "offset": 21462,
+    "type": "dialogue",
+    "original": "She'll stop crying by the time she's back.",
+    "translation": "Ela já vai ter parado de chorar quando voltar.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05442",
+    "offset": 21570,
+    "type": "dialogue",
+    "original": "I'm sure she doesn't want me to worry about her.",
+    "translation": "Tenho certeza de que ela não quer que eu me preocupe com ela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x054d5",
+    "offset": 21717,
+    "type": "dialogue",
+    "original": "Kana and I are too close today.",
+    "translation": "A Kana e eu ficamos perto demais hoje.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0552b",
+    "offset": 21803,
+    "type": "dialogue",
+    "original": "I have to be careful... I don't want to get too close.",
+    "translation": "Preciso tomar cuidado... não quero me aproximar demais.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x055af",
+    "offset": 21935,
+    "type": "dialogue",
+    "original": "It's too dangerous.",
+    "translation": "É perigoso demais.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05608",
+    "offset": 22024,
+    "type": "dialogue",
+    "original": "I look at my hand.",
+    "translation": "Olho para a minha mão.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0565f",
+    "offset": 22111,
+    "type": "dialogue",
+    "original": "Taka:\"I'm so stupid...\"",
+    "translation": "Taka:\"Sou tão idiota...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x056c0",
+    "offset": 22208,
+    "type": "dialogue",
+    "original": "When did this start?",
+    "translation": "Quando isso começou?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05700",
+    "offset": 22272,
+    "type": "dialogue",
+    "original": "When did I start having such strong feelings about Kana?",
+    "translation": "Quando comecei a ter sentimentos tão fortes pela Kana?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05788",
+    "offset": 22408,
+    "type": "dialogue",
+    "original": "I care about her so much. She's the most important person in the whole world.",
+    "translation": "Me importo tanto com ela. Ela é a pessoa mais importante do mundo inteiro.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05856",
+    "offset": 22614,
+    "type": "dialogue",
+    "original": "How about Yumi?",
+    "translation": "E quanto à Yumi?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x058a7",
+    "offset": 22695,
+    "type": "dialogue",
+    "original": "If Kana and Yumi were about to fall off a cliff, which one would I save?",
+    "translation": "Se a Kana e a Yumi estivessem prestes a cair de um penhasco, qual das duas eu salvaria?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05950",
+    "offset": 22864,
+    "type": "dialogue",
+    "original": "Which one should I save...?",
+    "translation": "Qual das duas eu deveria salvar...?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x059bd",
+    "offset": 22973,
+    "type": "dialogue",
+    "original": "I still can feel Kana's warmth on my hand.",
+    "translation": "Ainda consigo sentir o calor da Kana na minha mão.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05a29",
+    "offset": 23081,
+    "type": "dialogue",
+    "original": "It pulls at my heart.",
+    "translation": "Isso aperta o meu coração.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0d603",
+    "offset": 54787,
+    "type": "dialogue",
+    "original": "GDL ERROR. ABORT THIS PROCESS.",
+    "translation": "ERRO DE GDL. ABORTANDO ESTE PROCESSO."
+  }
+]

@@ -1,0 +1,1741 @@
+[
+  {
+    "id": "0x00047",
+    "offset": 71,
+    "type": "title",
+    "original": "College�ETransplant",
+    "translation": "Faculdade - Transplante"
+  },
+  {
+    "id": "0x0007d",
+    "offset": 125,
+    "type": "dialogue",
+    "original": "Eventually...",
+    "translation": "Por fim...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x000ca",
+    "offset": 202,
+    "type": "dialogue",
+    "original": "No matter what they said, I would not give up on the transplant, so my parents gave in.",
+    "translation": "Não importava o que dissessem, eu não abriria mão do transplante, então os meus pais cederam.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00191",
+    "offset": 401,
+    "type": "dialogue",
+    "original": "Better to say, I forced them.",
+    "translation": "Melhor dizendo, eu os forcei.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x001e3",
+    "offset": 483,
+    "type": "dialogue",
+    "original": "For the transplant, I had to get my parents' approval, so I had to talk them into it.",
+    "translation": "Para o transplante, eu precisava da aprovação dos meus pais, então tive que convencê-los.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x002a6",
+    "offset": 678,
+    "type": "dialogue",
+    "original": "After they agreed, Yumi's dad, who is Kana's doctor, tells me about the transplant.",
+    "translation": "Depois que concordaram, o pai da Yumi, que é o médico da Kana, me explica sobre o transplante.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00365",
+    "offset": 869,
+    "type": "dialogue",
+    "original": "He tells me there might be some side-effects, but nothing to the point where it would get in the way of my daily routine.",
+    "translation": "Ele me diz que pode haver alguns efeitos colaterais, mas nada que atrapalhe a minha rotina diária.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0048b",
+    "offset": 1163,
+    "type": "dialogue",
+    "original": "If we don't do anything, Kana will surely die.",
+    "translation": "Se não fizermos nada, a Kana certamente vai morrer.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0051a",
+    "offset": 1306,
+    "type": "dialogue",
+    "original": "We don't have much time left.",
+    "translation": "Não nos resta muito tempo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0056c",
+    "offset": 1388,
+    "type": "dialogue",
+    "original": "The sooner the better.",
+    "translation": "Quanto antes, melhor.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x005b0",
+    "offset": 1456,
+    "type": "dialogue",
+    "original": "I don't want to hear the chance of success, though.",
+    "translation": "Porém, não quero ouvir qual é a chance de sucesso.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0062e",
+    "offset": 1582,
+    "type": "dialogue",
+    "original": "What we need is hope, not despair.",
+    "translation": "Do que precisamos é esperança, não desespero.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0068a",
+    "offset": 1674,
+    "type": "dialogue",
+    "original": "I know it's a long shot, but I can't give up.",
+    "translation": "Sei que é uma chance remota, mas não posso desistir.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x006fc",
+    "offset": 1788,
+    "type": "dialogue",
+    "original": "Even so, I overheard how low those possibilities are.",
+    "translation": "Mesmo assim, ouvi sem querer o quão baixas são essas possibilidades.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00799",
+    "offset": 1945,
+    "type": "dialogue",
+    "original": "The only question is, will I be a match for Kana?",
+    "translation": "A única questão é: eu serei compatível com a Kana?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00813",
+    "offset": 2067,
+    "type": "dialogue",
+    "original": "Even if it's initially successful, I heard there have been cases where side-effects showed up a few days later.",
+    "translation": "Mesmo que dê certo no início, ouvi dizer que houve casos em que os efeitos colaterais apareceram alguns dias depois.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0090a",
+    "offset": 2314,
+    "type": "dialogue",
+    "original": "If it wasn't life threatening, I wouldn't mind. However, that's not the case here.",
+    "translation": "Se não houvesse risco de vida, eu não me importaria. Mas não é esse o caso aqui.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x009e2",
+    "offset": 2530,
+    "type": "dialogue",
+    "original": "This is her last chance.",
+    "translation": "Essa é a última chance dela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00a45",
+    "offset": 2629,
+    "type": "dialogue",
+    "original": "Today is the day, and I'm calm.",
+    "translation": "Hoje é o dia, e estou calmo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00ab6",
+    "offset": 2742,
+    "type": "dialogue",
+    "original": "Will Kana's body accept my kidney?",
+    "translation": "Será que o corpo da Kana vai aceitar o meu rim?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00b83",
+    "offset": 2947,
+    "type": "dialogue",
+    "original": "Miki:\"Good morning, Taka.\"",
+    "translation": "Miki:\"Bom dia, Taka.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0171"
+  },
+  {
+    "id": "0x00bd8",
+    "offset": 3032,
+    "type": "dialogue",
+    "original": "Taka:\"Good morning, Miki.\"",
+    "translation": "Taka:\"Bom dia, Miki.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00c24",
+    "offset": 3108,
+    "type": "dialogue",
+    "original": "Miki:\"You're awake.\"",
+    "translation": "Miki:\"Você está acordado.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0172"
+  },
+  {
+    "id": "0x00c6d",
+    "offset": 3181,
+    "type": "dialogue",
+    "original": "Taka:\"Yeah.\"",
+    "translation": "Taka:\"Sim.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00c9d",
+    "offset": 3229,
+    "type": "dialogue",
+    "original": "Miki:\"How do you feel?\"",
+    "translation": "Miki:\"Como você se sente?\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0173"
+  },
+  {
+    "id": "0x00cec",
+    "offset": 3308,
+    "type": "dialogue",
+    "original": "Taka:\"Fine.\"",
+    "translation": "Taka:\"Bem.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00d1c",
+    "offset": 3356,
+    "type": "dialogue",
+    "original": "Miki:\"Alright, stick your arm out then.\"",
+    "translation": "Miki:\"Certo, então estique o braço.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0174"
+  },
+  {
+    "id": "0x00da8",
+    "offset": 3496,
+    "type": "dialogue",
+    "original": "Miki checks out my health.",
+    "translation": "A Miki verifica o meu estado de saúde.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00e0f",
+    "offset": 3599,
+    "type": "dialogue",
+    "original": "Miki:\"Transplant, huh?\"",
+    "translation": "Miki:\"Transplante, né?\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0175"
+  },
+  {
+    "id": "0x00e79",
+    "offset": 3705,
+    "type": "dialogue",
+    "original": "Miki sighs as she checks my blood pressure.",
+    "translation": "A Miki suspira enquanto mede a minha pressão.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00f02",
+    "offset": 3842,
+    "type": "dialogue",
+    "original": "Taka:\"Yeah.\"",
+    "translation": "Taka:\"É.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00f32",
+    "offset": 3890,
+    "type": "dialogue",
+    "original": "Miki:\"You're going to lose a kidney.\"",
+    "translation": "Miki:\"Você vai perder um rim.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0176"
+  },
+  {
+    "id": "0x00f9d",
+    "offset": 3997,
+    "type": "dialogue",
+    "original": "Taka:\"I'm glad it's just a kidney.\"",
+    "translation": "Taka:\"Ainda bem que é só um rim.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00ffb",
+    "offset": 4091,
+    "type": "dialogue",
+    "original": "Miki:\"Why?\"",
+    "translation": "Miki:\"Por quê?\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0177"
+  },
+  {
+    "id": "0x01032",
+    "offset": 4146,
+    "type": "dialogue",
+    "original": "Taka:\"If it was my heart, Kana would never forgive me.\"",
+    "translation": "Taka:\"Se fosse o meu coração, a Kana nunca me perdoaria.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x010b8",
+    "offset": 4280,
+    "type": "dialogue",
+    "original": "Miki:\"Silly, you can't do a heart transplant.\"",
+    "translation": "Miki:\"Bobo, não dá para fazer transplante de coração assim.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0178"
+  },
+  {
+    "id": "0x01166",
+    "offset": 4454,
+    "type": "dialogue",
+    "original": "Miki hits my head.",
+    "translation": "A Miki dá um tapinha na minha cabeça.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x011bd",
+    "offset": 4541,
+    "type": "dialogue",
+    "original": "Miki:\"But when you say it, I don't think it's a joke.\"",
+    "translation": "Miki:\"Mas quando você fala isso, não parece brincadeira.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0179"
+  },
+  {
+    "id": "0x0124b",
+    "offset": 4683,
+    "type": "dialogue",
+    "original": "Taka:\"Really?\"",
+    "translation": "Taka:\"Sério?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0127f",
+    "offset": 4735,
+    "type": "dialogue",
+    "original": "Miki:\"Your eyes show it.\"",
+    "translation": "Miki:\"Os seus olhos mostram isso.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0180"
+  },
+  {
+    "id": "0x012ed",
+    "offset": 4845,
+    "type": "dialogue",
+    "original": "Miki looks at my eyes.",
+    "translation": "A Miki olha nos meus olhos.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0134c",
+    "offset": 4940,
+    "type": "dialogue",
+    "original": "Taka:\"W, what?\"",
+    "translation": "Taka:\"O-o quê?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01382",
+    "offset": 4994,
+    "type": "dialogue",
+    "original": "Miki:\"Your eye color changes when it comes to Kana.\"",
+    "translation": "Miki:\"A cor dos seus olhos muda quando o assunto é a Kana.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0181"
+  },
+  {
+    "id": "0x0140b",
+    "offset": 5131,
+    "type": "dialogue",
+    "original": "Taka:\"I see...\"",
+    "translation": "Taka:\"Entendi...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01441",
+    "offset": 5185,
+    "type": "dialogue",
+    "original": "Miki:\"But if somebody bad mouths you, I'll hit them for you.\"",
+    "translation": "Miki:\"Mas se alguém falar mal de você, eu bato nessa pessoa por você.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0182"
+  },
+  {
+    "id": "0x014dd",
+    "offset": 5341,
+    "type": "dialogue",
+    "original": "Taka:\"Thank you.\"",
+    "translation": "Taka:\"Obrigado.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01517",
+    "offset": 5399,
+    "type": "dialogue",
+    "original": "Miki:\"Don't worry about it!\"",
+    "translation": "Miki:\"Não se preocupe com isso!\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0183"
+  },
+  {
+    "id": "0x0159e",
+    "offset": 5534,
+    "type": "dialogue",
+    "original": "Taka:\"By the way, it's miss match zero, huh?\"",
+    "translation": "Taka:\"A propósito, deu incompatibilidade zero, né?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0162b",
+    "offset": 5675,
+    "type": "dialogue",
+    "original": "That's what the tests show.",
+    "translation": "É isso que os exames mostram.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01694",
+    "offset": 5780,
+    "type": "dialogue",
+    "original": "Miss match zero means that our HLA blood match up perfectly, even though we're not directly related.",
+    "translation": "Incompatibilidade zero significa que a nossa tipagem sanguínea HLA combina perfeitamente, mesmo que não tenhamos parentesco direto.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01775",
+    "offset": 6005,
+    "type": "dialogue",
+    "original": "The chances of that are...several million to one, at least.",
+    "translation": "As chances disso acontecer são... de pelo menos uma em vários milhões.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0181f",
+    "offset": 6175,
+    "type": "dialogue",
+    "original": "Is it a miracle?",
+    "translation": "É um milagre?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01857",
+    "offset": 6231,
+    "type": "dialogue",
+    "original": "Or not?",
+    "translation": "Ou não?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01898",
+    "offset": 6296,
+    "type": "dialogue",
+    "original": "Miki:\"Miracle of brotherly love?\"",
+    "translation": "Miki:\"Milagre do amor fraternal?\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0184"
+  },
+  {
+    "id": "0x018fb",
+    "offset": 6395,
+    "type": "dialogue",
+    "original": "Taka:\"Ha-ha-ha.\"",
+    "translation": "Taka:\"Ha-ha-ha.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0194e",
+    "offset": 6478,
+    "type": "dialogue",
+    "original": "Although I laugh, I'm a bit puzzled.",
+    "translation": "Embora eu ria, fico um pouco intrigado.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x019cd",
+    "offset": 6605,
+    "type": "dialogue",
+    "original": "Taka:\"A miss match one, ehh?\"",
+    "translation": "Taka:\"Incompatibilidade um, é?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01a3a",
+    "offset": 6714,
+    "type": "dialogue",
+    "original": "That was the result of the test.",
+    "translation": "Esse foi o resultado do exame.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01aad",
+    "offset": 6829,
+    "type": "dialogue",
+    "original": "By having only one mis-match, that means there's a high possibility that she will accept my kindney.",
+    "translation": "Ter apenas uma incompatibilidade significa que há uma grande possibilidade de ela aceitar o meu rim.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01ba9",
+    "offset": 7081,
+    "type": "dialogue",
+    "original": "Miki:\"All we have to do now is pray for the best.\"",
+    "translation": "Miki:\"Tudo o que podemos fazer agora é torcer pelo melhor.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0185"
+  },
+  {
+    "id": "0x01c2e",
+    "offset": 7214,
+    "type": "dialogue",
+    "original": "Taka:\"You're right.\"",
+    "translation": "Taka:\"Você tem razão.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01c6e",
+    "offset": 7278,
+    "type": "dialogue",
+    "original": "Miki:\"Oh, but you don't have to worry.\"",
+    "translation": "Miki:\"Ah, mas você não precisa se preocupar.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0186"
+  },
+  {
+    "id": "0x01cf8",
+    "offset": 7416,
+    "type": "dialogue",
+    "original": "Miki assures me.",
+    "translation": "A Miki me tranquiliza.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01d4b",
+    "offset": 7499,
+    "type": "dialogue",
+    "original": "Miki:\"Kana will accept your kidney.\"",
+    "translation": "Miki:\"A Kana vai aceitar o seu rim.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0187"
+  },
+  {
+    "id": "0x01db4",
+    "offset": 7604,
+    "type": "dialogue",
+    "original": "Taka:\"Thank you.\"",
+    "translation": "Taka:\"Obrigado.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01e09",
+    "offset": 7689,
+    "type": "dialogue",
+    "original": "As a donor, I quietly wait.",
+    "translation": "Como doador, espero em silêncio.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01e57",
+    "offset": 7767,
+    "type": "dialogue",
+    "original": "I'm surprised how compatible we are.",
+    "translation": "Fico surpreso com o quanto somos compatíveis.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01ed2",
+    "offset": 7890,
+    "type": "dialogue",
+    "original": "I sometimes think,",
+    "translation": "Às vezes penso:",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01f29",
+    "offset": 7977,
+    "type": "dialogue",
+    "original": "That Kana and I are really blood related, and that my parents are lying.",
+    "translation": "Que a Kana e eu somos mesmo parentes de sangue, e que os meus pais estão mentindo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01fd2",
+    "offset": 8146,
+    "type": "dialogue",
+    "original": "That's probably not true, though.",
+    "translation": "Mas provavelmente não é verdade.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02047",
+    "offset": 8263,
+    "type": "dialogue",
+    "original": "Well, who cares.",
+    "translation": "Bem, quem se importa.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0207f",
+    "offset": 8319,
+    "type": "dialogue",
+    "original": "What's important now is for me to do everything I can for Kana.",
+    "translation": "O importante agora é eu fazer tudo o que puder pela Kana.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02116",
+    "offset": 8470,
+    "type": "dialogue",
+    "original": "I look down at my hands.",
+    "translation": "Olho para as minhas mãos.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02179",
+    "offset": 8569,
+    "type": "dialogue",
+    "original": "Miki:\"What is that?\"",
+    "translation": "Miki:\"O que é isso?\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0188"
+  },
+  {
+    "id": "0x021c2",
+    "offset": 8642,
+    "type": "dialogue",
+    "original": "Taka:\"Kana's favorite comic book.\"",
+    "translation": "Taka:\"O mangá favorito da Kana.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0221e",
+    "offset": 8734,
+    "type": "dialogue",
+    "original": "Miki:\"What's the story about?\"",
+    "translation": "Miki:\"Sobre o que é a história?\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0189"
+  },
+  {
+    "id": "0x0227b",
+    "offset": 8827,
+    "type": "dialogue",
+    "original": "Taka:\"The main character does the best he can to cause miracles.\"",
+    "translation": "Taka:\"O protagonista faz o possível para realizar milagres.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02316",
+    "offset": 8982,
+    "type": "dialogue",
+    "original": "Miki:\"......\"",
+    "translation": "Miki:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0190"
+  },
+  {
+    "id": "0x02351",
+    "offset": 9041,
+    "type": "dialogue",
+    "original": "Taka:\"I want a miracle to happen, but...\"",
+    "translation": "Taka:\"Quero que um milagre aconteça, mas...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x023bb",
+    "offset": 9147,
+    "type": "dialogue",
+    "original": "Miki:\"But?\"",
+    "translation": "Miki:\"Mas?\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0191"
+  },
+  {
+    "id": "0x023f2",
+    "offset": 9202,
+    "type": "dialogue",
+    "original": "Taka:\"No, nothing.\"",
+    "translation": "Taka:\"Não, nada.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02461",
+    "offset": 9313,
+    "type": "dialogue",
+    "original": "I close the book.",
+    "translation": "Fecho o livro.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x024b6",
+    "offset": 9398,
+    "type": "dialogue",
+    "original": "I did everything I could.",
+    "translation": "Fiz tudo o que pude.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02500",
+    "offset": 9472,
+    "type": "dialogue",
+    "original": "All I can do now is pray.",
+    "translation": "Tudo o que posso fazer agora é rezar.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02595",
+    "offset": 9621,
+    "type": "dialogue",
+    "original": "3 hours ago, I was in the operating room.",
+    "translation": "3 horas atrás, eu estava na sala de cirurgia.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x025ff",
+    "offset": 9727,
+    "type": "dialogue",
+    "original": "The transplant started as soon as the doctors were in place.",
+    "translation": "O transplante começou assim que os médicos estavam a postos.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02690",
+    "offset": 9872,
+    "type": "dialogue",
+    "original": "My surgery went well, and soon after, they started the transplant on Kana.",
+    "translation": "Minha cirurgia correu bem e, logo depois, começaram o transplante na Kana.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0273d",
+    "offset": 10045,
+    "type": "dialogue",
+    "original": "Or so I heard. I was asleep, so I didn't know what happened until someone told me.",
+    "translation": "Ou foi o que ouvi dizer. Eu estava dormindo, então não soube o que aconteceu até alguém me contar.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02815",
+    "offset": 10261,
+    "type": "dialogue",
+    "original": "I wanted to hold her hand.",
+    "translation": "Eu queria segurar a mão dela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0287c",
+    "offset": 10364,
+    "type": "dialogue",
+    "original": " I just...",
+    "translation": "Eu só...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0295a",
+    "offset": 10586,
+    "type": "dialogue",
+    "original": "Kana:\"See you later!\"",
+    "translation": "Kana:\"Até mais tarde!\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2331"
+  },
+  {
+    "id": "0x029f5",
+    "offset": 10741,
+    "type": "dialogue",
+    "original": "In my dreams, I see a happy, healthy Kana.",
+    "translation": "Nos meus sonhos, vejo uma Kana feliz e saudável.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02b0b",
+    "offset": 11019,
+    "type": "dialogue",
+    "original": "Kana Todo...",
+    "translation": "Kana Todo...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02b43",
+    "offset": 11075,
+    "type": "dialogue",
+    "original": "My little sister.",
+    "translation": "Minha irmãzinha.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02b85",
+    "offset": 11141,
+    "type": "dialogue",
+    "original": "The sister that isn't blood-related to me. The one I love.",
+    "translation": "A irmã que não tem laços de sangue comigo. Aquela que eu amo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02c18",
+    "offset": 11288,
+    "type": "dialogue",
+    "original": "No...",
+    "translation": "Não...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02c42",
+    "offset": 11330,
+    "type": "dialogue",
+    "original": "Kana and I have a bond stronger than real brothers and sisters could ever have.",
+    "translation": "A Kana e eu temos um laço mais forte do que irmãos de verdade jamais poderiam ter.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02d97",
+    "offset": 11671,
+    "type": "dialogue",
+    "original": "Kana is standing on a college campus.",
+    "translation": "A Kana está em um campus universitário.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02e14",
+    "offset": 11796,
+    "type": "dialogue",
+    "original": "Taka:\"Kana, why are you here?\"",
+    "translation": "Taka:\"Kana, por que você está aqui?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02e68",
+    "offset": 11880,
+    "type": "dialogue",
+    "original": "Kana:\"Good morning, Oniichan!\"",
+    "translation": "Kana:\"Bom dia, Oniichan!\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2332"
+  },
+  {
+    "id": "0x02ec5",
+    "offset": 11973,
+    "type": "dialogue",
+    "original": "Taka:\"What!? How come you're not in the hospital?\"",
+    "translation": "Taka:\"Quê!? Como é que você não está no hospital?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02f41",
+    "offset": 12097,
+    "type": "dialogue",
+    "original": "Kana:\"Silly, I'm healthy now.\"",
+    "translation": "Kana:\"Bobo, eu estou saudável agora.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2333"
+  },
+  {
+    "id": "0x02f9e",
+    "offset": 12190,
+    "type": "dialogue",
+    "original": "Taka:\"Huh, really?\"",
+    "translation": "Taka:\"Hã, sério?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02fdc",
+    "offset": 12252,
+    "type": "dialogue",
+    "original": "Kana:\"Duh, that's why I'm here.\"",
+    "translation": "Kana:\"Claro, é por isso que estou aqui.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2334"
+  },
+  {
+    "id": "0x03058",
+    "offset": 12376,
+    "type": "dialogue",
+    "original": "My head hurts.",
+    "translation": "Minha cabeça dói.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x030a7",
+    "offset": 12455,
+    "type": "dialogue",
+    "original": "Taka:\"I see.\"",
+    "translation": "Taka:\"Entendi.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x030d9",
+    "offset": 12505,
+    "type": "dialogue",
+    "original": "Kana:\"Thanks to you, I can do all the stuff I've always wanted to do.\"",
+    "translation": "Kana:\"Graças a você, eu posso fazer todas as coisas que sempre quis fazer.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2335"
+  },
+  {
+    "id": "0x031a2",
+    "offset": 12706,
+    "type": "dialogue",
+    "original": "Oh yeah, we went through the transplant.",
+    "translation": "Ah, é mesmo, nós passamos pelo transplante.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0320a",
+    "offset": 12810,
+    "type": "dialogue",
+    "original": "So does that mean it was successful?",
+    "translation": "Então quer dizer que foi um sucesso?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0326a",
+    "offset": 12906,
+    "type": "dialogue",
+    "original": "It was successful because she's here.",
+    "translation": "Foi um sucesso porque ela está aqui.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x032cc",
+    "offset": 13004,
+    "type": "dialogue",
+    "original": "That's right.",
+    "translation": "Isso mesmo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03319",
+    "offset": 13081,
+    "type": "dialogue",
+    "original": "Taka:\"That's good.\"",
+    "translation": "Taka:\"Que bom.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03357",
+    "offset": 13143,
+    "type": "dialogue",
+    "original": "Kana:\"Yep!\"",
+    "translation": "Kana:\"Aham!\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2336"
+  },
+  {
+    "id": "0x0338e",
+    "offset": 13198,
+    "type": "dialogue",
+    "original": "Taka:\"You'd better watch your diet. You will get fat if you eat too much.\"",
+    "translation": "Taka:\"É melhor cuidar da alimentação. Você vai engordar se comer demais.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03477",
+    "offset": 13431,
+    "type": "dialogue",
+    "original": "Kana:\"OK!\"",
+    "translation": "Kana:\"Está bem!\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2337"
+  },
+  {
+    "id": "0x034ac",
+    "offset": 13484,
+    "type": "dialogue",
+    "original": "Taka:\"Enjoying college?\"",
+    "translation": "Taka:\"Está gostando da faculdade?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03530",
+    "offset": 13616,
+    "type": "dialogue",
+    "original": "Kana:\"I love it!\"",
+    "translation": "Kana:\"Estou adorando!\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2338"
+  },
+  {
+    "id": "0x03573",
+    "offset": 13683,
+    "type": "dialogue",
+    "original": "Taka:\"That's great.\"",
+    "translation": "Taka:\"Isso é ótimo.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x035ce",
+    "offset": 13774,
+    "type": "dialogue",
+    "original": "Kana:\"I have a lot of friends, and I'm even in a club.\"",
+    "translation": "Kana:\"Tenho um monte de amigos, e até entrei em um clube.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2339"
+  },
+  {
+    "id": "0x0365e",
+    "offset": 13918,
+    "type": "dialogue",
+    "original": "Taka:\"Terrific!\"",
+    "translation": "Taka:\"Incrível!\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03696",
+    "offset": 13974,
+    "type": "dialogue",
+    "original": "Kana:\"I know what I want to do, too.\"",
+    "translation": "Kana:\"Eu também sei o que quero fazer.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2340"
+  },
+  {
+    "id": "0x03701",
+    "offset": 14081,
+    "type": "dialogue",
+    "original": "Taka:\"Oh yeah, what do you want to do?\"",
+    "translation": "Taka:\"Ah, é? O que você quer fazer?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x037a3",
+    "offset": 14243,
+    "type": "dialogue",
+    "original": "Kana:\"No, it's a secret. I'm too embarrassed to tell you.\"",
+    "translation": "Kana:\"Não, é segredo. Tenho vergonha demais de te contar.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2341"
+  },
+  {
+    "id": "0x03839",
+    "offset": 14393,
+    "type": "dialogue",
+    "original": "Taka:\"It's a secret.\"",
+    "translation": "Taka:\"É segredo.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0387b",
+    "offset": 14459,
+    "type": "dialogue",
+    "original": "Kana:\"Yep!\"",
+    "translation": "Kana:\"Aham!\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2342"
+  },
+  {
+    "id": "0x038b2",
+    "offset": 14514,
+    "type": "dialogue",
+    "original": "Taka:\"Well, I guess secrets aren't so bad.\"",
+    "translation": "Taka:\"Bem, acho que segredos não são tão ruins assim.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0393b",
+    "offset": 14651,
+    "type": "dialogue",
+    "original": "Kana:\"How about you, Oniichan? What's your dream for the future?\"",
+    "translation": "Kana:\"E você, Oniichan? Qual é o seu sonho para o futuro?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2343"
+  },
+  {
+    "id": "0x039df",
+    "offset": 14815,
+    "type": "dialogue",
+    "original": "Taka:\"Me? I haven't really thought about it.\"",
+    "translation": "Taka:\"Eu? Ainda não pensei muito nisso.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03a51",
+    "offset": 14929,
+    "type": "dialogue",
+    "original": "Kana:\"That's no good, you have nothing planned yet?\"",
+    "translation": "Kana:\"Que feio, ainda não planejou nada?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2344"
+  },
+  {
+    "id": "0x03ada",
+    "offset": 15066,
+    "type": "dialogue",
+    "original": "Taka:\"I'll think about it. I still have time.\"",
+    "translation": "Taka:\"Vou pensar nisso. Ainda tenho tempo.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03b4e",
+    "offset": 15182,
+    "type": "dialogue",
+    "original": "Kana:\"Wouldn't it be great if we could work together?\"",
+    "translation": "Kana:\"Não seria ótimo se pudéssemos trabalhar juntos?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2345"
+  },
+  {
+    "id": "0x03bdc",
+    "offset": 15324,
+    "type": "dialogue",
+    "original": "Taka:\"Yeah.\"'",
+    "translation": "Taka:\"É.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03c29",
+    "offset": 15401,
+    "type": "dialogue",
+    "original": "I pat her head.",
+    "translation": "Faço carinho na cabeça dela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03c5f",
+    "offset": 15455,
+    "type": "dialogue",
+    "original": "Kana chuckles.",
+    "translation": "A Kana dá uma risadinha.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03cae",
+    "offset": 15534,
+    "type": "dialogue",
+    "original": "Taka:\"I wish we could be together forever.\"",
+    "translation": "Taka:\"Queria que pudéssemos ficar juntos para sempre.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03d1c",
+    "offset": 15644,
+    "type": "dialogue",
+    "original": "Kana:\"Do you really think so?\"",
+    "translation": "Kana:\"Você acha mesmo?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2346"
+  },
+  {
+    "id": "0x03d79",
+    "offset": 15737,
+    "type": "dialogue",
+    "original": "Taka:\"Yeah.\"",
+    "translation": "Taka:\"Sim.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03da9",
+    "offset": 15785,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2347"
+  },
+  {
+    "id": "0x03dff",
+    "offset": 15871,
+    "type": "dialogue",
+    "original": "Kana blushes.",
+    "translation": "A Kana cora.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03e31",
+    "offset": 15921,
+    "type": "dialogue",
+    "original": "I really want Kana's attention. All of it, for myself.",
+    "translation": "Quero mesmo a atenção da Kana. Toda ela, só para mim.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03eb5",
+    "offset": 16053,
+    "type": "dialogue",
+    "original": "Kana looks up at me.",
+    "translation": "A Kana olha para mim.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03f10",
+    "offset": 16144,
+    "type": "dialogue",
+    "original": "Kana:\"Say, Oniichan. You know that...I love you.\"",
+    "translation": "Kana:\"Ei, Oniichan. Sabe que... eu te amo.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2348"
+  },
+  {
+    "id": "0x03fae",
+    "offset": 16302,
+    "type": "dialogue",
+    "original": "She says the words with a slight blush in her face.",
+    "translation": "Ela diz essas palavras com o rosto levemente corado.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0402c",
+    "offset": 16428,
+    "type": "dialogue",
+    "original": "I know it's wrong, but I want to love Kana...as a woman.",
+    "translation": "Sei que é errado, mas quero amar a Kana... como mulher.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x040cf",
+    "offset": 16591,
+    "type": "dialogue",
+    "original": "Taka:\"I wonder why...\"",
+    "translation": "Taka:\"Por que será...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04113",
+    "offset": 16659,
+    "type": "dialogue",
+    "original": "Kana:\"Huh?\"",
+    "translation": "Kana:\"Hã?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2349"
+  },
+  {
+    "id": "0x0414a",
+    "offset": 16714,
+    "type": "dialogue",
+    "original": "Taka:\"I wonder why I'm only attracted to you. ",
+    "translation": "Taka:\"Eu me pergunto por que só sinto atração por você. ",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x041bd",
+    "offset": 16829,
+    "type": "dialogue",
+    "original": "I always thought it was different from love as siblings because we're not blood related. ",
+    "translation": "Sempre achei que fosse diferente do amor entre irmãos porque não temos laços de sangue. ",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04287",
+    "offset": 17031,
+    "type": "dialogue",
+    "original": "Did I unknowingly have these feelings since I was a child? ",
+    "translation": "Será que eu já tinha esses sentimentos sem perceber desde criança? ",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04315",
+    "offset": 17173,
+    "type": "dialogue",
+    "original": "Besides my parents, maybe you're the first person I ever met.",
+    "translation": "Além dos meus pais, talvez você seja a primeira pessoa que eu conheci.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x043a7",
+    "offset": 17319,
+    "type": "dialogue",
+    "original": "I wonder where it all began.\"",
+    "translation": "Onde será que tudo começou.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x043f9",
+    "offset": 17401,
+    "type": "dialogue",
+    "original": "Kana:\"W, what?\"",
+    "translation": "Kana:\"O-o quê?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2350"
+  },
+  {
+    "id": "0x04453",
+    "offset": 17491,
+    "type": "dialogue",
+    "original": "Kana looks confused.",
+    "translation": "A Kana parece confusa.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04493",
+    "offset": 17555,
+    "type": "dialogue",
+    "original": "I laugh and tell her,",
+    "translation": "Eu rio e digo a ela:",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x044f0",
+    "offset": 17648,
+    "type": "dialogue",
+    "original": "Taka:\"To put it simply, I love you.\"",
+    "translation": "Taka:\"Resumindo, eu te amo.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04550",
+    "offset": 17744,
+    "type": "dialogue",
+    "original": "Kana:\"R, really?\"",
+    "translation": "Kana:\"S-sério?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2351"
+  },
+  {
+    "id": "0x04593",
+    "offset": 17811,
+    "type": "dialogue",
+    "original": "Taka:\"Of course.\"",
+    "translation": "Taka:\"Claro.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x045cd",
+    "offset": 17869,
+    "type": "dialogue",
+    "original": "Kana:\"Then, in the near future...\"",
+    "translation": "Kana:\"Então, em um futuro próximo...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2352"
+  },
+  {
+    "id": "0x0464d",
+    "offset": 17997,
+    "type": "dialogue",
+    "original": "Kana silently blushes.",
+    "translation": "A Kana cora em silêncio.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04691",
+    "offset": 18065,
+    "type": "dialogue",
+    "original": "Although she didn't finish her sentence, I know what she was going to say.",
+    "translation": "Embora não tenha terminado a frase, eu sei o que ela ia dizer.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0473e",
+    "offset": 18238,
+    "type": "dialogue",
+    "original": "For some reason, I know.",
+    "translation": "Por algum motivo, eu sei.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04786",
+    "offset": 18310,
+    "type": "dialogue",
+    "original": "Because, this world, this dream is...",
+    "translation": "Porque este mundo, este sonho é...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0482f",
+    "offset": 18479,
+    "type": "dialogue",
+    "original": "Kana starts to fade away.",
+    "translation": "A Kana começa a desaparecer.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04879",
+    "offset": 18553,
+    "type": "dialogue",
+    "original": "The distance between Kana and I grows further apart.",
+    "translation": "A distância entre a Kana e mim aumenta cada vez mais.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04914",
+    "offset": 18708,
+    "type": "dialogue",
+    "original": "Taka:\"Wh, where are you going!?\"",
+    "translation": "Taka:\"P-para onde você está indo!?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0496c",
+    "offset": 18796,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2353"
+  },
+  {
+    "id": "0x049c2",
+    "offset": 18882,
+    "type": "dialogue",
+    "original": "The distance between us continues to grow.",
+    "translation": "A distância entre nós continua crescendo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04a49",
+    "offset": 19017,
+    "type": "dialogue",
+    "original": "Taka:\"Kana, wait up!\"",
+    "translation": "Taka:\"Kana, espera!\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04ab8",
+    "offset": 19128,
+    "type": "dialogue",
+    "original": "What's going on?",
+    "translation": "O que está acontecendo?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04b0b",
+    "offset": 19211,
+    "type": "dialogue",
+    "original": "Taka:\"Don't you want to live? Don't you want to see the world?\"",
+    "translation": "Taka:\"Você não quer viver? Não quer ver o mundo?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04bbd",
+    "offset": 19389,
+    "type": "dialogue",
+    "original": "I try to catch up with her, but it's not making a difference.",
+    "translation": "Tento alcançá-la, mas não faz diferença.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04c50",
+    "offset": 19536,
+    "type": "dialogue",
+    "original": "It feels like I'm not going forward.",
+    "translation": "Parece que eu não saio do lugar.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04cb0",
+    "offset": 19632,
+    "type": "dialogue",
+    "original": "Eventually, Kana disappears and I'm left alone on the campus.",
+    "translation": "Por fim, a Kana desaparece e eu fico sozinho no campus.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04d8a",
+    "offset": 19850,
+    "type": "dialogue",
+    "original": "Then that disappears.",
+    "translation": "Então isso também desaparece.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04de7",
+    "offset": 19943,
+    "type": "dialogue",
+    "original": "Next I'm standing in darkness.",
+    "translation": "Logo depois estou parado na escuridão.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04e56",
+    "offset": 20054,
+    "type": "dialogue",
+    "original": "It's dark and cold...",
+    "translation": "Está escuro e frio...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04e98",
+    "offset": 20120,
+    "type": "dialogue",
+    "original": "I yell and run.",
+    "translation": "Eu grito e corro.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04ece",
+    "offset": 20174,
+    "type": "dialogue",
+    "original": "It doesn't seem like I'm getting anywhere.",
+    "translation": "Não parece que eu esteja chegando a lugar nenhum.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04f3a",
+    "offset": 20282,
+    "type": "dialogue",
+    "original": "Next, the sky and the ground disappear.",
+    "translation": "Em seguida, o céu e o chão desaparecem.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04fa0",
+    "offset": 20384,
+    "type": "dialogue",
+    "original": "I'm just floating in the air.",
+    "translation": "Estou apenas flutuando no ar.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04ff2",
+    "offset": 20466,
+    "type": "dialogue",
+    "original": "Then I lose consciousness.",
+    "translation": "Então perco a consciência.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05085",
+    "offset": 20613,
+    "type": "dialogue",
+    "original": ".....",
+    "translation": ".....",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x050a7",
+    "offset": 20647,
+    "type": "dialogue",
+    "original": ".......",
+    "translation": ".......",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x050cd",
+    "offset": 20685,
+    "type": "dialogue",
+    "original": ".........",
+    "translation": ".........",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x050f7",
+    "offset": 20727,
+    "type": "dialogue",
+    "original": "...........",
+    "translation": "...........",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05140",
+    "offset": 20800,
+    "type": "dialogue",
+    "original": "It feels like I had a long dream.",
+    "translation": "Parece que tive um longo sonho.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0519a",
+    "offset": 20890,
+    "type": "dialogue",
+    "original": "I can't think straight.",
+    "translation": "Não consigo pensar direito.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x051e0",
+    "offset": 20960,
+    "type": "dialogue",
+    "original": "My body won't move. I can't even tell if this is just a dream or if it's reality.",
+    "translation": "Meu corpo não se mexe. Não consigo nem dizer se isso é só um sonho ou se é realidade.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0529b",
+    "offset": 21147,
+    "type": "dialogue",
+    "original": "I'm in darkness, and I don't know what's going on.",
+    "translation": "Estou na escuridão e não sei o que está acontecendo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05332",
+    "offset": 21298,
+    "type": "dialogue",
+    "original": "I hear someone arguing.",
+    "translation": "Ouço alguém discutindo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05378",
+    "offset": 21368,
+    "type": "dialogue",
+    "original": "It brings me back to my senses.",
+    "translation": "Isso me faz recobrar os sentidos.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x053e9",
+    "offset": 21481,
+    "type": "dialogue",
+    "original": "That's right, I'm a donor.",
+    "translation": "Isso mesmo, eu sou um doador.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05450",
+    "offset": 21584,
+    "type": "dialogue",
+    "original": "I went through surgery.",
+    "translation": "Passei pela cirurgia.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05496",
+    "offset": 21654,
+    "type": "dialogue",
+    "original": "I wonder how long it's been? I wonder how Kana is doing?",
+    "translation": "Quanto tempo será que se passou? Como será que a Kana está?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0554f",
+    "offset": 21839,
+    "type": "dialogue",
+    "original": "I hear wheels. Is it the sound of a bed rolling?",
+    "translation": "Ouço rodas. É o som de uma maca rodando?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x055c7",
+    "offset": 21959,
+    "type": "dialogue",
+    "original": "The sound fades away.",
+    "translation": "O som vai sumindo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05624",
+    "offset": 22052,
+    "type": "dialogue",
+    "original": "I suddenly start to regain consciousness.",
+    "translation": "De repente começo a recobrar a consciência.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0568e",
+    "offset": 22158,
+    "type": "dialogue",
+    "original": "I'm sleeping on my back.",
+    "translation": "Estou deitado de costas.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x056d6",
+    "offset": 22230,
+    "type": "dialogue",
+    "original": "I open my eyes.",
+    "translation": "Abro os olhos.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0573c",
+    "offset": 22332,
+    "type": "dialogue",
+    "original": "I open my eyes and realize that I'm looking straight up at the ceiling.",
+    "translation": "Abro os olhos e percebo que estou olhando direto para o teto.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x057e3",
+    "offset": 22499,
+    "type": "dialogue",
+    "original": "I try to move my head, but my body won't move. Why?",
+    "translation": "Tento mexer a cabeça, mas o meu corpo não se move. Por quê?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0587c",
+    "offset": 22652,
+    "type": "dialogue",
+    "original": "That's right, I just came out of surgery.",
+    "translation": "Isso mesmo, acabei de sair da cirurgia.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05901",
+    "offset": 22785,
+    "type": "dialogue",
+    "original": "?:\"To the ICU...\"",
+    "translation": "?:\"Para a UTI...\"",
+    "speaker_box": "0b000000",
+    "voice": "Etc0500"
+  },
+  {
+    "id": "0x05963",
+    "offset": 22883,
+    "type": "dialogue",
+    "original": "I hear a voice.",
+    "translation": "Ouço uma voz.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05999",
+    "offset": 22937,
+    "type": "dialogue",
+    "original": "Isn't that the doctor's voice?",
+    "translation": "Essa não é a voz do médico?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x059ed",
+    "offset": 23021,
+    "type": "dialogue",
+    "original": "Is the surgery over?",
+    "translation": "A cirurgia acabou?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05a2d",
+    "offset": 23085,
+    "type": "dialogue",
+    "original": "That's right, you go to the ICU room after surgery.'",
+    "translation": "Isso mesmo, a gente vai para a UTI depois da cirurgia.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05aad",
+    "offset": 23213,
+    "type": "dialogue",
+    "original": "I see, so I am over with it.",
+    "translation": "Entendi, então já acabou.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05afd",
+    "offset": 23293,
+    "type": "dialogue",
+    "original": "I feel relieved.",
+    "translation": "Sinto-me aliviado.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05b35",
+    "offset": 23349,
+    "type": "dialogue",
+    "original": "......",
+    "translation": "......",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05b59",
+    "offset": 23385,
+    "type": "dialogue",
+    "original": "I lose consciousness again and fall back into the darkness.",
+    "translation": "Perco a consciência de novo e caio de volta na escuridão.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0d780",
+    "offset": 55168,
+    "type": "dialogue",
+    "original": "GDL ERROR. ABORT THIS PROCESS.",
+    "translation": "ERRO DE GDL. ABORTAR ESTE PROCESSO."
+  }
+]

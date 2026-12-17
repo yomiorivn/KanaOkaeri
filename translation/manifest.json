@@ -1,0 +1,306 @@
+{
+  "pack_name": "_ISF",
+  "unk": 32,
+  "files": [
+    {
+      "name": "ED1.ISF",
+      "json": "ED1.ISF.json",
+      "lines": 846
+    },
+    {
+      "name": "ED2.ISF",
+      "json": "ED2.ISF.json",
+      "lines": 244
+    },
+    {
+      "name": "ED3.ISF",
+      "json": "ED3.ISF.json",
+      "lines": 731
+    },
+    {
+      "name": "ED4.ISF",
+      "json": "ED4.ISF.json",
+      "lines": 341
+    },
+    {
+      "name": "ED4B.ISF",
+      "json": "ED4B.ISF.json",
+      "lines": 23
+    },
+    {
+      "name": "ED5.ISF",
+      "json": "ED5.ISF.json",
+      "lines": 535
+    },
+    {
+      "name": "ED5B.ISF",
+      "json": "ED5B.ISF.json",
+      "lines": 12
+    },
+    {
+      "name": "ED6.ISF",
+      "json": "ED6.ISF.json",
+      "lines": 106
+    },
+    {
+      "name": "EV00.ISF",
+      "json": "EV00.ISF.json",
+      "lines": 4
+    },
+    {
+      "name": "EV01.ISF",
+      "json": "EV01.ISF.json",
+      "lines": 273
+    },
+    {
+      "name": "EV11.ISF",
+      "json": "EV11.ISF.json",
+      "lines": 123
+    },
+    {
+      "name": "EV21.ISF",
+      "json": "EV21.ISF.json",
+      "lines": 599
+    },
+    {
+      "name": "EV22.ISF",
+      "json": "EV22.ISF.json",
+      "lines": 160
+    },
+    {
+      "name": "EV23.ISF",
+      "json": "EV23.ISF.json",
+      "lines": 386
+    },
+    {
+      "name": "EV24.ISF",
+      "json": "EV24.ISF.json",
+      "lines": 113
+    },
+    {
+      "name": "EV242.ISF",
+      "json": "EV242.ISF.json",
+      "lines": 101
+    },
+    {
+      "name": "EV25.ISF",
+      "json": "EV25.ISF.json",
+      "lines": 230
+    },
+    {
+      "name": "EV26.ISF",
+      "json": "EV26.ISF.json",
+      "lines": 345
+    },
+    {
+      "name": "EV31.ISF",
+      "json": "EV31.ISF.json",
+      "lines": 1002
+    },
+    {
+      "name": "EV32.ISF",
+      "json": "EV32.ISF.json",
+      "lines": 591
+    },
+    {
+      "name": "EV33.ISF",
+      "json": "EV33.ISF.json",
+      "lines": 441
+    },
+    {
+      "name": "EV341.ISF",
+      "json": "EV341.ISF.json",
+      "lines": 153
+    },
+    {
+      "name": "EV341A.ISF",
+      "json": "EV341A.ISF.json",
+      "lines": 221
+    },
+    {
+      "name": "EV341B.ISF",
+      "json": "EV341B.ISF.json",
+      "lines": 163
+    },
+    {
+      "name": "EV342.ISF",
+      "json": "EV342.ISF.json",
+      "lines": 993
+    },
+    {
+      "name": "EV36.ISF",
+      "json": "EV36.ISF.json",
+      "lines": 155
+    },
+    {
+      "name": "EV37.ISF",
+      "json": "EV37.ISF.json",
+      "lines": 478
+    },
+    {
+      "name": "EV40A.ISF",
+      "json": "EV40A.ISF.json",
+      "lines": 306
+    },
+    {
+      "name": "EV40B.ISF",
+      "json": "EV40B.ISF.json",
+      "lines": 261
+    },
+    {
+      "name": "EV41.ISF",
+      "json": "EV41.ISF.json",
+      "lines": 830
+    },
+    {
+      "name": "EV42.ISF",
+      "json": "EV42.ISF.json",
+      "lines": 370
+    },
+    {
+      "name": "EV43.ISF",
+      "json": "EV43.ISF.json",
+      "lines": 77
+    },
+    {
+      "name": "EV432.ISF",
+      "json": "EV432.ISF.json",
+      "lines": 300
+    },
+    {
+      "name": "EV44.ISF",
+      "json": "EV44.ISF.json",
+      "lines": 449
+    },
+    {
+      "name": "EV45.ISF",
+      "json": "EV45.ISF.json",
+      "lines": 287
+    },
+    {
+      "name": "EV46.ISF",
+      "json": "EV46.ISF.json",
+      "lines": 678
+    },
+    {
+      "name": "EV462A.ISF",
+      "json": "EV462A.ISF.json",
+      "lines": 208
+    },
+    {
+      "name": "EV462B.ISF",
+      "json": "EV462B.ISF.json",
+      "lines": 207
+    },
+    {
+      "name": "EV463.ISF",
+      "json": "EV463.ISF.json",
+      "lines": 160
+    },
+    {
+      "name": "EV472.ISF",
+      "json": "EV472.ISF.json",
+      "lines": 73
+    },
+    {
+      "name": "EV473.ISF",
+      "json": "EV473.ISF.json",
+      "lines": 258
+    },
+    {
+      "name": "EV47A.ISF",
+      "json": "EV47A.ISF.json",
+      "lines": 244
+    },
+    {
+      "name": "EV47B.ISF",
+      "json": "EV47B.ISF.json",
+      "lines": 105
+    },
+    {
+      "name": "EV48.ISF",
+      "json": "EV48.ISF.json",
+      "lines": 80
+    },
+    {
+      "name": "EV482A.ISF",
+      "json": "EV482A.ISF.json",
+      "lines": 88
+    },
+    {
+      "name": "EV482B.ISF",
+      "json": "EV482B.ISF.json",
+      "lines": 586
+    },
+    {
+      "name": "EV494.ISF",
+      "json": "EV494.ISF.json",
+      "lines": 41
+    },
+    {
+      "name": "EV49A.ISF",
+      "json": "EV49A.ISF.json",
+      "lines": 442
+    },
+    {
+      "name": "EV49B.ISF",
+      "json": "EV49B.ISF.json",
+      "lines": 186
+    },
+    {
+      "name": "EV49B2.ISF",
+      "json": "EV49B2.ISF.json",
+      "lines": 166
+    },
+    {
+      "name": "EV49B3.ISF",
+      "json": "EV49B3.ISF.json",
+      "lines": 540
+    },
+    {
+      "name": "EV4A.ISF",
+      "json": "EV4A.ISF.json",
+      "lines": 212
+    },
+    {
+      "name": "LOAD.ISF",
+      "json": "LOAD.ISF.json",
+      "lines": 1
+    },
+    {
+      "name": "MAIN.ISF",
+      "json": null,
+      "lines": 0
+    },
+    {
+      "name": "MUSIC.ISF",
+      "json": null,
+      "lines": 0
+    },
+    {
+      "name": "OMAKE.ISF",
+      "json": null,
+      "lines": 0
+    },
+    {
+      "name": "STAFF_C.ISF",
+      "json": null,
+      "lines": 0
+    },
+    {
+      "name": "STAFF_K.ISF",
+      "json": null,
+      "lines": 0
+    },
+    {
+      "name": "START.ISF",
+      "json": "START.ISF.json",
+      "lines": 1
+    },
+    {
+      "name": "TITLE.ISF",
+      "json": "TITLE.ISF.json",
+      "lines": 1
+    }
+  ]
+}

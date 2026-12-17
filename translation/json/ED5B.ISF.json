@@ -1,0 +1,97 @@
+[
+  {
+    "id": "0x00013",
+    "offset": 19,
+    "type": "title",
+    "original": "Memories",
+    "translation": "Memórias"
+  },
+  {
+    "id": "0x0003e",
+    "offset": 62,
+    "type": "dialogue",
+    "original": "Kana:\"Oniichan!\"",
+    "translation": "Kana:\"Oniichan!\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan5450"
+  },
+  {
+    "id": "0x0009a",
+    "offset": 154,
+    "type": "dialogue",
+    "original": "I still feel Kana will hail me, calling out to be from behind.",
+    "translation": "Ainda sinto que a Kana vai me chamar, gritando por mim lá de trás.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0014a",
+    "offset": 330,
+    "type": "dialogue",
+    "original": "It was a very sad event, but I believe Kana was happy with her life.",
+    "translation": "Foi um acontecimento muito triste, mas acredito que a Kana foi feliz com a vida dela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x001eb",
+    "offset": 491,
+    "type": "dialogue",
+    "original": "I recently realized that not all sad memories are a bad thing.",
+    "translation": "Percebi recentemente que nem todas as memórias tristes são algo ruim.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0029b",
+    "offset": 667,
+    "type": "dialogue",
+    "original": "I walk through the campus as I think about maple leaf hunting with Cana.",
+    "translation": "Caminho pelo campus enquanto penso em passear para ver as folhas de bordo com a Cana.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0035f",
+    "offset": 863,
+    "type": "dialogue",
+    "original": "The Fall sunshine is bright.",
+    "translation": "O sol de outono está brilhante.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x003af",
+    "offset": 943,
+    "type": "dialogue",
+    "original": "I wipe away my tears.",
+    "translation": "Enxugo as lágrimas.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0040c",
+    "offset": 1036,
+    "type": "dialogue",
+    "original": "Winter is coming again.",
+    "translation": "O inverno está chegando de novo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0046d",
+    "offset": 1133,
+    "type": "dialogue",
+    "original": "I'll see beautiful, white snow all around me soon.",
+    "translation": "Logo verei uma linda neve branca ao meu redor.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0051a",
+    "offset": 1306,
+    "type": "dialogue",
+    "original": "                               - The End -",
+    "translation": "                               - Fim -",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0811d",
+    "offset": 33053,
+    "type": "dialogue",
+    "original": "GDL ERROR. ABORT THIS PROCESS.",
+    "translation": "ERRO DE GDL. ABORTAR ESTE PROCESSO."
+  }
+]

@@ -1,0 +1,1326 @@
+[
+  {
+    "id": "0x00047",
+    "offset": 71,
+    "type": "title",
+    "original": "Childhood�EPeeling an Apple",
+    "translation": "Infância - Descascando Maçã"
+  },
+  {
+    "id": "0x00085",
+    "offset": 133,
+    "type": "dialogue",
+    "original": "Kana is in the hospital at the same time I am.",
+    "translation": "Kana está no hospital ao mesmo tempo que eu.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x000f9",
+    "offset": 249,
+    "type": "dialogue",
+    "original": "The truth is, Kana's stayed in the hospital longer than in our house.",
+    "translation": "A verdade é que a Kana ficou mais tempo no hospital do que na nossa casa.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0019c",
+    "offset": 412,
+    "type": "dialogue",
+    "original": "The hospital is more like her house because of this.",
+    "translation": "Por causa disso, o hospital parece mais a casa dela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0021c",
+    "offset": 540,
+    "type": "dialogue",
+    "original": "Maybe that's why.",
+    "translation": "Talvez seja por isso.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00256",
+    "offset": 598,
+    "type": "dialogue",
+    "original": "She acts grown-up here.",
+    "translation": "Ela age como gente grande aqui.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x002b7",
+    "offset": 695,
+    "type": "dialogue",
+    "original": "Anyway, Kana visits my room as often as she can.",
+    "translation": "De qualquer forma, a Kana visita o meu quarto sempre que pode.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0032f",
+    "offset": 815,
+    "type": "dialogue",
+    "original": "I'm amazed. Before, she used to be very shy in front of people, but she sees other patients in my room now.",
+    "translation": "Fico impressionado. Antes ela era muito tímida na frente das pessoas, mas agora vê outros pacientes no meu quarto.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0041e",
+    "offset": 1054,
+    "type": "dialogue",
+    "original": "She brought me an apple.",
+    "translation": "Ela trouxe uma maçã para mim.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00466",
+    "offset": 1126,
+    "type": "dialogue",
+    "original": "I'm sure she brought it from her room.",
+    "translation": "Com certeza trouxe do quarto dela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x004ca",
+    "offset": 1226,
+    "type": "dialogue",
+    "original": "Kana raises the apple with her hands.",
+    "translation": "Kana ergue a maçã com as duas mãos.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00583",
+    "offset": 1411,
+    "type": "dialogue",
+    "original": "Kana:\"......Apple.\"",
+    "translation": "Kana:\"......Maçã.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0561"
+  },
+  {
+    "id": "0x005ca",
+    "offset": 1482,
+    "type": "dialogue",
+    "original": "Taka:\"Right, it's an apple.\"",
+    "translation": "Taka:\"É, uma maçã.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0061a",
+    "offset": 1562,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0562"
+  },
+  {
+    "id": "0x00655",
+    "offset": 1621,
+    "type": "dialogue",
+    "original": "Taka:\"You want to give it to me?\"",
+    "translation": "Taka:\"Você quer me dar?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x006af",
+    "offset": 1711,
+    "type": "dialogue",
+    "original": "Kana:\"......(Nods)\"",
+    "translation": "Kana:\"......(Balança a cabeça)\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0563"
+  },
+  {
+    "id": "0x006fb",
+    "offset": 1787,
+    "type": "dialogue",
+    "original": "I'm about to take the apple, but Kana pulls it back.",
+    "translation": "Estou prestes a pegar a maçã, mas a Kana puxa de volta.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x007d2",
+    "offset": 2002,
+    "type": "dialogue",
+    "original": "Kana:\"......Peel.\"",
+    "translation": "Kana:\"......Descascar.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0564"
+  },
+  {
+    "id": "0x00817",
+    "offset": 2071,
+    "type": "dialogue",
+    "original": "Taka:\"You want to peel it?\"",
+    "translation": "Taka:\"Você quer descascar?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00865",
+    "offset": 2149,
+    "type": "dialogue",
+    "original": "Kana:\"......(Nods)\"",
+    "translation": "Kana:\"......(Balança a cabeça)\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0565"
+  },
+  {
+    "id": "0x008b1",
+    "offset": 2225,
+    "type": "dialogue",
+    "original": "Kana takes out a paring knife from an accessory case.",
+    "translation": "Kana tira uma faquinha de um estojo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00938",
+    "offset": 2360,
+    "type": "dialogue",
+    "original": "Taka:\"Hey, I'll do that.\"",
+    "translation": "Taka:\"Ei, eu faço isso.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00982",
+    "offset": 2434,
+    "type": "dialogue",
+    "original": "Kana:\"I'll do it.\"",
+    "translation": "Kana:\"Eu faço.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0566"
+  },
+  {
+    "id": "0x009cc",
+    "offset": 2508,
+    "type": "dialogue",
+    "original": "Kana puts the knife on the apple.",
+    "translation": "Kana encosta a faca na maçã.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00a6d",
+    "offset": 2669,
+    "type": "dialogue",
+    "original": "Kana peels the apple with the knife.",
+    "translation": "Kana descasca a maçã com a faca.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00acd",
+    "offset": 2765,
+    "type": "dialogue",
+    "original": "Maybe Mom taught her how to do it.",
+    "translation": "Talvez a mamãe tenha ensinado a ela como fazer.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00b29",
+    "offset": 2857,
+    "type": "dialogue",
+    "original": "I see the peeled skin...with a lot of apple with it.",
+    "translation": "Vejo a casca retirada... com um monte de maçã junto.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00ba9",
+    "offset": 2985,
+    "type": "dialogue",
+    "original": "After Kana peels the apple, it's almost half its original size.",
+    "translation": "Depois que a Kana termina de descascar, a maçã fica quase com metade do tamanho original.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00c87",
+    "offset": 3207,
+    "type": "dialogue",
+    "original": "Kana:\"Here we go.\"",
+    "translation": "Kana:\"Prontinho.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0567"
+  },
+  {
+    "id": "0x00cd1",
+    "offset": 3281,
+    "type": "dialogue",
+    "original": "She's confident about her work, I guess.",
+    "translation": "Acho que ela está confiante no trabalho dela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00d3e",
+    "offset": 3390,
+    "type": "dialogue",
+    "original": "Taka:\"...Thanks.\"",
+    "translation": "Taka:\"...Obrigado.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00d7d",
+    "offset": 3453,
+    "type": "dialogue",
+    "original": "I pick it up... It's light.",
+    "translation": "Eu a pego... Está leve.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00e38",
+    "offset": 3640,
+    "type": "dialogue",
+    "original": "Well, size doesn't affect its taste.",
+    "translation": "Bom, o tamanho não muda o sabor.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00e9d",
+    "offset": 3741,
+    "type": "dialogue",
+    "original": "Kana:\"......?\"",
+    "translation": "Kana:\"......?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0568"
+  },
+  {
+    "id": "0x00edf",
+    "offset": 3807,
+    "type": "dialogue",
+    "original": "...I'm being watched.",
+    "translation": "...Estou sendo observado.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00f21",
+    "offset": 3873,
+    "type": "dialogue",
+    "original": "Kana quietly watches me.",
+    "translation": "Kana me observa em silêncio.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00f69",
+    "offset": 3945,
+    "type": "dialogue",
+    "original": "Her eyes ask me, 'How's my work?'",
+    "translation": "Os olhos dela me perguntam: 'E aí, como ficou?'",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00fde",
+    "offset": 4062,
+    "type": "dialogue",
+    "original": "Taka:\"It's good.\"",
+    "translation": "Taka:\"Está boa.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01018",
+    "offset": 4120,
+    "type": "dialogue",
+    "original": "Kana:\"Really?\"",
+    "translation": "Kana:\"Sério?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0569"
+  },
+  {
+    "id": "0x01055",
+    "offset": 4181,
+    "type": "dialogue",
+    "original": "Taka:\"Yeah, it tastes good.\"",
+    "translation": "Taka:\"É, está gostosa.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x010e1",
+    "offset": 4321,
+    "type": "dialogue",
+    "original": "Kana:\"Ah...\"",
+    "translation": "Kana:\"Ah...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0570"
+  },
+  {
+    "id": "0x0111f",
+    "offset": 4383,
+    "type": "dialogue",
+    "original": "Kana blushes and bashfully drops her eyes.",
+    "translation": "Kana cora e abaixa os olhos, encabulada.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x011cc",
+    "offset": 4556,
+    "type": "dialogue",
+    "original": "Miki:\"Oh, you guys are together. Good.\"",
+    "translation": "Miki:\"Ah, vocês estão juntos. Que bom.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0015"
+  },
+  {
+    "id": "0x01256",
+    "offset": 4694,
+    "type": "dialogue",
+    "original": "The nurse's name is Miki. She was new back then.",
+    "translation": "O nome da enfermeira é Miki. Ela era novata naquela época.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x012ce",
+    "offset": 4814,
+    "type": "dialogue",
+    "original": "She and I have had a long relationship since then.",
+    "translation": "Ela e eu temos uma longa amizade desde então.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0134a",
+    "offset": 4938,
+    "type": "dialogue",
+    "original": "She's so energetic... She made me realize that nurses have to have great inner-strength.",
+    "translation": "Ela é tão cheia de energia... Ela me fez perceber que enfermeiras precisam ter muita força interior.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01413",
+    "offset": 5139,
+    "type": "dialogue",
+    "original": "She also set me up to obey her in this first meeting...",
+    "translation": "Ela também me fez obedecê-la logo nesse primeiro encontro...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x014b4",
+    "offset": 5300,
+    "type": "dialogue",
+    "original": "Miki:\"So, you're the brother...\"",
+    "translation": "Miki:\"Então, você é o irmão...\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0016"
+  },
+  {
+    "id": "0x0151a",
+    "offset": 5402,
+    "type": "dialogue",
+    "original": "She looks into my face.",
+    "translation": "Ela olha bem para o meu rosto.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01565",
+    "offset": 5477,
+    "type": "dialogue",
+    "original": "Miki:\"You risked your own life to save Kana. What a great boy you are!\"",
+    "translation": "Miki:\"Você arriscou a própria vida para salvar a Kana. Que garoto incrível você é!\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0017"
+  },
+  {
+    "id": "0x0161a",
+    "offset": 5658,
+    "type": "dialogue",
+    "original": "She pokes my forehead with her finger.",
+    "translation": "Ela cutuca minha testa com o dedo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0167e",
+    "offset": 5758,
+    "type": "dialogue",
+    "original": "I'm embarrassed and turn my face away.",
+    "translation": "Fico sem graça e viro o rosto.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x016e2",
+    "offset": 5858,
+    "type": "dialogue",
+    "original": "I must look like a difficult kid.",
+    "translation": "Devo parecer um garoto difícil.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01757",
+    "offset": 5975,
+    "type": "dialogue",
+    "original": "Miki:\"Oh.\"",
+    "translation": "Miki:\"Ah.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0018"
+  },
+  {
+    "id": "0x0178c",
+    "offset": 6028,
+    "type": "dialogue",
+    "original": "Taka:\"......\"",
+    "translation": "Taka:\"......\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x017be",
+    "offset": 6078,
+    "type": "dialogue",
+    "original": "Miki:\"Hey, did I say something wrong? Did I?\"",
+    "translation": "Miki:\"Ei, eu falei alguma coisa errada? Falei?\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0019"
+  },
+  {
+    "id": "0x0183e",
+    "offset": 6206,
+    "type": "dialogue",
+    "original": "She pokes my cheek.",
+    "translation": "Ela cutuca minha bochecha.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0187c",
+    "offset": 6268,
+    "type": "dialogue",
+    "original": "Kana thinks that I'm in trouble. She steps forward to cover me.",
+    "translation": "Kana acha que estou em apuros. Ela dá um passo à frente para me proteger.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01954",
+    "offset": 6484,
+    "type": "dialogue",
+    "original": "Kana:\"...!\"",
+    "translation": "Kana:\"...!\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0571"
+  },
+  {
+    "id": "0x01990",
+    "offset": 6544,
+    "type": "dialogue",
+    "original": "Kana glares at Miki as hard as she can.",
+    "translation": "Kana encara a Miki com toda a força que consegue.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01a11",
+    "offset": 6673,
+    "type": "dialogue",
+    "original": "Miki:\"Oh.\"",
+    "translation": "Miki:\"Oh.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0020"
+  },
+  {
+    "id": "0x01a4b",
+    "offset": 6731,
+    "type": "dialogue",
+    "original": "Miki amusingly stares back at Kana.",
+    "translation": "Miki encara a Kana de volta, achando graça.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01aae",
+    "offset": 6830,
+    "type": "dialogue",
+    "original": "Miki:\"Ufufu.\"",
+    "translation": "Miki:\"Ufufu.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0021"
+  },
+  {
+    "id": "0x01aee",
+    "offset": 6894,
+    "type": "dialogue",
+    "original": "Kana and Miki stare at each other.",
+    "translation": "Kana e Miki ficam se encarando.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01b8b",
+    "offset": 7051,
+    "type": "dialogue",
+    "original": "Kana:\"...Um.\"",
+    "translation": "Kana:\"...Hum.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0572"
+  },
+  {
+    "id": "0x01bcb",
+    "offset": 7115,
+    "type": "dialogue",
+    "original": "...Foo.",
+    "translation": "...Fuu.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01c0c",
+    "offset": 7180,
+    "type": "dialogue",
+    "original": "...Miki wins.",
+    "translation": "...A Miki venceu.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01c3e",
+    "offset": 7230,
+    "type": "dialogue",
+    "original": "Kana turns away like a defeated dog.",
+    "translation": "Kana se vira para o lado como um cachorrinho derrotado.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01cdf",
+    "offset": 7391,
+    "type": "dialogue",
+    "original": "Miki:\"Ha-ha.\"",
+    "translation": "Miki:\"Ha-ha.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0022"
+  },
+  {
+    "id": "0x01d1f",
+    "offset": 7455,
+    "type": "dialogue",
+    "original": "Miki smiles.",
+    "translation": "Miki sorri.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01d54",
+    "offset": 7508,
+    "type": "dialogue",
+    "original": "Taka:\"Kana... Knock it off.\"",
+    "translation": "Taka:\"Kana... Para com isso.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01da9",
+    "offset": 7593,
+    "type": "dialogue",
+    "original": "Then she goes around my bed and hides behind my back.",
+    "translation": "Então ela dá a volta na minha cama e se esconde atrás das minhas costas.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01e46",
+    "offset": 7750,
+    "type": "dialogue",
+    "original": "Miki:\"She's cute.\"",
+    "translation": "Miki:\"Ela é uma fofa.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0023"
+  },
+  {
+    "id": "0x01e8b",
+    "offset": 7819,
+    "type": "dialogue",
+    "original": "Taka:\"...What do you want by the way?\"",
+    "translation": "Taka:\"...Afinal, o que você quer?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01eef",
+    "offset": 7919,
+    "type": "dialogue",
+    "original": "Miki:\"Right. I need to get a urine sample. I'll change your bandage after that...\"",
+    "translation": "Miki:\"Certo. Preciso colher uma amostra de urina. Vou trocar o seu curativo depois disso...\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0024"
+  },
+  {
+    "id": "0x01fb5",
+    "offset": 8117,
+    "type": "dialogue",
+    "original": "Taka:\"...Yes, ma'am.\"",
+    "translation": "Taka:\"...Sim, senhora.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01ffc",
+    "offset": 8188,
+    "type": "dialogue",
+    "original": "I get up on my bed.",
+    "translation": "Eu me levanto na cama.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02055",
+    "offset": 8277,
+    "type": "dialogue",
+    "original": "Miki:\"Hey, take it easy there.\"",
+    "translation": "Miki:\"Ei, vai com calma aí.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0025"
+  },
+  {
+    "id": "0x020b4",
+    "offset": 8372,
+    "type": "dialogue",
+    "original": "Taka:\"Huh?\"",
+    "translation": "Taka:\"Hã?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x020e2",
+    "offset": 8418,
+    "type": "dialogue",
+    "original": "Miki:\"Here.\"",
+    "translation": "Miki:\"Aqui.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0026"
+  },
+  {
+    "id": "0x0214c",
+    "offset": 8524,
+    "type": "dialogue",
+    "original": "Miki crouches down and shows me her back.",
+    "translation": "Miki se agacha e mostra as costas para mim.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x021bb",
+    "offset": 8635,
+    "type": "dialogue",
+    "original": "Taka:\"Excuse me?\"",
+    "translation": "Taka:\"Como assim?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x021f5",
+    "offset": 8693,
+    "type": "dialogue",
+    "original": "Miki:\"You shouldn't move around by yourself. You still have some poison in your system.\"",
+    "translation": "Miki:\"Você não deve ficar andando sozinho. Ainda tem um pouco de veneno no seu corpo.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0027"
+  },
+  {
+    "id": "0x022cc",
+    "offset": 8908,
+    "type": "dialogue",
+    "original": "Oh, geez. It's too embarrassing for a fifth grader to be carried on a lady's back.",
+    "translation": "Ah, fala sério. É vergonhoso demais para um garoto da quinta série ser carregado nas costas por uma moça.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x023a4",
+    "offset": 9124,
+    "type": "dialogue",
+    "original": "Taka:\"I can walk...\"",
+    "translation": "Taka:\"Eu consigo andar...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02420",
+    "offset": 9248,
+    "type": "dialogue",
+    "original": "Miki:\"No, you won't.\"",
+    "translation": "Miki:\"Não, não vai.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0028"
+  },
+  {
+    "id": "0x0246b",
+    "offset": 9323,
+    "type": "dialogue",
+    "original": "Taka:\"I always do.\"",
+    "translation": "Taka:\"Eu sempre ando.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x024a9",
+    "offset": 9385,
+    "type": "dialogue",
+    "original": "Miki:\"Not this time.\"",
+    "translation": "Miki:\"Desta vez, não.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0029"
+  },
+  {
+    "id": "0x024f4",
+    "offset": 9460,
+    "type": "dialogue",
+    "original": "Taka:\"Err...\"",
+    "translation": "Taka:\"Hã...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02526",
+    "offset": 9510,
+    "type": "dialogue",
+    "original": "Miki:\"I said no.\"",
+    "translation": "Miki:\"Eu disse não.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0030"
+  },
+  {
+    "id": "0x0256e",
+    "offset": 9582,
+    "type": "dialogue",
+    "original": "...Again, Miki wins.",
+    "translation": "...De novo, a Miki venceu.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x025ae",
+    "offset": 9646,
+    "type": "dialogue",
+    "original": "I brace myself and lean on her back.",
+    "translation": "Eu me preparo e me apoio nas costas dela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02665",
+    "offset": 9829,
+    "type": "dialogue",
+    "original": "Miki:\"Hold on tight.\"",
+    "translation": "Miki:\"Segura firme.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0031"
+  },
+  {
+    "id": "0x026b0",
+    "offset": 9904,
+    "type": "dialogue",
+    "original": "Taka:\"...OK.\"",
+    "translation": "Taka:\"...Está bem.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x026e2",
+    "offset": 9954,
+    "type": "dialogue",
+    "original": "Miki:\"You wait here, Kana. OK?\"",
+    "translation": "Miki:\"Você espera aqui, Kana. Está bem?\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0032"
+  },
+  {
+    "id": "0x02741",
+    "offset": 10049,
+    "type": "dialogue",
+    "original": "Kana:\"......(Nods)\"",
+    "translation": "Kana:\"......(Balança a cabeça)\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0573"
+  },
+  {
+    "id": "0x027b9",
+    "offset": 10169,
+    "type": "dialogue",
+    "original": "We leave the sad-looking Kana behind. Miki marches towards a restroom.",
+    "translation": "Deixamos a Kana, com cara triste, para trás. Miki marcha em direção a um banheiro.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0285e",
+    "offset": 10334,
+    "type": "dialogue",
+    "original": "She takes me in there without any hesitation and gives me a paper cup.",
+    "translation": "Ela me leva lá para dentro sem hesitar e me dá um copinho de papel.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0295a",
+    "offset": 10586,
+    "type": "dialogue",
+    "original": "Miki:\"Okay, take it off.\"",
+    "translation": "Miki:\"Pronto, pode tirar.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0033"
+  },
+  {
+    "id": "0x029ad",
+    "offset": 10669,
+    "type": "dialogue",
+    "original": "Taka:\"What?\"",
+    "translation": "Taka:\"Quê?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02a19",
+    "offset": 10777,
+    "type": "dialogue",
+    "original": "Miki:\"Hurry up.\"",
+    "translation": "Miki:\"Anda logo.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0034"
+  },
+  {
+    "id": "0x02a5a",
+    "offset": 10842,
+    "type": "dialogue",
+    "original": "Taka:\"You know what, I can do this by myself...\"",
+    "translation": "Taka:\"Quer saber, eu consigo fazer isso sozinho...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02ad2",
+    "offset": 10962,
+    "type": "dialogue",
+    "original": "Miki:\"No.\"",
+    "translation": "Miki:\"Não.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0035"
+  },
+  {
+    "id": "0x02b0c",
+    "offset": 11020,
+    "type": "dialogue",
+    "original": "I don't know what she means by 'no,' but I can't resist, that's for sure.",
+    "translation": "Não sei o que ela quer dizer com 'não', mas não dá para resistir, isso é certeza.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02bf8",
+    "offset": 11256,
+    "type": "dialogue",
+    "original": "Miki:\"Oh, I see. You're afraid someone might come in here and see you.\"",
+    "translation": "Miki:\"Ah, entendi. Você está com medo de que alguém entre aqui e veja você.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0036"
+  },
+  {
+    "id": "0x02cad",
+    "offset": 11437,
+    "type": "dialogue",
+    "original": "I nod.",
+    "translation": "Eu concordo com a cabeça.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02cec",
+    "offset": 11500,
+    "type": "dialogue",
+    "original": "Miki:\"All right then, let's use a stall.\"",
+    "translation": "Miki:\"Tudo bem então, vamos usar uma cabine.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0037"
+  },
+  {
+    "id": "0x02d90",
+    "offset": 11664,
+    "type": "dialogue",
+    "original": "Miki pushes me into a stall.",
+    "translation": "Miki me empurra para dentro de uma cabine.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02de0",
+    "offset": 11744,
+    "type": "dialogue",
+    "original": "And she joins me.",
+    "translation": "E entra comigo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02e1f",
+    "offset": 11807,
+    "type": "dialogue",
+    "original": "Taka:\"I...I can do it myself...\"",
+    "translation": "Taka:\"Eu... eu consigo fazer sozinho...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02e7c",
+    "offset": 11900,
+    "type": "dialogue",
+    "original": "I push her back, but it doesn't work. There's too much of a difference in our weights.",
+    "translation": "Tento empurrá-la de volta, mas não funciona. Há diferença de peso demais entre nós.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02f41",
+    "offset": 12097,
+    "type": "dialogue",
+    "original": "I don't want to remember what happened afterwards.",
+    "translation": "Não quero lembrar o que aconteceu depois.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02fd8",
+    "offset": 12248,
+    "type": "dialogue",
+    "original": "Miki took my urine all right.",
+    "translation": "A Miki colheu a minha urina direitinho.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0302a",
+    "offset": 12330,
+    "type": "dialogue",
+    "original": "There's nothing more to tell.",
+    "translation": "Não há mais nada para contar.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0307c",
+    "offset": 12412,
+    "type": "dialogue",
+    "original": "Anyway...",
+    "translation": "Enfim...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x030a6",
+    "offset": 12454,
+    "type": "dialogue",
+    "original": "One thing is for sure: Miki shattered my dignity and showed me who's boss around here.",
+    "translation": "Uma coisa é certa: a Miki acabou com a minha dignidade e mostrou quem manda por aqui.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03196",
+    "offset": 12694,
+    "type": "title",
+    "original": "Childhood�EDischarge and a Promise",
+    "translation": "Infância - Alta e uma Promessa"
+  },
+  {
+    "id": "0x031db",
+    "offset": 12763,
+    "type": "dialogue",
+    "original": "One week has passed.",
+    "translation": "Uma semana se passou.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03236",
+    "offset": 12854,
+    "type": "dialogue",
+    "original": "I can leave today.",
+    "translation": "Posso sair hoje.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03272",
+    "offset": 12914,
+    "type": "dialogue",
+    "original": "I'm completely healed.",
+    "translation": "Estou completamente curado.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x032b6",
+    "offset": 12982,
+    "type": "dialogue",
+    "original": "One scar is left, though.",
+    "translation": "Ficou uma cicatriz, porém.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0335b",
+    "offset": 13147,
+    "type": "dialogue",
+    "original": "Taka:\"Take care.\"",
+    "translation": "Taka:\"Se cuida.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0339a",
+    "offset": 13210,
+    "type": "dialogue",
+    "original": "Kana sees me off.",
+    "translation": "Kana vem se despedir de mim.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x033d9",
+    "offset": 13273,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0574"
+  },
+  {
+    "id": "0x03419",
+    "offset": 13337,
+    "type": "dialogue",
+    "original": "She looks sad.",
+    "translation": "Ela parece triste.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0344d",
+    "offset": 13389,
+    "type": "dialogue",
+    "original": "I leave, but on the other hand, Kana has to stay here.",
+    "translation": "Eu vou embora, mas, por outro lado, a Kana precisa ficar aqui.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x034ec",
+    "offset": 13548,
+    "type": "dialogue",
+    "original": "Taka:\"You listen to Miki, okay?\"",
+    "translation": "Taka:\"Obedece à Miki, está bem?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03544",
+    "offset": 13636,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0575"
+  },
+  {
+    "id": "0x0357f",
+    "offset": 13695,
+    "type": "dialogue",
+    "original": "Taka:\"You have to eat.\"",
+    "translation": "Taka:\"Você tem que comer.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x035c5",
+    "offset": 13765,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0576"
+  },
+  {
+    "id": "0x03600",
+    "offset": 13824,
+    "type": "dialogue",
+    "original": "Taka:\"And you go outside sometimes.\"",
+    "translation": "Taka:\"E sai lá fora de vez em quando.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03660",
+    "offset": 13920,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0577"
+  },
+  {
+    "id": "0x0369b",
+    "offset": 13979,
+    "type": "dialogue",
+    "original": "Taka:\"Kana?\"",
+    "translation": "Taka:\"Kana?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x036cb",
+    "offset": 14027,
+    "type": "dialogue",
+    "original": "Kana:\"...Oniichan?\"",
+    "translation": "Kana:\"...Oniichan?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0578"
+  },
+  {
+    "id": "0x03712",
+    "offset": 14098,
+    "type": "dialogue",
+    "original": "Taka:\"Yeah?\"",
+    "translation": "Taka:\"Sim?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03742",
+    "offset": 14146,
+    "type": "dialogue",
+    "original": "Kana:\"...Are you leaving?\"",
+    "translation": "Kana:\"...Você vai embora?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0579"
+  },
+  {
+    "id": "0x037b2",
+    "offset": 14258,
+    "type": "dialogue",
+    "original": "I'm choked up.",
+    "translation": "Minha garganta dá um nó.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x037eb",
+    "offset": 14315,
+    "type": "dialogue",
+    "original": "Taka:\"I guess... I've got to go back to school... You've got to go back too. Then, we can go together.\"",
+    "translation": "Taka:\"Acho que sim... Tenho que voltar para a escola... Você tem que voltar também. Aí podemos ir juntos.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x038d2",
+    "offset": 14546,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0580"
+  },
+  {
+    "id": "0x0390d",
+    "offset": 14605,
+    "type": "dialogue",
+    "original": "Taka:\"See?\"",
+    "translation": "Taka:\"Está vendo?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03977",
+    "offset": 14711,
+    "type": "dialogue",
+    "original": "Kana:\"...OK.\"",
+    "translation": "Kana:\"...Está bem.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0581"
+  },
+  {
+    "id": "0x039b7",
+    "offset": 14775,
+    "type": "dialogue",
+    "original": "Kana smiles.",
+    "translation": "Kana sorri.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x039e7",
+    "offset": 14823,
+    "type": "dialogue",
+    "original": "Her smile is bright and happy.",
+    "translation": "O sorriso dela é brilhante e feliz.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03a3b",
+    "offset": 14907,
+    "type": "dialogue",
+    "original": "She's so...",
+    "translation": "Ela é tão...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03a84",
+    "offset": 14980,
+    "type": "dialogue",
+    "original": "Mom:\"Let's go. Miki, please take good care of Kana.\"",
+    "translation": "Mãe:\"Vamos indo. Miki, por favor, cuide bem da Kana.\"",
+    "speaker_box": "0b000000",
+    "voice": "Etc0119"
+  },
+  {
+    "id": "0x03b0d",
+    "offset": 15117,
+    "type": "dialogue",
+    "original": "Miki:\"I will.\"",
+    "translation": "Miki:\"Pode deixar.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0038"
+  },
+  {
+    "id": "0x03b8b",
+    "offset": 15243,
+    "type": "dialogue",
+    "original": "The conversation between Mom and Miki brings me back to reality.",
+    "translation": "A conversa entre minha mãe e a Miki me traz de volta à realidade.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03c24",
+    "offset": 15396,
+    "type": "dialogue",
+    "original": "My mother and I get into a taxi.",
+    "translation": "Minha mãe e eu entramos em um táxi.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03c7c",
+    "offset": 15484,
+    "type": "dialogue",
+    "original": "I can see Kana looking at me through the rear window.",
+    "translation": "Consigo ver a Kana olhando para mim pelo vidro traseiro.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03cfe",
+    "offset": 15614,
+    "type": "dialogue",
+    "original": "I wave my hand a little.",
+    "translation": "Aceno um pouco com a mão.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03d8d",
+    "offset": 15757,
+    "type": "dialogue",
+    "original": "Kana:\"......!\"",
+    "translation": "Kana:\"......!\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0582"
+  },
+  {
+    "id": "0x03dcf",
+    "offset": 15823,
+    "type": "dialogue",
+    "original": "Kana suddenly waves back.",
+    "translation": "De repente, a Kana acena de volta.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03e19",
+    "offset": 15897,
+    "type": "dialogue",
+    "original": "I realize I've never visited Kana at the hospital before.",
+    "translation": "Percebo que eu nunca tinha visitado a Kana no hospital antes.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03ea3",
+    "offset": 16035,
+    "type": "dialogue",
+    "original": "Gosh... She's my little sister.",
+    "translation": "Nossa... Ela é minha irmã mais nova.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03ef9",
+    "offset": 16121,
+    "type": "dialogue",
+    "original": "I've always been jealous of the attention she got because of her condition, but not anymore.",
+    "translation": "Sempre tive ciúme da atenção que ela recebia por causa da doença dela, mas não tenho mais.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03fca",
+    "offset": 16330,
+    "type": "dialogue",
+    "original": "I decided to put all that behind me, starting now.",
+    "translation": "Decidi deixar tudo isso para trás, a partir de agora.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04061",
+    "offset": 16481,
+    "type": "dialogue",
+    "original": "No matter how much my parents over-protected Kana from in the future, it didn't bother me. ",
+    "translation": "Não importava o quanto meus pais superprotegessem a Kana dali em diante, isso não me incomodava mais. ",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0414f",
+    "offset": 16719,
+    "type": "dialogue",
+    "original": "I'll come back to see her.",
+    "translation": "Vou voltar para vê-la.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x041a0",
+    "offset": 16800,
+    "type": "dialogue",
+    "original": "At least I thought I would.",
+    "translation": "Pelo menos achei que voltaria.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0bd86",
+    "offset": 48518,
+    "type": "dialogue",
+    "original": "GDL ERROR. ABORT THIS PROCESS.",
+    "translation": "ERRO DE GDL. ABORTANDO ESTE PROCESSO."
+  }
+]

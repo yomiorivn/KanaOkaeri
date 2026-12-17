@@ -1,0 +1,603 @@
+[
+  {
+    "id": "0x00047",
+    "offset": 71,
+    "type": "title",
+    "original": "College�EThinking About Kana",
+    "translation": "Faculdade - Pensando na Kana"
+  },
+  {
+    "id": "0x00086",
+    "offset": 134,
+    "type": "dialogue",
+    "original": "I walk down the hallway and think,",
+    "translation": "Caminho pelo corredor e penso,",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x000fd",
+    "offset": 253,
+    "type": "dialogue",
+    "original": "About Kana.",
+    "translation": "Na Kana.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00146",
+    "offset": 326,
+    "type": "dialogue",
+    "original": "Chronic renal insufficiency is different from acute renal insufficiency.",
+    "translation": "Insuficiência renal crônica é diferente de insuficiência renal aguda.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x001ef",
+    "offset": 495,
+    "type": "dialogue",
+    "original": "An acute disease can be cured, once over the peak.",
+    "translation": "Uma doença aguda pode ser curada depois que passa o pico.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0026b",
+    "offset": 619,
+    "type": "dialogue",
+    "original": "However, a chronic disease is a different story.",
+    "translation": "Mas uma doença crônica é outra história.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x002e3",
+    "offset": 739,
+    "type": "dialogue",
+    "original": "It slowly spreads and eventually results in death.",
+    "translation": "Ela se espalha devagar e, por fim, resulta em morte.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0037a",
+    "offset": 890,
+    "type": "dialogue",
+    "original": "Kana is slowly climbing a staircase, one step at a time, with only one result waiting for her.",
+    "translation": "A Kana está subindo uma escada devagar, um degrau de cada vez, com apenas um resultado à espera dela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0046a",
+    "offset": 1130,
+    "type": "dialogue",
+    "original": "October is approaching.",
+    "translation": "Outubro está se aproximando.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x004cb",
+    "offset": 1227,
+    "type": "dialogue",
+    "original": "It's been 6 months since we were told Kana would die.",
+    "translation": "Já se passaram seis meses desde que nos disseram que a Kana ia morrer.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00568",
+    "offset": 1384,
+    "type": "dialogue",
+    "original": "Why? How did I forget?",
+    "translation": "Por quê? Como foi que eu esqueci?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x005c7",
+    "offset": 1479,
+    "type": "dialogue",
+    "original": "I had totally forgotten that she has a countdown to the end of her life.",
+    "translation": "Eu tinha me esquecido completamente de que ela tem uma contagem regressiva até o fim da vida.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x006c7",
+    "offset": 1735,
+    "type": "dialogue",
+    "original": "Miki:\"Taka.\"",
+    "translation": "Miki:\"Taka.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0125"
+  },
+  {
+    "id": "0x00700",
+    "offset": 1792,
+    "type": "dialogue",
+    "original": "Taka:\"Miki...\"",
+    "translation": "Taka:\"Miki...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00734",
+    "offset": 1844,
+    "type": "dialogue",
+    "original": "Miki:\"Can you please come this way?\"",
+    "translation": "Miki:\"Você pode vir por aqui, por favor?\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0126"
+  },
+  {
+    "id": "0x007f4",
+    "offset": 2036,
+    "type": "dialogue",
+    "original": "She takes me out to the lobby.",
+    "translation": "Ela me leva até o saguão.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00848",
+    "offset": 2120,
+    "type": "dialogue",
+    "original": "She looks at me seriously.",
+    "translation": "Ela olha séria para mim.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x008af",
+    "offset": 2223,
+    "type": "dialogue",
+    "original": "Taka:\"It's about Kana, right?\"",
+    "translation": "Taka:\"É sobre a Kana, não é?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00903",
+    "offset": 2307,
+    "type": "dialogue",
+    "original": "Miki:\"......\"",
+    "translation": "Miki:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0127"
+  },
+  {
+    "id": "0x0093e",
+    "offset": 2366,
+    "type": "dialogue",
+    "original": "Taka:\"What's going to happen to her?\"",
+    "translation": "Taka:\"O que vai acontecer com ela?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x009bb",
+    "offset": 2491,
+    "type": "dialogue",
+    "original": "I ask her calmly.",
+    "translation": "Pergunto com calma.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x009f5",
+    "offset": 2549,
+    "type": "dialogue",
+    "original": "......",
+    "translation": "......",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00a19",
+    "offset": 2585,
+    "type": "dialogue",
+    "original": "Miki answers back,",
+    "translation": "A Miki responde:",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00aac",
+    "offset": 2732,
+    "type": "dialogue",
+    "original": "Miki:\"Her condition is...progressing...\"",
+    "translation": "Miki:\"O quadro dela está... avançando...\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0128"
+  },
+  {
+    "id": "0x00b38",
+    "offset": 2872,
+    "type": "dialogue",
+    "original": "I knew it.",
+    "translation": "Eu sabia.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00b64",
+    "offset": 2916,
+    "type": "dialogue",
+    "original": "I knew it, but I didn't want to accept it.",
+    "translation": "Eu sabia, mas não queria aceitar.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00beb",
+    "offset": 3051,
+    "type": "dialogue",
+    "original": "Taka:\"How much longer...\"",
+    "translation": "Taka:\"Quanto tempo mais...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00c35",
+    "offset": 3125,
+    "type": "dialogue",
+    "original": "Miki:\"......\"",
+    "translation": "Miki:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0129"
+  },
+  {
+    "id": "0x00c70",
+    "offset": 3184,
+    "type": "dialogue",
+    "original": "Taka:\"How much longer does she have to live?\"",
+    "translation": "Taka:\"Quanto tempo mais ela tem de vida?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00ce2",
+    "offset": 3298,
+    "type": "dialogue",
+    "original": "Miki:\"She coughed up blood twice.\"",
+    "translation": "Miki:\"Ela tossiu sangue duas vezes.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0130"
+  },
+  {
+    "id": "0x00d66",
+    "offset": 3430,
+    "type": "dialogue",
+    "original": "......",
+    "translation": "......",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00da5",
+    "offset": 3493,
+    "type": "dialogue",
+    "original": "I want to scream.",
+    "translation": "Tenho vontade de gritar.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00dfe",
+    "offset": 3582,
+    "type": "dialogue",
+    "original": "Taka:\"She never did that before.\"",
+    "translation": "Taka:\"Ela nunca tinha feito isso antes.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00e73",
+    "offset": 3699,
+    "type": "dialogue",
+    "original": "To my knowledge, she's never done that.",
+    "translation": "Que eu saiba, ela nunca fez isso.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00ed9",
+    "offset": 3801,
+    "type": "dialogue",
+    "original": "Sure she's coughed, but not blood.",
+    "translation": "Claro que já tossiu, mas nunca sangue.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00f50",
+    "offset": 3920,
+    "type": "dialogue",
+    "original": "Miki:\"She had anemia, right?\"",
+    "translation": "Miki:\"Ela tinha anemia, não tinha?\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0131"
+  },
+  {
+    "id": "0x00fab",
+    "offset": 4011,
+    "type": "dialogue",
+    "original": "Taka:\"Correct.\"",
+    "translation": "Taka:\"Sim.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00fe1",
+    "offset": 4065,
+    "type": "dialogue",
+    "original": "Miki:\"Kana's blood isn't acting normal. It wouldn't be strange for her to bleed from her stomach or her duodenum at anytime.\"",
+    "translation": "Miki:\"O sangue da Kana não está funcionando normalmente. Não seria estranho ela ter um sangramento no estômago ou no duodeno a qualquer momento.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0132"
+  },
+  {
+    "id": "0x010fd",
+    "offset": 4349,
+    "type": "dialogue",
+    "original": "Taka:\"What?\"",
+    "translation": "Taka:\"O quê?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0112d",
+    "offset": 4397,
+    "type": "dialogue",
+    "original": "Miki:\"If she loses that much blood again...\"",
+    "translation": "Miki:\"Se ela perder tanto sangue assim de novo...\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0133"
+  },
+  {
+    "id": "0x011c1",
+    "offset": 4545,
+    "type": "dialogue",
+    "original": "I don't want to hear the words.",
+    "translation": "Não quero ouvir essas palavras.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01217",
+    "offset": 4631,
+    "type": "dialogue",
+    "original": "But Miki says it.",
+    "translation": "Mas a Miki diz.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01251",
+    "offset": 4689,
+    "type": "dialogue",
+    "original": "Miki tears up and tells me,",
+    "translation": "Os olhos da Miki se enchem de lágrimas e ela me diz:",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x012f6",
+    "offset": 4854,
+    "type": "dialogue",
+    "original": "Miki:\"She will die.\"",
+    "translation": "Miki:\"Ela vai morrer.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0134"
+  },
+  {
+    "id": "0x0133f",
+    "offset": 4927,
+    "type": "dialogue",
+    "original": "Taka:\"......\"",
+    "translation": "Taka:\"......\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0138c",
+    "offset": 5004,
+    "type": "dialogue",
+    "original": "I feel so empty.",
+    "translation": "Eu me sinto tão vazio.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x013df",
+    "offset": 5087,
+    "type": "dialogue",
+    "original": "Miki:\"I don't know when it's going to happen, so...\"",
+    "translation": "Miki:\"Não sei quando isso vai acontecer, então...\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0135"
+  },
+  {
+    "id": "0x01468",
+    "offset": 5224,
+    "type": "dialogue",
+    "original": "Taka:\"......\"",
+    "translation": "Taka:\"......\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0149a",
+    "offset": 5274,
+    "type": "dialogue",
+    "original": "Miki:\"Ask your parents to let Kana out of the hospital one last time...\"",
+    "translation": "Miki:\"Peça aos seus pais que deixem a Kana sair do hospital uma última vez...\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0136"
+  },
+  {
+    "id": "0x0154c",
+    "offset": 5452,
+    "type": "dialogue",
+    "original": "Taka:\"Don't say it's her last!\"",
+    "translation": "Taka:\"Não diga que é a última!\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x015a2",
+    "offset": 5538,
+    "type": "dialogue",
+    "original": "Miki:\"......\"",
+    "translation": "Miki:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0137"
+  },
+  {
+    "id": "0x015f8",
+    "offset": 5624,
+    "type": "dialogue",
+    "original": "I'm the one who wants to cry.",
+    "translation": "Sou eu quem quer chorar.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01665",
+    "offset": 5733,
+    "type": "dialogue",
+    "original": "But why can't I cry?",
+    "translation": "Mas por que não consigo chorar?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x016a5",
+    "offset": 5797,
+    "type": "dialogue",
+    "original": "I always let it build up inside me until I feel like I'm going to explode.",
+    "translation": "Eu sempre deixo tudo se acumular dentro de mim até parecer que vou explodir.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0176d",
+    "offset": 5997,
+    "type": "dialogue",
+    "original": "Taka:\"When will she be able to leave?\"",
+    "translation": "Taka:\"Quando ela vai poder sair?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x017ec",
+    "offset": 6124,
+    "type": "dialogue",
+    "original": "Miki holds her tears and says,",
+    "translation": "A Miki segura as lágrimas e diz:",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0185b",
+    "offset": 6235,
+    "type": "dialogue",
+    "original": "Miki:\"Probably around next week.\"",
+    "translation": "Miki:\"Provavelmente na semana que vem.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0138"
+  },
+  {
+    "id": "0x018be",
+    "offset": 6334,
+    "type": "dialogue",
+    "original": "Taka:\"......\"",
+    "translation": "Taka:\"......\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x018f0",
+    "offset": 6384,
+    "type": "dialogue",
+    "original": "Miki:\"Taka, can you promise me that you'll stay with her everyday?\"",
+    "translation": "Miki:\"Taka, pode me prometer que vai ficar com ela todos os dias?\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0139"
+  },
+  {
+    "id": "0x01998",
+    "offset": 6552,
+    "type": "dialogue",
+    "original": "Taka:\"Of course, after what I've heard...\"",
+    "translation": "Taka:\"Claro, depois do que eu ouvi...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01a04",
+    "offset": 6660,
+    "type": "dialogue",
+    "original": "Miki:\"I can't bear to look at Kana anymore...\"",
+    "translation": "Miki:\"Não suporto mais olhar para a Kana...\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0140"
+  },
+  {
+    "id": "0x01a9c",
+    "offset": 6812,
+    "type": "dialogue",
+    "original": "Taka:\"Please look in on her, every possible second you can spare.\"",
+    "translation": "Taka:\"Por favor, cuide dela em cada segundo livre que puder.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01b39",
+    "offset": 6969,
+    "type": "dialogue",
+    "original": "Miki:\"Taka...\"",
+    "translation": "Miki:\"Taka...\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0141"
+  },
+  {
+    "id": "0x01b76",
+    "offset": 7030,
+    "type": "dialogue",
+    "original": "Taka:\"Please, take care of Kana...\"",
+    "translation": "Taka:\"Por favor, cuide da Kana...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01bd4",
+    "offset": 7124,
+    "type": "dialogue",
+    "original": "Miki:\".........\"",
+    "translation": "Miki:\".........\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0142"
+  },
+  {
+    "id": "0x01c30",
+    "offset": 7216,
+    "type": "dialogue",
+    "original": "That's right.",
+    "translation": "É verdade.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01c62",
+    "offset": 7266,
+    "type": "dialogue",
+    "original": "Kana was her very first patient.",
+    "translation": "A Kana foi a primeira paciente dela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01cba",
+    "offset": 7354,
+    "type": "dialogue",
+    "original": "Since she first started off as a nurse, she always took care of Kana.",
+    "translation": "Desde que começou como enfermeira, ela sempre cuidou da Kana.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01d5d",
+    "offset": 7517,
+    "type": "dialogue",
+    "original": "She must think of Kana as her sister.",
+    "translation": "Ela deve ver a Kana como uma irmã.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01dda",
+    "offset": 7642,
+    "type": "dialogue",
+    "original": "I thank her for her kindness and concern.",
+    "translation": "Agradeço pela gentileza e preocupação dela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01e63",
+    "offset": 7779,
+    "type": "dialogue",
+    "original": "Taka:\"Thanks for everything you've done for us, Miki.\"",
+    "translation": "Taka:\"Obrigado por tudo o que você fez por nós, Miki.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01ee7",
+    "offset": 7911,
+    "type": "dialogue",
+    "original": "Miki:\"Uwaaaaa!!!!!\"",
+    "translation": "Miki:\"Uaaaaa!!!!!\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0143"
+  },
+  {
+    "id": "0x09ac6",
+    "offset": 39622,
+    "type": "dialogue",
+    "original": "GDL ERROR. ABORT THIS PROCESS.",
+    "translation": "ERRO DE GDL. ABORTANDO ESTE PROCESSO."
+  }
+]

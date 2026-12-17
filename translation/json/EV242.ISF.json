@@ -1,0 +1,824 @@
+[
+  {
+    "id": "0x00047",
+    "offset": 71,
+    "type": "title",
+    "original": "Childhood�EA Mysterious Present",
+    "translation": "Infância - Presente Misterioso"
+  },
+  {
+    "id": "0x00089",
+    "offset": 137,
+    "type": "dialogue",
+    "original": "Teacher:\"...and the water expands when its heated...\"",
+    "translation": "Professora:\"...e a água se expande quando é aquecida...\"",
+    "speaker_box": "0b000000",
+    "voice": "Etc0141"
+  },
+  {
+    "id": "0x00119",
+    "offset": 281,
+    "type": "dialogue",
+    "original": "It's a science class.",
+    "translation": "É aula de ciências.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0015b",
+    "offset": 347,
+    "type": "dialogue",
+    "original": "Lunch break will start in ten minutes.",
+    "translation": "O intervalo do almoço vai começar em dez minutos.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x001da",
+    "offset": 474,
+    "type": "dialogue",
+    "original": "TAP-TAP.",
+    "translation": "TOC-TOC.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00207",
+    "offset": 519,
+    "type": "dialogue",
+    "original": "Ikuro taps my back.",
+    "translation": "Ikuro dá uns tapinhas nas minhas costas.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0024a",
+    "offset": 586,
+    "type": "dialogue",
+    "original": "Taka:\"...What?\"",
+    "translation": "Taka:\"...Que foi?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00280",
+    "offset": 640,
+    "type": "dialogue",
+    "original": "Ikuro:\"Sorry for interrupting you, but can I borrow your eraser?\"",
+    "translation": "Ikuro:\"Desculpa atrapalhar, mas posso pegar a sua borracha emprestada?\"",
+    "speaker_box": "0b000000",
+    "voice": "Iku0012"
+  },
+  {
+    "id": "0x00324",
+    "offset": 804,
+    "type": "dialogue",
+    "original": "Taka:\"Sure...what happened to yours?\"",
+    "translation": "Taka:\"Pode... o que aconteceu com a sua?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00386",
+    "offset": 902,
+    "type": "dialogue",
+    "original": "Ikuro:\"Masa ate it.\"",
+    "translation": "Ikuro:\"O Masa comeu.\"",
+    "speaker_box": "0b000000",
+    "voice": "Iku0013"
+  },
+  {
+    "id": "0x003cf",
+    "offset": 975,
+    "type": "dialogue",
+    "original": "Taka:\"That bastard...\"",
+    "translation": "Taka:\"Aquele desgraçado...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0042e",
+    "offset": 1070,
+    "type": "dialogue",
+    "original": "I'm disgusted and pass my eraser to Ikuro.",
+    "translation": "Fico enojado e passo a minha borracha para o Ikuro.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0049f",
+    "offset": 1183,
+    "type": "dialogue",
+    "original": "Taka:\"You can cut it in two pieces.\"",
+    "translation": "Taka:\"Pode cortar em dois pedaços.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x004ff",
+    "offset": 1279,
+    "type": "dialogue",
+    "original": "Ikuro:\"Thank you.\"",
+    "translation": "Ikuro:\"Obrigado.\"",
+    "speaker_box": "0b000000",
+    "voice": "Iku0014"
+  },
+  {
+    "id": "0x00549",
+    "offset": 1353,
+    "type": "dialogue",
+    "original": "Ikuro takes a ruler out of his pen case and starts cutting my eraser with it.",
+    "translation": "Ikuro tira uma régua do estojo e começa a cortar a minha borracha com ela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00617",
+    "offset": 1559,
+    "type": "dialogue",
+    "original": "Ikuro:\"I don't need that much. I just need a bit.\"",
+    "translation": "Ikuro:\"Não preciso de tanto. Só preciso de um pouco.\"",
+    "speaker_box": "0b000000",
+    "voice": "Iku0015"
+  },
+  {
+    "id": "0x0069c",
+    "offset": 1692,
+    "type": "dialogue",
+    "original": "Taka:\"Alright.\"",
+    "translation": "Taka:\"Tudo bem.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x006d2",
+    "offset": 1746,
+    "type": "dialogue",
+    "original": "Ikuro:\"This is...hard.\"",
+    "translation": "Ikuro:\"Está... difícil.\"",
+    "speaker_box": "0b000000",
+    "voice": "Iku0016"
+  },
+  {
+    "id": "0x00721",
+    "offset": 1825,
+    "type": "dialogue",
+    "original": "Taka:\"Yeah. It's not a regular one.\"",
+    "translation": "Taka:\"É. Não é uma borracha comum.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00781",
+    "offset": 1921,
+    "type": "dialogue",
+    "original": "Ikuro:\"Mmm...\"",
+    "translation": "Ikuro:\"Hum...\"",
+    "speaker_box": "0b000000",
+    "voice": "Iku0017"
+  },
+  {
+    "id": "0x007c3",
+    "offset": 1987,
+    "type": "dialogue",
+    "original": "Ikuro's having a hard time.",
+    "translation": "Ikuro está tendo dificuldade.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0082c",
+    "offset": 2092,
+    "type": "dialogue",
+    "original": "Taka:\"Hey, don't be in a rush...\"",
+    "translation": "Taka:\"Ei, não tenha pressa...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00886",
+    "offset": 2182,
+    "type": "dialogue",
+    "original": "Ikuro:\"Okay...I'm almost there...\"",
+    "translation": "Ikuro:\"Certo... estou quase lá...\"",
+    "speaker_box": "0b000000",
+    "voice": "Iku0018"
+  },
+  {
+    "id": "0x008eb",
+    "offset": 2283,
+    "type": "dialogue",
+    "original": "Taka:\"You're going to get hurt.\"",
+    "translation": "Taka:\"Você vai se machucar.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00943",
+    "offset": 2371,
+    "type": "dialogue",
+    "original": "Ikuro:\"Don't worry...urgh...\"",
+    "translation": "Ikuro:\"Não se preocupe... argh...\"",
+    "speaker_box": "0b000000",
+    "voice": "Iku0019"
+  },
+  {
+    "id": "0x009bd",
+    "offset": 2493,
+    "type": "dialogue",
+    "original": "SNAP! A sound echoes in the classroom with Ikuro's agony.",
+    "translation": "PLAC! Um estalo ecoa pela sala de aula junto com a agonia do Ikuro.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00a47",
+    "offset": 2631,
+    "type": "dialogue",
+    "original": "Now we're the focus of attention.",
+    "translation": "Agora viramos o centro das atenções.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00aa1",
+    "offset": 2721,
+    "type": "dialogue",
+    "original": "Then,",
+    "translation": "Então,",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00ac3",
+    "offset": 2755,
+    "type": "dialogue",
+    "original": "The ruler flicks the eraser out the window, into the blue yonder.",
+    "translation": "A régua lança a borracha pela janela, para longe no céu azul.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00b79",
+    "offset": 2937,
+    "type": "dialogue",
+    "original": "Taka:\"...............\"",
+    "translation": "Taka:\"...............\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00bbd",
+    "offset": 3005,
+    "type": "dialogue",
+    "original": "Ikuro:\"...............\"",
+    "translation": "Ikuro:\"...............\"",
+    "speaker_box": "0b000000",
+    "voice": "Iku0020"
+  },
+  {
+    "id": "0x00c27",
+    "offset": 3111,
+    "type": "dialogue",
+    "original": "I hear a cackle.",
+    "translation": "Ouço um cacarejo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00c5f",
+    "offset": 3167,
+    "type": "dialogue",
+    "original": "It must be a hen in the school yard.",
+    "translation": "Deve ser uma galinha no pátio da escola.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00cda",
+    "offset": 3290,
+    "type": "dialogue",
+    "original": "Teacher:\"You boys are bad.\"",
+    "translation": "Professora:\"Vocês dois são terríveis.\"",
+    "speaker_box": "0b000000",
+    "voice": "Etc0142"
+  },
+  {
+    "id": "0x00d36",
+    "offset": 3382,
+    "type": "dialogue",
+    "original": "She taps our heads and gives us extra problems to solve.",
+    "translation": "Ela dá um tapinha na nossa cabeça e passa exercícios extras para resolvermos.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00e3f",
+    "offset": 3647,
+    "type": "dialogue",
+    "original": "Taka:\"...Hey.\"",
+    "translation": "Taka:\"...Ei.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00e73",
+    "offset": 3699,
+    "type": "dialogue",
+    "original": "Ikuro:\"Sorry. I'll get you a new eraser.\"",
+    "translation": "Ikuro:\"Desculpa. Vou conseguir uma borracha nova para você.\"",
+    "speaker_box": "0b000000",
+    "voice": "Iku0021"
+  },
+  {
+    "id": "0x00ee6",
+    "offset": 3814,
+    "type": "dialogue",
+    "original": "Taka:\"Don't worry about it...\"",
+    "translation": "Taka:\"Não se preocupe com isso...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00f3a",
+    "offset": 3898,
+    "type": "dialogue",
+    "original": "Ikuro:\"What are we going to do in the next class?\"",
+    "translation": "Ikuro:\"O que vamos fazer na próxima aula?\"",
+    "speaker_box": "0b000000",
+    "voice": "Iku0022"
+  },
+  {
+    "id": "0x00fbf",
+    "offset": 4031,
+    "type": "dialogue",
+    "original": "Taka:\"We won't misspell...then we won't need an eraser.\"",
+    "translation": "Taka:\"Não vamos errar nada... aí não vamos precisar de borracha.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01078",
+    "offset": 4216,
+    "type": "dialogue",
+    "original": "However...",
+    "translation": "Porém...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x010eb",
+    "offset": 4331,
+    "type": "dialogue",
+    "original": "Taka:\"...Oh?\"",
+    "translation": "Taka:\"...Ué?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01122",
+    "offset": 4386,
+    "type": "dialogue",
+    "original": "I find an eraser on my desk five minutes before the next class.",
+    "translation": "Encontro uma borracha em cima da minha carteira cinco minutos antes da próxima aula.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x011d4",
+    "offset": 4564,
+    "type": "dialogue",
+    "original": "Taka:\"Yo, Ikuro.\"",
+    "translation": "Taka:\"Ei, Ikuro.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0124a",
+    "offset": 4682,
+    "type": "dialogue",
+    "original": "Ikuro:\"What?\"",
+    "translation": "Ikuro:\"O quê?\"",
+    "speaker_box": "0b000000",
+    "voice": "Iku0023"
+  },
+  {
+    "id": "0x01285",
+    "offset": 4741,
+    "type": "dialogue",
+    "original": "Taka:\"You didn't buy me an eraser, did you?\"",
+    "translation": "Taka:\"Você não comprou uma borracha para mim, comprou?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x012f5",
+    "offset": 4853,
+    "type": "dialogue",
+    "original": "Ikuro:\"An eraser...are you still angry with me? You want me to buy a new one?\"",
+    "translation": "Ikuro:\"Uma borracha... ainda está bravo comigo? Quer que eu compre uma nova?\"",
+    "speaker_box": "0b000000",
+    "voice": "Iku0024"
+  },
+  {
+    "id": "0x013b3",
+    "offset": 5043,
+    "type": "dialogue",
+    "original": "Taka:\"No, not that...\"",
+    "translation": "Taka:\"Não, não é isso...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0143e",
+    "offset": 5182,
+    "type": "dialogue",
+    "original": "It's not Ikuro, then.",
+    "translation": "Então não foi o Ikuro.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01480",
+    "offset": 5248,
+    "type": "dialogue",
+    "original": "It's a brand-new, fancy looking, pink little eraser.",
+    "translation": "É uma borrachinha rosa, novinha em folha e toda bonitinha.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01500",
+    "offset": 5376,
+    "type": "dialogue",
+    "original": "The eraser is wrapped in plastic and has some cartoon character on it.",
+    "translation": "A borracha está embalada no plástico e tem algum personagem de desenho animado nela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x015a5",
+    "offset": 5541,
+    "type": "dialogue",
+    "original": "It's made for girls.",
+    "translation": "É coisa de menina.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x015e5",
+    "offset": 5605,
+    "type": "dialogue",
+    "original": "Who put it on my desk?",
+    "translation": "Quem colocou isso na minha carteira?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01644",
+    "offset": 5700,
+    "type": "dialogue",
+    "original": "Nobody comes forward to claim ownership of it.",
+    "translation": "Ninguém aparece para dizer que é dona dela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x016b8",
+    "offset": 5816,
+    "type": "dialogue",
+    "original": "I'm suspicious, but I use the eraser anyway.",
+    "translation": "Fico desconfiado, mas uso a borracha mesmo assim.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01773",
+    "offset": 6003,
+    "type": "dialogue",
+    "original": "After attending the school lunch committee meeting, I find a pouch with a mouse patch in my locker.",
+    "translation": "Depois de participar da reunião do comitê do almoço escolar, encontro um saquinho com um aplique de ratinho no meu armário.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01857",
+    "offset": 6231,
+    "type": "dialogue",
+    "original": "Taka:\"...............\"",
+    "translation": "Taka:\"...............\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x018a0",
+    "offset": 6304,
+    "type": "dialogue",
+    "original": "I take it out and check the inside.",
+    "translation": "Pego e olho o que tem dentro.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01949",
+    "offset": 6473,
+    "type": "dialogue",
+    "original": "I find...a doll.",
+    "translation": "Encontro... uma boneca.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01986",
+    "offset": 6534,
+    "type": "dialogue",
+    "original": "It's a hand-made doll with colorful felt clothes.",
+    "translation": "É uma boneca feita à mão com roupinhas coloridas de feltro.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01a00",
+    "offset": 6656,
+    "type": "dialogue",
+    "original": "Some parts are out of shape, but it looks good, overall.",
+    "translation": "Algumas partes estão meio tortas, mas no geral ficou boa.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01a8d",
+    "offset": 6797,
+    "type": "dialogue",
+    "original": "Taka:\"What's this...?\"",
+    "translation": "Taka:\"O que é isso...?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01aec",
+    "offset": 6892,
+    "type": "dialogue",
+    "original": "I look around.",
+    "translation": "Olho ao redor.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01b20",
+    "offset": 6944,
+    "type": "dialogue",
+    "original": "I don't see anyone.",
+    "translation": "Não vejo ninguém.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01b5e",
+    "offset": 7006,
+    "type": "dialogue",
+    "original": "I think it must be a mistake.",
+    "translation": "Acho que deve ser um engano.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01bb0",
+    "offset": 7088,
+    "type": "dialogue",
+    "original": "Girls might exchange their 'masterpieces' among friends, but...",
+    "translation": "As meninas podem até trocar suas \"obras-primas\" entre amigas, mas...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01c47",
+    "offset": 7239,
+    "type": "dialogue",
+    "original": "I don't see a nametag on the pouch.",
+    "translation": "Não vejo nenhuma etiqueta com nome no saquinho.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01ca5",
+    "offset": 7333,
+    "type": "dialogue",
+    "original": "The doll has a girl's shape.",
+    "translation": "A boneca tem formato de menina.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01cf5",
+    "offset": 7413,
+    "type": "dialogue",
+    "original": "I can't leave it here...but I can't return it either.",
+    "translation": "Não posso deixar aqui... mas também não posso devolver.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01d92",
+    "offset": 7570,
+    "type": "dialogue",
+    "original": "If,",
+    "translation": "Se,",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01db5",
+    "offset": 7605,
+    "type": "dialogue",
+    "original": "My classmates find this...",
+    "translation": "Os meus colegas encontrarem isso...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01e1d",
+    "offset": 7709,
+    "type": "dialogue",
+    "original": "Expected Results: Part 1",
+    "translation": "Resultados Esperados: Parte 1",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01e6a",
+    "offset": 7786,
+    "type": "dialogue",
+    "original": "Student A:\"Hey, look! Taka's got a present from a girl! It's a doll! Oh, it's true love, whew! Hey, everybody, look!\"",
+    "translation": "Aluno A:\"Ei, olhem! O Taka ganhou um presente de uma menina! É uma boneca! Oh, é amor verdadeiro, uau! Ei, todo mundo, olhem só!\"",
+    "speaker_box": "0b000000",
+    "voice": "Etc0143"
+  },
+  {
+    "id": "0x01f91",
+    "offset": 8081,
+    "type": "dialogue",
+    "original": "Expected Results: Part 2",
+    "translation": "Resultados Esperados: Parte 2",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01fde",
+    "offset": 8158,
+    "type": "dialogue",
+    "original": "Student A:\"Yo, who gave it to you? Tell us, who is it from? We won't tell anybody. You don't know? You liar! Okay, you won't tell us, we won't let you in our group. Hey, everybody listen up! Taka's no longer our friend...\"",
+    "translation": "Aluno A:\"Ei, quem te deu isso? Fala, de quem é? A gente não conta para ninguém. Não sabe? Seu mentiroso! Tudo bem, não quer contar, não vamos te deixar no nosso grupo. Ei, pessoal, escutem! O Taka não é mais nosso amigo...\"",
+    "speaker_box": "0b000000",
+    "voice": "Etc0144"
+  },
+  {
+    "id": "0x021d7",
+    "offset": 8663,
+    "type": "dialogue",
+    "original": "Expected Results: Part 3",
+    "translation": "Resultados Esperados: Parte 3",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02224",
+    "offset": 8740,
+    "type": "dialogue",
+    "original": "Student A:\"Everybody look! This is Taka's love doll! Hey, knock it off, Taka... Think fast! Catch this and don't give it back to Taka...\"",
+    "translation": "Aluno A:\"Olhem só, pessoal! Essa é a boneca do amor do Taka! Ei, para com isso, Taka... Pega rápido! Segura e não devolve para o Taka...\"",
+    "speaker_box": "0b000000",
+    "voice": "Etc0145"
+  },
+  {
+    "id": "0x02373",
+    "offset": 9075,
+    "type": "dialogue",
+    "original": "Taka:\"Oh, man...\"",
+    "translation": "Taka:\"Ah, droga...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x023b2",
+    "offset": 9138,
+    "type": "dialogue",
+    "original": "I'm getting depressed.",
+    "translation": "Estou ficando deprimido.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x023f6",
+    "offset": 9206,
+    "type": "dialogue",
+    "original": "It seems there's only a few choices left.",
+    "translation": "Parece que só restam poucas opções.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0247e",
+    "offset": 9342,
+    "type": "choice",
+    "original": "Secretly take it home.",
+    "translation": "Levar para casa escondido."
+  },
+  {
+    "id": "0x024a8",
+    "offset": 9384,
+    "type": "choice",
+    "original": "Throw it away.",
+    "translation": "Jogar fora."
+  },
+  {
+    "id": "0x02509",
+    "offset": 9481,
+    "type": "dialogue",
+    "original": "...What can I do?",
+    "translation": "...O que posso fazer?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02573",
+    "offset": 9587,
+    "type": "dialogue",
+    "original": "I throw the pouch in my satchel and rush home.",
+    "translation": "Jogo o saquinho na mochila e vou correndo para casa.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x025e7",
+    "offset": 9703,
+    "type": "dialogue",
+    "original": "I feel strange.",
+    "translation": "Sinto uma coisa estranha.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0261d",
+    "offset": 9757,
+    "type": "dialogue",
+    "original": "Then it hits me.",
+    "translation": "Então me dou conta.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02655",
+    "offset": 9813,
+    "type": "dialogue",
+    "original": "The doll has big, cat-like eyes.",
+    "translation": "A boneca tem olhos grandes, parecidos com os de um gato.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x026ad",
+    "offset": 9901,
+    "type": "dialogue",
+    "original": "I know one girl who has eyes like this...",
+    "translation": "Conheço uma menina que tem olhos assim...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02717",
+    "offset": 10007,
+    "type": "dialogue",
+    "original": "However, I try to run without thinking about anything.",
+    "translation": "Porém, tento correr sem pensar em nada.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0279b",
+    "offset": 10139,
+    "type": "dialogue",
+    "original": "I just run.",
+    "translation": "Apenas corro.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x027c9",
+    "offset": 10185,
+    "type": "dialogue",
+    "original": "I feel something hostile wriggling deep inside my heart.",
+    "translation": "Sinto algo hostil se remexendo lá no fundo do meu coração.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02881",
+    "offset": 10369,
+    "type": "dialogue",
+    "original": "The doll's eyes look like a feline.",
+    "translation": "Os olhos da boneca parecem os de um felino.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x028df",
+    "offset": 10463,
+    "type": "dialogue",
+    "original": "...I don't like them.",
+    "translation": "...Não gosto deles.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02951",
+    "offset": 10577,
+    "type": "dialogue",
+    "original": "I leave the school as I throw the pouch in my satchel.",
+    "translation": "Saio da escola jogando o saquinho na mochila.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x029d5",
+    "offset": 10709,
+    "type": "dialogue",
+    "original": "I head to an incinerator located in the back of the building.",
+    "translation": "Vou até um incinerador que fica nos fundos do prédio.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02a68",
+    "offset": 10856,
+    "type": "dialogue",
+    "original": "I don't see the janitor.",
+    "translation": "Não vejo o zelador.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02ab0",
+    "offset": 10928,
+    "type": "dialogue",
+    "original": "Smoke is coming out of it.",
+    "translation": "Está saindo fumaça dele.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02afc",
+    "offset": 11004,
+    "type": "dialogue",
+    "original": "I throw the doll in the furnace.",
+    "translation": "Jogo a boneca na fornalha.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02b54",
+    "offset": 11092,
+    "type": "dialogue",
+    "original": "I feel some guilt...of course.",
+    "translation": "Sinto um pouco de culpa... claro.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02ba8",
+    "offset": 11176,
+    "type": "dialogue",
+    "original": "However, I don't want any trouble, either.",
+    "translation": "Porém, também não quero arrumar problema.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0a7ac",
+    "offset": 42924,
+    "type": "dialogue",
+    "original": "GDL ERROR. ABORT THIS PROCESS.",
+    "translation": "ERRO DE GDL. ABORTANDO ESTE PROCESSO."
+  }
+]

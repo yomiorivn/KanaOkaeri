@@ -1,0 +1,16 @@
+# Ignorar arquivos pesados/binários do jogo original
+DATA
+GGD
+ISF
+ISF.bak
+SE
+VOICE
+WMSC
+DOLOGO.mpg
+KANAOKA.*
+*.exe
+*.dll
+KanaOkaeri/
+Uninstall/
+__pycache__/
+*.pyc

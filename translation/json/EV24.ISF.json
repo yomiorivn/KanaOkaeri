@@ -1,0 +1,931 @@
+[
+  {
+    "id": "0x00047",
+    "offset": 71,
+    "type": "title",
+    "original": "Childhood�EVisiting Days",
+    "translation": "Infância - Dias de Visita"
+  },
+  {
+    "id": "0x00082",
+    "offset": 130,
+    "type": "dialogue",
+    "original": "I visited Kana in the hospital often.",
+    "translation": "Eu visitava a Kana no hospital com frequência.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x000e4",
+    "offset": 228,
+    "type": "dialogue",
+    "original": "I didn't see her even when I was ordered to do so by my parents before, but I've really changed lately.",
+    "translation": "Antes eu não ia vê-la nem quando os meus pais mandavam, mas mudei muito ultimamente.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x001cb",
+    "offset": 459,
+    "type": "dialogue",
+    "original": "Kana has become attached to me, the more time I spend with her.",
+    "translation": "A Kana tem se apegado a mim quanto mais tempo passo com ela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00267",
+    "offset": 615,
+    "type": "dialogue",
+    "original": "The reason is...that incident with Yumi at school. ",
+    "translation": "O motivo é... aquele incidente com a Yumi na escola. ",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00300",
+    "offset": 768,
+    "type": "dialogue",
+    "original": "I wanted to get rid of my bad mood.",
+    "translation": "Eu queria me livrar do mau humor.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0035e",
+    "offset": 862,
+    "type": "dialogue",
+    "original": "Then I remembered my mother was at the hospital.",
+    "translation": "Aí me lembrei de que a minha mãe estava no hospital.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x003d6",
+    "offset": 982,
+    "type": "dialogue",
+    "original": "She takes care of Kana whenever she has time.",
+    "translation": "Ela cuida da Kana sempre que tem tempo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00448",
+    "offset": 1096,
+    "type": "dialogue",
+    "original": "I went to the hospital to see them.",
+    "translation": "Fui ao hospital vê-las.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x004fd",
+    "offset": 1277,
+    "type": "dialogue",
+    "original": "Miki:\"Hey, Taka.\"",
+    "translation": "Miki:\"Oi, Taka.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0039"
+  },
+  {
+    "id": "0x00545",
+    "offset": 1349,
+    "type": "dialogue",
+    "original": "I see Miki at the front desk.",
+    "translation": "Vejo a Miki na recepção.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00597",
+    "offset": 1431,
+    "type": "dialogue",
+    "original": "I'd keep seeing Kana for the next couple of years. By the way, some of the people at the hospital called me 'the little hero,' for saving my sister's life.",
+    "translation": "Continuei visitando a Kana pelos dois anos seguintes. Aliás, algumas pessoas do hospital me chamavam de \"o pequeno herói\", por ter salvado a vida da minha irmã.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x006e6",
+    "offset": 1766,
+    "type": "dialogue",
+    "original": "They're still very kind to me because of that.",
+    "translation": "Elas ainda são muito gentis comigo por causa disso.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x007a1",
+    "offset": 1953,
+    "type": "dialogue",
+    "original": "Room 512.",
+    "translation": "Quarto 512.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x007e6",
+    "offset": 2022,
+    "type": "dialogue",
+    "original": "Taka:\"Kana, I'm coming in.\"",
+    "translation": "Taka:\"Kana, estou entrando.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00876",
+    "offset": 2166,
+    "type": "dialogue",
+    "original": "Kana:\"...Oniichan!\"",
+    "translation": "Kana:\"...Oniichan!\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0583"
+  },
+  {
+    "id": "0x008c2",
+    "offset": 2242,
+    "type": "dialogue",
+    "original": "Kana shows me a big smile.",
+    "translation": "Kana abre um grande sorriso para mim.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00913",
+    "offset": 2323,
+    "type": "dialogue",
+    "original": "Mom:\"Hey, there you are.\"",
+    "translation": "Mãe:\"Ah, aí está você.\"",
+    "speaker_box": "0b000000",
+    "voice": "Etc0132"
+  },
+  {
+    "id": "0x0096b",
+    "offset": 2411,
+    "type": "dialogue",
+    "original": "My mother's peeling an apple.",
+    "translation": "Minha mãe está descascando uma maçã.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x009d8",
+    "offset": 2520,
+    "type": "dialogue",
+    "original": "Taka:\"Yes, I'm back.\"",
+    "translation": "Taka:\"Sim, voltei.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00a1f",
+    "offset": 2591,
+    "type": "dialogue",
+    "original": "It sounds strange, since this hospital isn't really our home, but I say it anyway.",
+    "translation": "Soa estranho, já que esse hospital não é exatamente a nossa casa, mas digo mesmo assim.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00ae1",
+    "offset": 2785,
+    "type": "dialogue",
+    "original": "Mom:\"Welcome back.\"",
+    "translation": "Mãe:\"Bem-vindo de volta.\"",
+    "speaker_box": "0b000000",
+    "voice": "Etc0133"
+  },
+  {
+    "id": "0x00b2d",
+    "offset": 2861,
+    "type": "dialogue",
+    "original": "It's been a while since I've heard that.",
+    "translation": "Faz tempo que não ouço isso.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00b95",
+    "offset": 2965,
+    "type": "dialogue",
+    "original": "I didn't know it was so easy to hear.",
+    "translation": "Eu não sabia que era tão fácil de ouvir.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00bfc",
+    "offset": 3068,
+    "type": "dialogue",
+    "original": "I'd be alone in my house.",
+    "translation": "Eu ficaria sozinho na minha casa.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00c46",
+    "offset": 3142,
+    "type": "dialogue",
+    "original": "However, I can hear my mom's voice here.",
+    "translation": "Porém, aqui consigo ouvir a voz da minha mãe.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00cc9",
+    "offset": 3273,
+    "type": "dialogue",
+    "original": "I'm happy.",
+    "translation": "Estou feliz.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00cf5",
+    "offset": 3317,
+    "type": "dialogue",
+    "original": "If Yumi's the goddess of plagues, then Kana must be an angel.",
+    "translation": "Se a Yumi é a deusa das pragas, então a Kana deve ser um anjo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00d88",
+    "offset": 3464,
+    "type": "dialogue",
+    "original": "Everything Kana gives me differs from Yumi's in a positive way.",
+    "translation": "Tudo o que a Kana me dá é diferente do que vem da Yumi, de um jeito bom.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00e24",
+    "offset": 3620,
+    "type": "dialogue",
+    "original": "Taka:\"Kana.\"",
+    "translation": "Taka:\"Kana.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00e59",
+    "offset": 3673,
+    "type": "dialogue",
+    "original": "I joyfully smile at her, and Kana returns this with an even bigger smile.",
+    "translation": "Sorrio alegremente para ela, e a Kana retribui com um sorriso ainda maior.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00f1f",
+    "offset": 3871,
+    "type": "dialogue",
+    "original": "Kana:\"...Oniichan.\"",
+    "translation": "Kana:\"...Oniichan.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0584"
+  },
+  {
+    "id": "0x00f66",
+    "offset": 3942,
+    "type": "dialogue",
+    "original": "Mom:\"Hey, you two have become very close, huh?\"",
+    "translation": "Mãe:\"Nossa, vocês dois ficaram bem próximos, não é?\"",
+    "speaker_box": "0b000000",
+    "voice": "Etc0134"
+  },
+  {
+    "id": "0x00fe5",
+    "offset": 4069,
+    "type": "dialogue",
+    "original": "Taka:\"...Of course, she's my sister.\"",
+    "translation": "Taka:\"...Claro, ela é minha irmã.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01047",
+    "offset": 4167,
+    "type": "dialogue",
+    "original": "Mom:\"Good. You want some apple?\"",
+    "translation": "Mãe:\"Que bom. Quer um pouco de maçã?\"",
+    "speaker_box": "0b000000",
+    "voice": "Etc0135"
+  },
+  {
+    "id": "0x010a8",
+    "offset": 4264,
+    "type": "dialogue",
+    "original": "Taka:\"No thanks. Kana needs it.\"",
+    "translation": "Taka:\"Não, obrigado. A Kana precisa mais.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01100",
+    "offset": 4352,
+    "type": "dialogue",
+    "original": "Mom:\"What a good boy.\"",
+    "translation": "Mãe:\"Que bom menino.\"",
+    "speaker_box": "0b000000",
+    "voice": "Etc0136"
+  },
+  {
+    "id": "0x0114d",
+    "offset": 4429,
+    "type": "dialogue",
+    "original": "Kana:\"...I want you to eat it, Oniichan...\"",
+    "translation": "Kana:\"...Eu quero que você coma, Oniichan...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0585"
+  },
+  {
+    "id": "0x011c4",
+    "offset": 4548,
+    "type": "dialogue",
+    "original": "Taka:\"No, it's yours, Kana.\"",
+    "translation": "Taka:\"Não, é sua, Kana.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01214",
+    "offset": 4628,
+    "type": "dialogue",
+    "original": "Mom:\"Ha-ha. Let me divide it for you two.\"",
+    "translation": "Mãe:\"Haha. Deixe que eu divido para vocês dois.\"",
+    "speaker_box": "0b000000",
+    "voice": "Etc0137"
+  },
+  {
+    "id": "0x012a4",
+    "offset": 4772,
+    "type": "dialogue",
+    "original": "Mother dexterously uses a knife and makes four rabbit-shaped apple pieces.",
+    "translation": "Minha mãe usa a faca com destreza e faz quatro pedaços de maçã em formato de coelho.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01356",
+    "offset": 4950,
+    "type": "dialogue",
+    "original": "Kana:\"...Wow.\"",
+    "translation": "Kana:\"...Uau.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0586"
+  },
+  {
+    "id": "0x01398",
+    "offset": 5016,
+    "type": "dialogue",
+    "original": "Kana's eyes sparkle in excitement.",
+    "translation": "Os olhos da Kana brilham de empolgação.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x013f9",
+    "offset": 5113,
+    "type": "dialogue",
+    "original": "Mom:\"You want to challenge it someday?\"",
+    "translation": "Mãe:\"Quer tentar fazer algum dia?\"",
+    "speaker_box": "0b000000",
+    "voice": "Etc0138"
+  },
+  {
+    "id": "0x01468",
+    "offset": 5224,
+    "type": "dialogue",
+    "original": "Kana:\"......(Nods)\"",
+    "translation": "Kana:\"......(Assente)\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0587"
+  },
+  {
+    "id": "0x014af",
+    "offset": 5295,
+    "type": "dialogue",
+    "original": "Taka:\"Let's eat!\"",
+    "translation": "Taka:\"Vamos comer!\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01504",
+    "offset": 5380,
+    "type": "dialogue",
+    "original": "I eat a piece.",
+    "translation": "Como um pedaço.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01538",
+    "offset": 5432,
+    "type": "dialogue",
+    "original": "It tastes very sweet.",
+    "translation": "Está bem doce.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01595",
+    "offset": 5525,
+    "type": "dialogue",
+    "original": "Taka:\"It tastes good, Kana.\"",
+    "translation": "Taka:\"Está gostosa, Kana.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x015e5",
+    "offset": 5605,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0588"
+  },
+  {
+    "id": "0x01625",
+    "offset": 5669,
+    "type": "dialogue",
+    "original": "Kana puts a small piece in her mouth.",
+    "translation": "Kana coloca um pedacinho na boca.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0168c",
+    "offset": 5772,
+    "type": "dialogue",
+    "original": "Taka:\"Right?\"",
+    "translation": "Taka:\"Não está?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x016be",
+    "offset": 5822,
+    "type": "dialogue",
+    "original": "Kana:\"...Right.\"",
+    "translation": "Kana:\"...Está.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0589"
+  },
+  {
+    "id": "0x01704",
+    "offset": 5892,
+    "type": "dialogue",
+    "original": "We eat two pieces each.",
+    "translation": "Comemos dois pedaços cada um.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01765",
+    "offset": 5989,
+    "type": "dialogue",
+    "original": "Mom:\"I'm going to the restroom. You watch your sister, Taka.\"",
+    "translation": "Mãe:\"Vou ao banheiro. Cuide da sua irmã, Taka.\"",
+    "speaker_box": "0b000000",
+    "voice": "Etc0139"
+  },
+  {
+    "id": "0x01801",
+    "offset": 6145,
+    "type": "dialogue",
+    "original": "Taka:\"Uh-huh.\"",
+    "translation": "Taka:\"Uhum.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0183a",
+    "offset": 6202,
+    "type": "dialogue",
+    "original": "Kana shyly sticks her arm out and touches me.",
+    "translation": "Kana estica o braço timidamente e me toca.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x018ac",
+    "offset": 6316,
+    "type": "dialogue",
+    "original": "I slide my chair over, move up to her, and then put my hand on her pillow.",
+    "translation": "Arrasto a cadeira, me aproximo dela e apoio a mão no travesseiro.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01974",
+    "offset": 6516,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0590"
+  },
+  {
+    "id": "0x019b4",
+    "offset": 6580,
+    "type": "dialogue",
+    "original": "Kana holds my hand.",
+    "translation": "Kana segura a minha mão.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x019f7",
+    "offset": 6647,
+    "type": "dialogue",
+    "original": "Taka:\"...Your hand is warm.\"",
+    "translation": "Taka:\"...Sua mão está quente.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01a47",
+    "offset": 6727,
+    "type": "dialogue",
+    "original": "Kana:\"...Yours too.\"",
+    "translation": "Kana:\"...A sua também.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0591"
+  },
+  {
+    "id": "0x01a90",
+    "offset": 6800,
+    "type": "dialogue",
+    "original": "Taka:\"Is it?\"",
+    "translation": "Taka:\"Está?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01ac2",
+    "offset": 6850,
+    "type": "dialogue",
+    "original": "Kana:\"Yes.\"",
+    "translation": "Kana:\"Sim.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0592"
+  },
+  {
+    "id": "0x01af9",
+    "offset": 6905,
+    "type": "dialogue",
+    "original": "Taka:\"How are things going?\"",
+    "translation": "Taka:\"Como estão as coisas por aqui?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01b49",
+    "offset": 6985,
+    "type": "dialogue",
+    "original": "Kana:\"...Nothing new.\"",
+    "translation": "Kana:\"...Nada de novo.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0593"
+  },
+  {
+    "id": "0x01b96",
+    "offset": 7062,
+    "type": "dialogue",
+    "original": "Taka:\"I see. Hospitals aren't very exciting places, are they?\"",
+    "translation": "Taka:\"Entendo. Hospitais não são lugares muito animados, não é?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01c46",
+    "offset": 7238,
+    "type": "dialogue",
+    "original": "I only stayed here for a week, and it was like torture.",
+    "translation": "Eu só fiquei aqui por uma semana, e foi como uma tortura.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01ccc",
+    "offset": 7372,
+    "type": "dialogue",
+    "original": "I wish I could give her some entertainment... Mother doesn't like those portable games, but...",
+    "translation": "Queria poder dar alguma distração para ela... Minha mãe não gosta daqueles videogames portáteis, mas...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01da1",
+    "offset": 7585,
+    "type": "dialogue",
+    "original": "Then I remember the books.",
+    "translation": "Então me lembro dos livros.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01e08",
+    "offset": 7688,
+    "type": "dialogue",
+    "original": "Taka:\"Hey, Kana. Do you like books?\"",
+    "translation": "Taka:\"Ei, Kana. Você gosta de livros?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01e68",
+    "offset": 7784,
+    "type": "dialogue",
+    "original": "Kana:\"...Books?\"",
+    "translation": "Kana:\"...Livros?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0594"
+  },
+  {
+    "id": "0x01ea9",
+    "offset": 7849,
+    "type": "dialogue",
+    "original": "Taka:\"You can read, can't you?\"",
+    "translation": "Taka:\"Você sabe ler, não sabe?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01eff",
+    "offset": 7935,
+    "type": "dialogue",
+    "original": "Kana:\"Yes...I like books.\"",
+    "translation": "Kana:\"Sim... eu gosto de livros.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0595"
+  },
+  {
+    "id": "0x01f54",
+    "offset": 8020,
+    "type": "dialogue",
+    "original": "Taka:\"If that's the case...\"",
+    "translation": "Taka:\"Se é assim...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01fa9",
+    "offset": 8105,
+    "type": "dialogue",
+    "original": "I take three books out.",
+    "translation": "Pego três livros.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01fef",
+    "offset": 8175,
+    "type": "dialogue",
+    "original": "They are: 'The Biography of Hideyo Noguchi,' 'The War for Our Allowance,' and 'Bigfoot's Trip Around the World.'",
+    "translation": "São eles: \"A Biografia de Hideyo Noguchi\", \"A Guerra pela Nossa Mesada\" e \"A Volta ao Mundo do Pé-Grande\".",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x020e8",
+    "offset": 8424,
+    "type": "dialogue",
+    "original": "These are presents from my friends, so I have to read at least two of them.",
+    "translation": "São presentes dos meus amigos, então preciso ler pelo menos dois deles.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02197",
+    "offset": 8599,
+    "type": "dialogue",
+    "original": "She can borrow one of these.",
+    "translation": "Ela pode pegar um desses emprestado.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02205",
+    "offset": 8709,
+    "type": "choice",
+    "original": "The Biography of Hideyo Noguchi",
+    "translation": "A Biografia de Hideyo Noguchi"
+  },
+  {
+    "id": "0x02238",
+    "offset": 8760,
+    "type": "choice",
+    "original": "The War for Our Allowance",
+    "translation": "A Guerra pela Nossa Mesada"
+  },
+  {
+    "id": "0x02265",
+    "offset": 8805,
+    "type": "choice",
+    "original": "Bigfoot's Trip Around the World",
+    "translation": "A Volta ao Mundo do Pé-Grande"
+  },
+  {
+    "id": "0x02341",
+    "offset": 9025,
+    "type": "dialogue",
+    "original": "Taka:\"Here.\"",
+    "translation": "Taka:\"Aqui.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02376",
+    "offset": 9078,
+    "type": "dialogue",
+    "original": "I give her the book.",
+    "translation": "Entrego o livro para ela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x023bb",
+    "offset": 9147,
+    "type": "dialogue",
+    "original": "Taka:\"It's a fun book...I heard. I want to hear your opinion.\"",
+    "translation": "Taka:\"É um livro divertido... pelo que ouvi dizer. Quero saber o que você acha.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02450",
+    "offset": 9296,
+    "type": "dialogue",
+    "original": "Kana:\"......(Nods)\"",
+    "translation": "Kana:\"......(Assente)\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0596"
+  },
+  {
+    "id": "0x0249c",
+    "offset": 9372,
+    "type": "dialogue",
+    "original": "I see several books on a shelf next to her bed.",
+    "translation": "Vejo vários livros em uma prateleira ao lado da cama dela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0252d",
+    "offset": 9517,
+    "type": "dialogue",
+    "original": "Taka:\"Wow, you like reading books. Good.\"",
+    "translation": "Taka:\"Nossa, você gosta mesmo de ler livros. Que bom.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02597",
+    "offset": 9623,
+    "type": "dialogue",
+    "original": "Kana:\"Yes. I like books.\"",
+    "translation": "Kana:\"Sim. Eu gosto de livros.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0597"
+  },
+  {
+    "id": "0x025ea",
+    "offset": 9706,
+    "type": "dialogue",
+    "original": "Taka:\"You must read many books because you can't go to school.\"",
+    "translation": "Taka:\"Você deve ler muitos livros porque não pode ir à escola.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0269c",
+    "offset": 9884,
+    "type": "dialogue",
+    "original": "Kana casts her eyes downward.",
+    "translation": "Kana baixa os olhos.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x026ee",
+    "offset": 9966,
+    "type": "dialogue",
+    "original": "She can't go to school.",
+    "translation": "Ela não pode ir à escola.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02734",
+    "offset": 10036,
+    "type": "dialogue",
+    "original": "The fact must affect Kana tremendously.",
+    "translation": "Isso deve afetar muito a Kana.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0279a",
+    "offset": 10138,
+    "type": "dialogue",
+    "original": "In fact, reading books is all she can do in here.",
+    "translation": "Na verdade, ler livros é tudo o que ela pode fazer aqui dentro.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02814",
+    "offset": 10260,
+    "type": "dialogue",
+    "original": "I hope Mother gives her a TV set or something...",
+    "translation": "Tomara que a minha mãe dê uma televisão para ela ou algo assim...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0288c",
+    "offset": 10380,
+    "type": "dialogue",
+    "original": "Kana looks through the book.",
+    "translation": "Kana folheia o livro.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x028f7",
+    "offset": 10487,
+    "type": "dialogue",
+    "original": "Taka:\"So, what do you think?\"",
+    "translation": "Taka:\"E então, o que acha?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02949",
+    "offset": 10569,
+    "type": "dialogue",
+    "original": "Kana:\"...It looks interesting.\"",
+    "translation": "Kana:\"...Parece interessante.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0598"
+  },
+  {
+    "id": "0x029a8",
+    "offset": 10664,
+    "type": "dialogue",
+    "original": "Taka:\"Cool.\"",
+    "translation": "Taka:\"Legal.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x029d8",
+    "offset": 10712,
+    "type": "dialogue",
+    "original": "Kana:\"...Those books...I read them all...\"",
+    "translation": "Kana:\"...Aqueles livros... eu li todos eles...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0599"
+  },
+  {
+    "id": "0x02a4d",
+    "offset": 10829,
+    "type": "dialogue",
+    "original": "Taka:\"Wow, all of them?\"",
+    "translation": "Taka:\"Uau, todos eles?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02a9a",
+    "offset": 10906,
+    "type": "dialogue",
+    "original": "I see at least thirty books in there.",
+    "translation": "Vejo pelo menos trinta livros ali.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02b17",
+    "offset": 11031,
+    "type": "dialogue",
+    "original": "Kana:\"......(Nods)\"",
+    "translation": "Kana:\"......(Assente)\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0600"
+  },
+  {
+    "id": "0x02b5e",
+    "offset": 11102,
+    "type": "dialogue",
+    "original": "Taka:\"Phew! I've never read that many books, even if I were to include my school textbooks...\"",
+    "translation": "Taka:\"Nossa! Eu nunca li tantos livros assim, nem se contasse os meus livros didáticos da escola...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02c38",
+    "offset": 11320,
+    "type": "dialogue",
+    "original": "Kana smiles.",
+    "translation": "Kana sorri.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02c83",
+    "offset": 11395,
+    "type": "dialogue",
+    "original": "Taka:\"Okay, you like books. Then let me bring good books for you.\"",
+    "translation": "Taka:\"Tudo bem, você gosta de livros. Então vou trazer bons livros para você.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02d20",
+    "offset": 11552,
+    "type": "dialogue",
+    "original": "Kana:\"...Really?\"",
+    "translation": "Kana:\"...Sério?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0601"
+  },
+  {
+    "id": "0x02d63",
+    "offset": 11619,
+    "type": "dialogue",
+    "original": "Taka:\"Yup. I'll look for some.\"",
+    "translation": "Taka:\"Sim. Vou procurar alguns.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02db9",
+    "offset": 11705,
+    "type": "dialogue",
+    "original": "Kana:\"...OK.\"",
+    "translation": "Kana:\"...Está bem.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan0602"
+  },
+  {
+    "id": "0x02df9",
+    "offset": 11769,
+    "type": "dialogue",
+    "original": "Mother comes back.",
+    "translation": "Minha mãe volta.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02e3a",
+    "offset": 11834,
+    "type": "dialogue",
+    "original": "Mom:\"Oh, you borrowed a book from your brother. Good.\"",
+    "translation": "Mãe:\"Ah, você pegou um livro emprestado com o seu irmão. Que bom.\"",
+    "speaker_box": "0b000000",
+    "voice": "Etc0140"
+  },
+  {
+    "id": "0x02ee7",
+    "offset": 12007,
+    "type": "dialogue",
+    "original": "I tell Kana stories about my friends and school until visiting hours end.",
+    "translation": "Conto histórias sobre os meus amigos e a escola para a Kana até o horário de visitas acabar.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0ab2a",
+    "offset": 43818,
+    "type": "dialogue",
+    "original": "GDL ERROR. ABORT THIS PROCESS.",
+    "translation": "ERRO DE GDL. ABORTANDO ESTE PROCESSO."
+  }
+]

@@ -1,0 +1,873 @@
+[
+  {
+    "id": "0x00013",
+    "offset": 19,
+    "type": "title",
+    "original": "Live Now",
+    "translation": "Viva Agora"
+  },
+  {
+    "id": "0x0003e",
+    "offset": 62,
+    "type": "dialogue",
+    "original": "My eyes suddenly stop on someone.",
+    "translation": "Meus olhos param de repente em alguém.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x000b3",
+    "offset": 179,
+    "type": "dialogue",
+    "original": "Taka:\"......\"",
+    "translation": "Taka:\"......\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00100",
+    "offset": 256,
+    "type": "dialogue",
+    "original": "She's wearing jeans and sitting against the wall, reading a book.",
+    "translation": "Ela está de jeans, sentada encostada na parede, lendo um livro.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0019b",
+    "offset": 411,
+    "type": "dialogue",
+    "original": "The book is...",
+    "translation": "O livro é...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x001ea",
+    "offset": 490,
+    "type": "dialogue",
+    "original": "Taka:\"......\"",
+    "translation": "Taka:\"......\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00237",
+    "offset": 567,
+    "type": "dialogue",
+    "original": "I think about ignoring her.",
+    "translation": "Penso em ignorá-la.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00285",
+    "offset": 645,
+    "type": "dialogue",
+    "original": "I've done it in the past.",
+    "translation": "Já fiz isso no passado.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x002cf",
+    "offset": 719,
+    "type": "dialogue",
+    "original": "But lately, I've realized that I'm only running away from my problems.",
+    "translation": "Mas, ultimamente, percebi que estou apenas fugindo dos meus problemas.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00374",
+    "offset": 884,
+    "type": "dialogue",
+    "original": "I don't have any bad feelings for her. I don't hate her.",
+    "translation": "Não guardo nenhum sentimento ruim por ela. Não a odeio.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x003fc",
+    "offset": 1020,
+    "type": "dialogue",
+    "original": "To be honest, I'm the one to be blamed. That's why I really didn't want to see her.",
+    "translation": "Para ser sincero, sou eu quem tem culpa. É por isso que eu realmente não queria vê-la.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x004bb",
+    "offset": 1211,
+    "type": "dialogue",
+    "original": "I didn't want to feel guilty.",
+    "translation": "Eu não queria me sentir culpado.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00528",
+    "offset": 1320,
+    "type": "dialogue",
+    "original": "I walk in front of her.",
+    "translation": "Caminho até a frente dela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0056e",
+    "offset": 1390,
+    "type": "dialogue",
+    "original": "And stop...",
+    "translation": "E paro...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x005e7",
+    "offset": 1511,
+    "type": "dialogue",
+    "original": "She looks up.",
+    "translation": "Ela ergue o olhar.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00619",
+    "offset": 1561,
+    "type": "dialogue",
+    "original": "She looks at me.",
+    "translation": "Ela olha para mim.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00651",
+    "offset": 1617,
+    "type": "dialogue",
+    "original": "She's getting better with her make-up.",
+    "translation": "Ela está ficando melhor na maquiagem.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x006b5",
+    "offset": 1717,
+    "type": "dialogue",
+    "original": "I think she looks better this way.",
+    "translation": "Acho que ela fica mais bonita assim.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0072c",
+    "offset": 1836,
+    "type": "dialogue",
+    "original": "Taka:\"...What's up?\"",
+    "translation": "Taka:\"...E aí?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00787",
+    "offset": 1927,
+    "type": "dialogue",
+    "original": "I don't look straight at her,",
+    "translation": "Não olho direto para ela,",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x007d9",
+    "offset": 2009,
+    "type": "dialogue",
+    "original": "but I talk to her.",
+    "translation": "mas falo com ela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00830",
+    "offset": 2096,
+    "type": "dialogue",
+    "original": "Yumi:\"Hey.\"",
+    "translation": "Yumi:\"Oi.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5001"
+  },
+  {
+    "id": "0x00882",
+    "offset": 2178,
+    "type": "dialogue",
+    "original": "She continues.",
+    "translation": "Ela continua:",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x008d1",
+    "offset": 2257,
+    "type": "dialogue",
+    "original": "Yumi:\"I read this.\"",
+    "translation": "Yumi:\"Eu li isso.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5002"
+  },
+  {
+    "id": "0x00933",
+    "offset": 2355,
+    "type": "dialogue",
+    "original": "She's holding the book, 'Look at Life.'",
+    "translation": "Ela está segurando o livro 'Olhe para a Vida'.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x009b4",
+    "offset": 2484,
+    "type": "dialogue",
+    "original": "The book is based on the diaries of Kana.",
+    "translation": "O livro é baseado nos diários da Kana.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00a1e",
+    "offset": 2590,
+    "type": "dialogue",
+    "original": "I decided to publish the book.",
+    "translation": "Decidi publicar o livro.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00a72",
+    "offset": 2674,
+    "type": "dialogue",
+    "original": "I used a small publishing company.",
+    "translation": "Usei uma editora pequena.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00ae9",
+    "offset": 2793,
+    "type": "dialogue",
+    "original": "At first, only a handful of people were talking about it, but it started to spread around, and we're already on the 5th edition.",
+    "translation": "No começo, só um punhado de pessoas comentava sobre ele, mas começou a se espalhar, e já estamos na 5ª edição.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00c02",
+    "offset": 3074,
+    "type": "dialogue",
+    "original": "I get royalty fees, but I donate them to medicine.",
+    "translation": "Recebo direitos autorais, mas doo tudo para a medicina.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00c7e",
+    "offset": 3198,
+    "type": "dialogue",
+    "original": "It's not because I'm nice. I just don't want to make money using Kana.",
+    "translation": "Não é porque sou bonzinho. Só não quero ganhar dinheiro usando a Kana.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00d3e",
+    "offset": 3390,
+    "type": "dialogue",
+    "original": "Yumi:\"I was in it too, a little bit anyway.\"",
+    "translation": "Yumi:\"Eu apareci nele também, só um pouquinho.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5003"
+  },
+  {
+    "id": "0x00db7",
+    "offset": 3511,
+    "type": "dialogue",
+    "original": "Taka:\"......\"",
+    "translation": "Taka:\"......\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00de9",
+    "offset": 3561,
+    "type": "dialogue",
+    "original": "Yumi:\"You went through a lot, Taka.\"",
+    "translation": "Yumi:\"Você passou por muita coisa, Taka.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5004"
+  },
+  {
+    "id": "0x00e6d",
+    "offset": 3693,
+    "type": "dialogue",
+    "original": "Yumi...",
+    "translation": "Yumi...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00eae",
+    "offset": 3758,
+    "type": "dialogue",
+    "original": "Taka:\"How's school?\"",
+    "translation": "Taka:\"Como vai a faculdade?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00eee",
+    "offset": 3822,
+    "type": "dialogue",
+    "original": "Yumi:\"Fine, I'm going to be a lawyer.\"",
+    "translation": "Yumi:\"Bem, vou me tornar advogada.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5005"
+  },
+  {
+    "id": "0x00f5b",
+    "offset": 3931,
+    "type": "dialogue",
+    "original": "Taka:\"I see.\"",
+    "translation": "Taka:\"Entendi.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00fa8",
+    "offset": 4008,
+    "type": "dialogue",
+    "original": "Yumi says it proudly.",
+    "translation": "A Yumi diz isso com orgulho.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01005",
+    "offset": 4101,
+    "type": "dialogue",
+    "original": "Yumi:\"You're finally talking to me.\"",
+    "translation": "Yumi:\"Você finalmente está falando comigo.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5006"
+  },
+  {
+    "id": "0x0106e",
+    "offset": 4206,
+    "type": "dialogue",
+    "original": "Taka:\"I'm sorry, I've been busy. Sorry, does that sound like an excuse?\"",
+    "translation": "Taka:\"Desculpa, estive ocupado. Desculpa, isso soa como desculpa?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01117",
+    "offset": 4375,
+    "type": "dialogue",
+    "original": "Yumi:\"No, and I'm sorry for sounding like I'm being pushy.\"",
+    "translation": "Yumi:\"Não, e desculpa se estou parecendo insistente.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5007"
+  },
+  {
+    "id": "0x011af",
+    "offset": 4527,
+    "type": "dialogue",
+    "original": "Taka:\"No, it's all my fault.\"",
+    "translation": "Taka:\"Não, a culpa é toda minha.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01201",
+    "offset": 4609,
+    "type": "dialogue",
+    "original": "Yumi:\"Yeah, I was bitter for the longest time.\"",
+    "translation": "Yumi:\"É, eu fiquei magoada por um tempão.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5008"
+  },
+  {
+    "id": "0x0129b",
+    "offset": 4763,
+    "type": "dialogue",
+    "original": "She says it straight out.",
+    "translation": "Ela diz isso diretamente.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x012e5",
+    "offset": 4837,
+    "type": "dialogue",
+    "original": "That's Yumi.",
+    "translation": "Essa é a Yumi.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01315",
+    "offset": 4885,
+    "type": "dialogue",
+    "original": "It's been a long time since I talked with Yumi like this.",
+    "translation": "Faz muito tempo desde que conversei com a Yumi assim.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x013ba",
+    "offset": 5050,
+    "type": "dialogue",
+    "original": "Yumi:\"I thought about following you around and making your life a living hell, as a way of getting revenge.\"",
+    "translation": "Yumi:\"Pensei em perseguir você e transformar a sua vida em um inferno, como forma de vingança.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5009"
+  },
+  {
+    "id": "0x014b4",
+    "offset": 5300,
+    "type": "dialogue",
+    "original": "Taka:\"......\"",
+    "translation": "Taka:\"......\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x014e6",
+    "offset": 5350,
+    "type": "dialogue",
+    "original": "Yumi:\"But as time passed, I was able to cool off and think more clearly. I came to visit you, hoping my thoughts would get straightened out.\"",
+    "translation": "Yumi:\"Mas, com o passar do tempo, consegui esfriar a cabeça e pensar com mais clareza. Vim visitar você esperando colocar os meus pensamentos no lugar.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5010"
+  },
+  {
+    "id": "0x01622",
+    "offset": 5666,
+    "type": "dialogue",
+    "original": "Taka:\"......\"",
+    "translation": "Taka:\"......\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01654",
+    "offset": 5716,
+    "type": "dialogue",
+    "original": "Yumi:\"I thought I would just make things worse, so I didn't talk to you. I've waited for you to talk to me.\"",
+    "translation": "Yumi:\"Achei que só ia piorar as coisas, então não falei com você. Esperei que você viesse falar comigo.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5011"
+  },
+  {
+    "id": "0x0174e",
+    "offset": 5966,
+    "type": "dialogue",
+    "original": "Taka:\"......\"",
+    "translation": "Taka:\"......\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01780",
+    "offset": 6016,
+    "type": "dialogue",
+    "original": "Yumi:\"After reading this book, I think I can understand.\"",
+    "translation": "Yumi:\"Depois de ler esse livro, acho que consigo entender.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5012"
+  },
+  {
+    "id": "0x01814",
+    "offset": 6164,
+    "type": "dialogue",
+    "original": "Taka:\"Understand?\"",
+    "translation": "Taka:\"Entender?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01850",
+    "offset": 6224,
+    "type": "dialogue",
+    "original": "Yumi:\"I think I can forgive you for what you did.\"",
+    "translation": "Yumi:\"Acho que consigo perdoar você pelo que fez.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5013"
+  },
+  {
+    "id": "0x018f0",
+    "offset": 6384,
+    "type": "dialogue",
+    "original": "That's something I thought she would never say.",
+    "translation": "Isso é algo que achei que ela nunca diria.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01981",
+    "offset": 6529,
+    "type": "dialogue",
+    "original": "Taka:\"You're going to forgive me?\"",
+    "translation": "Taka:\"Você vai me perdoar?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x019dd",
+    "offset": 6621,
+    "type": "dialogue",
+    "original": "Yumi:\"After reading this, could I still hate you? If I did, I'd be one, mean bitch.\"",
+    "translation": "Yumi:\"Depois de ler isso, eu ainda conseguiria odiar você? Se odiasse, eu seria uma vaca cruel.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5014"
+  },
+  {
+    "id": "0x01ac2",
+    "offset": 6850,
+    "type": "dialogue",
+    "original": "Yumi rubs her eyes.",
+    "translation": "A Yumi esfrega os olhos.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01b1b",
+    "offset": 6939,
+    "type": "dialogue",
+    "original": "Yumi:\"I didn't know you two were going through so much pain.\"",
+    "translation": "Yumi:\"Eu não sabia que vocês dois estavam passando por tanta dor.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5015"
+  },
+  {
+    "id": "0x01bb7",
+    "offset": 7095,
+    "type": "dialogue",
+    "original": "Taka:\"Yumi...\"",
+    "translation": "Taka:\"Yumi...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01beb",
+    "offset": 7147,
+    "type": "dialogue",
+    "original": "Yumi:\"I understand everything now...\"",
+    "translation": "Yumi:\"Eu entendo tudo agora...\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5016"
+  },
+  {
+    "id": "0x01c56",
+    "offset": 7254,
+    "type": "dialogue",
+    "original": "Taka:\"Thank you, Yumi.\"",
+    "translation": "Taka:\"Obrigado, Yumi.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01cb7",
+    "offset": 7351,
+    "type": "dialogue",
+    "original": "After what I did, I didn't think Yumi would forgive me.",
+    "translation": "Depois do que fiz, não achei que a Yumi fosse me perdoar.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01d3d",
+    "offset": 7485,
+    "type": "dialogue",
+    "original": "I cheated on her with my sister. That's not something most girls could get past.",
+    "translation": "Eu a traí com a minha irmã. Isso não é algo que a maioria das garotas conseguiria superar.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01e11",
+    "offset": 7697,
+    "type": "dialogue",
+    "original": "Taka:\"Thank you...\"",
+    "translation": "Taka:\"Obrigado...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01e6a",
+    "offset": 7786,
+    "type": "dialogue",
+    "original": "After saying thanks to her twice, Yumi smiles.'",
+    "translation": "Depois de agradecer a ela duas vezes, a Yumi sorri.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01ee0",
+    "offset": 7904,
+    "type": "dialogue",
+    "original": "Yumi's smile is another thing I haven't seen in a very long time.",
+    "translation": "O sorriso da Yumi é outra coisa que não vejo há muito tempo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01f96",
+    "offset": 8086,
+    "type": "dialogue",
+    "original": "Yumi:\"Are you going home?\"",
+    "translation": "Yumi:\"Você está indo para casa?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5017"
+  },
+  {
+    "id": "0x01feb",
+    "offset": 8171,
+    "type": "dialogue",
+    "original": "Taka:\"Yeah...\"",
+    "translation": "Taka:\"É...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0201f",
+    "offset": 8223,
+    "type": "dialogue",
+    "original": "Yumi:\"Want me to drop you off?\"",
+    "translation": "Yumi:\"Quer que eu te deixe lá?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5018"
+  },
+  {
+    "id": "0x0207e",
+    "offset": 8318,
+    "type": "dialogue",
+    "original": "Taka:\"Huh?\"",
+    "translation": "Taka:\"Hã?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x020ac",
+    "offset": 8364,
+    "type": "dialogue",
+    "original": "Yumi:\"I got my license and have a car.\"",
+    "translation": "Yumi:\"Tirei a minha carteira e tenho um carro.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5019"
+  },
+  {
+    "id": "0x0211b",
+    "offset": 8475,
+    "type": "dialogue",
+    "original": "Taka:\"Wow.\"",
+    "translation": "Taka:\"Uau.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02164",
+    "offset": 8548,
+    "type": "dialogue",
+    "original": "People can mature in a short time.",
+    "translation": "As pessoas podem amadurecer em pouco tempo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x021c0",
+    "offset": 8640,
+    "type": "dialogue",
+    "original": "Just like Kana, I, and now Yumi.",
+    "translation": "Assim como a Kana, eu e agora a Yumi.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02218",
+    "offset": 8728,
+    "type": "dialogue",
+    "original": "Maybe that's why she can forgive me now.",
+    "translation": "Talvez seja por isso que ela consegue me perdoar agora.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0229b",
+    "offset": 8859,
+    "type": "dialogue",
+    "original": "Yumi:\"Well, the car is actually my parents'.\"",
+    "translation": "Yumi:\"Bem, o carro na verdade é dos meus pais.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5020"
+  },
+  {
+    "id": "0x02331",
+    "offset": 9009,
+    "type": "dialogue",
+    "original": "Yumi blushes with a smile.",
+    "translation": "A Yumi cora com um sorriso.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x023a9",
+    "offset": 9129,
+    "type": "dialogue",
+    "original": "Yumi pulls on me before I answer and starts walking.",
+    "translation": "A Yumi me puxa antes que eu responda e começa a andar.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02429",
+    "offset": 9257,
+    "type": "dialogue",
+    "original": "She's pulling on me, but not too strongly. It looks like she's giving me a choice.",
+    "translation": "Ela está me puxando, mas não com muita força. Parece que está me dando escolha.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x024e6",
+    "offset": 9446,
+    "type": "dialogue",
+    "original": "Something the old Yumi would never have done.",
+    "translation": "Algo que a antiga Yumi nunca teria feito.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02573",
+    "offset": 9587,
+    "type": "dialogue",
+    "original": "Taka:\"That reminds me...how's your dad doing?\"",
+    "translation": "Taka:\"Isso me lembra... como vai o seu pai?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x025e7",
+    "offset": 9703,
+    "type": "dialogue",
+    "original": "Yumi:\"Do you have some time?\"",
+    "translation": "Yumi:\"Você tem um tempo?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5021"
+  },
+  {
+    "id": "0x02642",
+    "offset": 9794,
+    "type": "dialogue",
+    "original": "Taka:\"Huh?\"",
+    "translation": "Taka:\"Hã?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0268b",
+    "offset": 9867,
+    "type": "dialogue",
+    "original": "Yumi is still pushy.",
+    "translation": "A Yumi continua insistente.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x026e6",
+    "offset": 9958,
+    "type": "dialogue",
+    "original": "Yumi:\"We're having a special memorial service for patients who have died at the hospital today.\"",
+    "translation": "Yumi:\"Hoje vai ter uma cerimônia especial em memória dos pacientes que morreram no hospital.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5022"
+  },
+  {
+    "id": "0x027c8",
+    "offset": 10184,
+    "type": "dialogue",
+    "original": "Taka:\"That's right. I remember getting a letter about it.\"",
+    "translation": "Taka:\"É verdade. Lembro de ter recebido uma carta sobre isso.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0286f",
+    "offset": 10351,
+    "type": "dialogue",
+    "original": "I wasn't planning on going, but I do want to see the doctor and Miki.",
+    "translation": "Eu não planejava ir, mas quero mesmo ver o médico e a Miki.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02912",
+    "offset": 10514,
+    "type": "dialogue",
+    "original": "I want to show them that I'm doing well.",
+    "translation": "Quero mostrar a eles que estou bem.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02995",
+    "offset": 10645,
+    "type": "dialogue",
+    "original": "Yumi:\"We're going maple leaf hunting.\"",
+    "translation": "Yumi:\"Vamos passear para ver as folhas de bordo.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5023"
+  },
+  {
+    "id": "0x02a1d",
+    "offset": 10781,
+    "type": "dialogue",
+    "original": "That one sentence settles my schedule for the day.",
+    "translation": "Essa única frase define a minha programação do dia.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02ab4",
+    "offset": 10932,
+    "type": "dialogue",
+    "original": "Taka:\"Shall we get going?\"",
+    "translation": "Taka:\"Vamos indo?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02b00",
+    "offset": 11008,
+    "type": "dialogue",
+    "original": "Yumi:\"Yeah!\"",
+    "translation": "Yumi:\"Vamos!\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum5024"
+  },
+  {
+    "id": "0x02b54",
+    "offset": 11092,
+    "type": "dialogue",
+    "original": "Yumi pulls on me and I follow her.",
+    "translation": "A Yumi me puxa e eu a sigo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02bcb",
+    "offset": 11211,
+    "type": "dialogue",
+    "original": "Seeing death opens up new perceptions.",
+    "translation": "Ver a morte abre novas percepções.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02c2f",
+    "offset": 11311,
+    "type": "dialogue",
+    "original": "The world I see through my eyes now is different from before.",
+    "translation": "O mundo que vejo pelos meus olhos agora é diferente de antes.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02cc2",
+    "offset": 11458,
+    "type": "dialogue",
+    "original": "I've learned a lot from Kana.",
+    "translation": "Aprendi muito com a Kana.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02d2f",
+    "offset": 11567,
+    "type": "dialogue",
+    "original": "Kana:\"Even if you fail today, you might make it tomorrow.\"",
+    "translation": "Kana:\"Mesmo se você falhar hoje, pode conseguir amanhã.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan5449"
+  },
+  {
+    "id": "0x02de0",
+    "offset": 11744,
+    "type": "dialogue",
+    "original": "I'll keep that saying in my heart.",
+    "translation": "Vou guardar esse ditado no meu coração.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02e3c",
+    "offset": 11836,
+    "type": "dialogue",
+    "original": "They will be with me always.",
+    "translation": "Eles estarão comigo para sempre.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02ea7",
+    "offset": 11943,
+    "type": "dialogue",
+    "original": "Kana, that's why your death wasn't sad.",
+    "translation": "Kana, foi por isso que a sua morte não foi triste.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02f28",
+    "offset": 12072,
+    "type": "dialogue",
+    "original": "Isn't that right, Kana?",
+    "translation": "Não é verdade, Kana?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02f9f",
+    "offset": 12191,
+    "type": "dialogue",
+    "original": "                               - The End -",
+    "translation": "                               - Fim -",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0aba2",
+    "offset": 43938,
+    "type": "dialogue",
+    "original": "GDL ERROR. ABORT THIS PROCESS.",
+    "translation": "ERRO DE GDL. ABORTAR ESTE PROCESSO."
+  }
+]

@@ -1,0 +1,2165 @@
+[
+  {
+    "id": "0x00047",
+    "offset": 71,
+    "type": "title",
+    "original": "High School�EDays of Lamentation",
+    "translation": "Ensino Médio - Dias de Lamento"
+  },
+  {
+    "id": "0x0008a",
+    "offset": 138,
+    "type": "dialogue",
+    "original": "Kana:\"Could you please take my potted plant back home?\"",
+    "translation": "Kana:\"Você poderia levar o meu vasinho de planta de volta para casa?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1317"
+  },
+  {
+    "id": "0x00135",
+    "offset": 309,
+    "type": "dialogue",
+    "original": "Kana suddenly asks me this.",
+    "translation": "A Kana me pergunta isso de repente.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0019e",
+    "offset": 414,
+    "type": "dialogue",
+    "original": "Kana has been hoping to see the white bud bloom.",
+    "translation": "A Kana vinha torcendo para ver o botão branco florescer.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00231",
+    "offset": 561,
+    "type": "dialogue",
+    "original": "It's not blooming yet,",
+    "translation": "Ainda não floresceu,",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00275",
+    "offset": 629,
+    "type": "dialogue",
+    "original": "I tell her.",
+    "translation": "eu digo a ela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x002be",
+    "offset": 702,
+    "type": "dialogue",
+    "original": "Taka:\"...You haven't seen it bloom.\"",
+    "translation": "Taka:\"...Você ainda não viu florescer.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0031e",
+    "offset": 798,
+    "type": "dialogue",
+    "original": "Kana:\"If I keep it in here, it will wither.\"",
+    "translation": "Kana:\"Se eu deixar aqui dentro, ele vai murchar.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1318"
+  },
+  {
+    "id": "0x00397",
+    "offset": 919,
+    "type": "dialogue",
+    "original": "Taka:\"No way.\"",
+    "translation": "Taka:\"De jeito nenhum.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x003e6",
+    "offset": 998,
+    "type": "dialogue",
+    "original": "I tell her no, but still, her words are pretty forceful.",
+    "translation": "Eu digo que não, mas mesmo assim as palavras dela são bem firmes.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00489",
+    "offset": 1161,
+    "type": "dialogue",
+    "original": "I brought that potted plant because Kana wanted something alive near her.",
+    "translation": "Trouxe aquele vaso porque a Kana queria algo vivo perto dela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0054f",
+    "offset": 1359,
+    "type": "dialogue",
+    "original": "Then I realize something.",
+    "translation": "Então eu percebo uma coisa.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00599",
+    "offset": 1433,
+    "type": "dialogue",
+    "original": "Many of her belongings have been taken away.",
+    "translation": "Muitos dos pertences dela já foram levados embora.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00609",
+    "offset": 1545,
+    "type": "dialogue",
+    "original": "Now, I only see some books and the diary...",
+    "translation": "Agora só vejo alguns livros e o diário...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00692",
+    "offset": 1682,
+    "type": "dialogue",
+    "original": "What else do I see in this room? There's nothing.",
+    "translation": "O que mais vejo neste quarto? Não há nada.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00727",
+    "offset": 1831,
+    "type": "dialogue",
+    "original": "Taka:\"...It's going to be lonely.\"",
+    "translation": "Taka:\"...Vai ficar solitário.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00783",
+    "offset": 1923,
+    "type": "dialogue",
+    "original": "Kana:\"I'm alright.\"",
+    "translation": "Kana:\"Estou bem.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1319"
+  },
+  {
+    "id": "0x007e5",
+    "offset": 2021,
+    "type": "dialogue",
+    "original": "Kana smiles.",
+    "translation": "A Kana sorri.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00830",
+    "offset": 2096,
+    "type": "dialogue",
+    "original": "Kana:\"I only have...one more thing to take care of.\"",
+    "translation": "Kana:\"Eu só tenho... mais uma coisa para resolver.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1320"
+  },
+  {
+    "id": "0x008d4",
+    "offset": 2260,
+    "type": "dialogue",
+    "original": "Then she starts writing in her diary.",
+    "translation": "Então ela começa a escrever no diário.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00951",
+    "offset": 2385,
+    "type": "dialogue",
+    "original": "Taka:\"...I'll leave it here. It'll be OK. I'll take care of it.\"",
+    "translation": "Taka:\"...Vou deixar aqui. Vai ficar tudo bem. Eu cuido dele.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x009ea",
+    "offset": 2538,
+    "type": "dialogue",
+    "original": "Kana:\"...OK...thanks.\"",
+    "translation": "Kana:\"...Está bem... obrigada.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1321"
+  },
+  {
+    "id": "0x00a68",
+    "offset": 2664,
+    "type": "dialogue",
+    "original": "The door opens and the doctor and Miki come into the room.",
+    "translation": "A porta se abre e o médico e a Miki entram no quarto.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00af5",
+    "offset": 2805,
+    "type": "dialogue",
+    "original": "They are here to take a blood sample.",
+    "translation": "Eles vieram coletar uma amostra de sangue.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00b72",
+    "offset": 2930,
+    "type": "dialogue",
+    "original": "Miki:\"OK, Kana. Let's check your potassium.\"",
+    "translation": "Miki:\"Certo, Kana. Vamos checar o seu potássio.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0098"
+  },
+  {
+    "id": "0x00c06",
+    "offset": 3078,
+    "type": "dialogue",
+    "original": "Miki acts cheerful.",
+    "translation": "A Miki age de forma animada.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00c44",
+    "offset": 3140,
+    "type": "dialogue",
+    "original": "I already told Miki that Kana knows almost everything about her sickness.",
+    "translation": "Já contei para a Miki que a Kana sabe quase tudo sobre a doença dela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00cef",
+    "offset": 3311,
+    "type": "dialogue",
+    "original": "There's nothing more to hide.",
+    "translation": "Não há mais nada a esconder.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00d5c",
+    "offset": 3420,
+    "type": "dialogue",
+    "original": "This is why we treat Kana normally. I want to sincerely face her like my uncle does with Cana.",
+    "translation": "É por isso que tratamos a Kana normalmente. Quero encará-la com sinceridade, como o meu tio faz com a Cana.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00e4c",
+    "offset": 3660,
+    "type": "dialogue",
+    "original": "I can cry whenever I want to cry.",
+    "translation": "Posso chorar sempre que eu quiser chorar.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00ec1",
+    "offset": 3777,
+    "type": "dialogue",
+    "original": "It's not that bad to know there's someone who can cry for you.",
+    "translation": "Não é tão ruim saber que existe alguém que pode chorar por você.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00f56",
+    "offset": 3926,
+    "type": "dialogue",
+    "original": "This is a thought that's been occurring to me a lot lately.",
+    "translation": "Esse é um pensamento que tem me ocorrido bastante ultimamente.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01000",
+    "offset": 4096,
+    "type": "dialogue",
+    "original": "Kana speaks as her blood is drawn.",
+    "translation": "A Kana fala enquanto tiram o sangue dela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01077",
+    "offset": 4215,
+    "type": "dialogue",
+    "original": "Kana:\"I want to see it snow.\"",
+    "translation": "Kana:\"Quero ver nevar.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1322"
+  },
+  {
+    "id": "0x010d2",
+    "offset": 4306,
+    "type": "dialogue",
+    "original": "Miki:\"We'll see it this year.\"",
+    "translation": "Miki:\"Vamos ver este ano.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0099"
+  },
+  {
+    "id": "0x0112f",
+    "offset": 4399,
+    "type": "dialogue",
+    "original": "Kana:\"Really?\"",
+    "translation": "Kana:\"Sério?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1323"
+  },
+  {
+    "id": "0x0116c",
+    "offset": 4460,
+    "type": "dialogue",
+    "original": "Miki:\"Yes, soon.\"",
+    "translation": "Miki:\"Sim, logo.\"",
+    "speaker_box": "0b000000",
+    "voice": "Mik0100"
+  },
+  {
+    "id": "0x011af",
+    "offset": 4527,
+    "type": "dialogue",
+    "original": "Kana:\"I want to see it...\"",
+    "translation": "Kana:\"Quero ver...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1324"
+  },
+  {
+    "id": "0x0121f",
+    "offset": 4639,
+    "type": "dialogue",
+    "original": "Kana looks outside.",
+    "translation": "A Kana olha para fora.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01278",
+    "offset": 4728,
+    "type": "dialogue",
+    "original": "Kana:\"I don't want to see those withered trees anymore.\"",
+    "translation": "Kana:\"Não quero mais ver essas árvores secas.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1325"
+  },
+  {
+    "id": "0x0130a",
+    "offset": 4874,
+    "type": "dialogue",
+    "original": "Taka:\"I see.\"",
+    "translation": "Taka:\"Entendi.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0133c",
+    "offset": 4924,
+    "type": "dialogue",
+    "original": "Kana:\"...I'll make it snow when I die.\"",
+    "translation": "Kana:\"...Vou fazer nevar quando eu morrer.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1326"
+  },
+  {
+    "id": "0x013c6",
+    "offset": 5062,
+    "type": "dialogue",
+    "original": "The doctor stops moving.",
+    "translation": "O médico para de se mexer.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01429",
+    "offset": 5161,
+    "type": "dialogue",
+    "original": "He used to reprimand her for talking like this.",
+    "translation": "Ele costumava repreendê-la por falar desse jeito.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0149f",
+    "offset": 5279,
+    "type": "dialogue",
+    "original": "But now, he just listens to Kana.",
+    "translation": "Mas agora ele apenas escuta a Kana.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x014f9",
+    "offset": 5369,
+    "type": "dialogue",
+    "original": "Kana knows her fate.",
+    "translation": "A Kana conhece o próprio destino.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01539",
+    "offset": 5433,
+    "type": "dialogue",
+    "original": "There's no need of correcting her, since she's speaking the truth.",
+    "translation": "Não há motivo para corrigi-la, já que ela está dizendo a verdade.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x015f1",
+    "offset": 5617,
+    "type": "dialogue",
+    "original": "Taka:\"...Can you do that?\"",
+    "translation": "Taka:\"...Você consegue fazer isso?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0163d",
+    "offset": 5693,
+    "type": "dialogue",
+    "original": "Kana:\"Yes, maybe...\"",
+    "translation": "Kana:\"Sim, talvez...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1327"
+  },
+  {
+    "id": "0x01686",
+    "offset": 5766,
+    "type": "dialogue",
+    "original": "Taka:\"All right...\"",
+    "translation": "Taka:\"Tudo bem...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x016df",
+    "offset": 5855,
+    "type": "dialogue",
+    "original": "I walk up to the window.",
+    "translation": "Caminho até a janela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01727",
+    "offset": 5927,
+    "type": "dialogue",
+    "original": "I look up at the sky and see the dark, cold gray clouds.",
+    "translation": "Olho para o céu e vejo as nuvens cinzentas, escuras e frias.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01824",
+    "offset": 6180,
+    "type": "dialogue",
+    "original": "Kana is stricken with a severe fever in mid October.",
+    "translation": "A Kana é atingida por uma febre forte em meados de outubro.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x018bf",
+    "offset": 6335,
+    "type": "dialogue",
+    "original": "I calmly listen to the doctor as he tells me about it on the phone.",
+    "translation": "Escuto com calma enquanto o médico me conta sobre isso pelo telefone.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01979",
+    "offset": 6521,
+    "type": "dialogue",
+    "original": "He's explaining something like 'potassium density,' or 'congestion of blood in her lungs,' but I'm not listening.",
+    "translation": "Ele está explicando algo como 'densidade de potássio' ou 'congestão de sangue nos pulmões', mas não estou prestando atenção.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01a8f",
+    "offset": 6799,
+    "type": "dialogue",
+    "original": "I rush to the hospital.",
+    "translation": "Corro para o hospital.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01b2c",
+    "offset": 6956,
+    "type": "dialogue",
+    "original": "I see Yuta.",
+    "translation": "Vejo o Yuta.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01b5a",
+    "offset": 7002,
+    "type": "dialogue",
+    "original": "It's been a while since our last meeting.",
+    "translation": "Faz tempo desde a última vez que nos encontramos.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01bdf",
+    "offset": 7135,
+    "type": "dialogue",
+    "original": "Yuta:\"...Hi.\"",
+    "translation": "Yuta:\"...Oi.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0126"
+  },
+  {
+    "id": "0x01c1a",
+    "offset": 7194,
+    "type": "dialogue",
+    "original": "Taka:\"Hey.\"",
+    "translation": "Taka:\"Ei.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01c63",
+    "offset": 7267,
+    "type": "dialogue",
+    "original": "Yuta blankly leans on the wall in the smoking section.",
+    "translation": "O Yuta se encosta sem expressão na parede da área de fumantes.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01d02",
+    "offset": 7426,
+    "type": "dialogue",
+    "original": "Yuta:\"...You're late.\"",
+    "translation": "Yuta:\"...Você chegou atrasado.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0127"
+  },
+  {
+    "id": "0x01d4f",
+    "offset": 7503,
+    "type": "dialogue",
+    "original": "Taka:\"You think so?\"",
+    "translation": "Taka:\"Acha mesmo?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01d8f",
+    "offset": 7567,
+    "type": "dialogue",
+    "original": "Yuta:\"...She's your precious sister...isn't she?\"",
+    "translation": "Yuta:\"...Ela é a sua irmã preciosa... não é?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0128"
+  },
+  {
+    "id": "0x01e12",
+    "offset": 7698,
+    "type": "dialogue",
+    "original": "Taka:\"......\"",
+    "translation": "Taka:\"......\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01e5f",
+    "offset": 7775,
+    "type": "dialogue",
+    "original": "Yuta seems irritated.",
+    "translation": "O Yuta parece irritado.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01ea1",
+    "offset": 7841,
+    "type": "dialogue",
+    "original": "He glares at me.",
+    "translation": "Ele me encara com raiva.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01ef4",
+    "offset": 7924,
+    "type": "dialogue",
+    "original": "Taka:\"How's Kana?\"",
+    "translation": "Taka:\"Como está a Kana?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01f30",
+    "offset": 7984,
+    "type": "dialogue",
+    "original": "Yuta:\"...She's sleeping now. The doctor is treating her.\"",
+    "translation": "Yuta:\"...Está dormindo agora. O médico está cuidando dela.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0129"
+  },
+  {
+    "id": "0x01fc4",
+    "offset": 8132,
+    "type": "dialogue",
+    "original": "Taka:\"I see.\"",
+    "translation": "Taka:\"Entendi.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02011",
+    "offset": 8209,
+    "type": "dialogue",
+    "original": "I sit on a bench.",
+    "translation": "Sento em um banco.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02066",
+    "offset": 8294,
+    "type": "dialogue",
+    "original": "Yuta:\"Kana has kidney problems...?\"",
+    "translation": "Yuta:\"A Kana tem problemas nos rins...?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0130"
+  },
+  {
+    "id": "0x020cd",
+    "offset": 8397,
+    "type": "dialogue",
+    "original": "Taka:\"Yeah.\"",
+    "translation": "Taka:\"É.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x020fd",
+    "offset": 8445,
+    "type": "dialogue",
+    "original": "Yuta:\"Kidneys affect the entire body, am I correct?\"",
+    "translation": "Yuta:\"Os rins afetam o corpo inteiro, estou certo?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0131"
+  },
+  {
+    "id": "0x02186",
+    "offset": 8582,
+    "type": "dialogue",
+    "original": "Taka:\"Yes, you are.\"",
+    "translation": "Taka:\"Sim, está.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x021c6",
+    "offset": 8646,
+    "type": "dialogue",
+    "original": "Yuta:\"...Someone told me...a chronic disease is not curable...\"",
+    "translation": "Yuta:\"...Alguém me disse... que uma doença crônica não tem cura...\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0132"
+  },
+  {
+    "id": "0x02266",
+    "offset": 8806,
+    "type": "dialogue",
+    "original": "Taka:\"No, it isn't.\"",
+    "translation": "Taka:\"Não, não tem.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x022e2",
+    "offset": 8930,
+    "type": "dialogue",
+    "original": "Yuta:\"...Which means...!\"",
+    "translation": "Yuta:\"...O que significa...!\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0133"
+  },
+  {
+    "id": "0x02350",
+    "offset": 9040,
+    "type": "dialogue",
+    "original": "Yuta loses his words.",
+    "translation": "O Yuta perde as palavras.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x023ad",
+    "offset": 9133,
+    "type": "dialogue",
+    "original": "Yuta:\"...There's no way to save her.\"",
+    "translation": "Yuta:\"...Não tem como salvá-la.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0134"
+  },
+  {
+    "id": "0x02418",
+    "offset": 9240,
+    "type": "dialogue",
+    "original": "Taka:\"You must have known that.\"",
+    "translation": "Taka:\"Você já devia saber disso.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02470",
+    "offset": 9328,
+    "type": "dialogue",
+    "original": "Yuta:\"That's it!? Don't you even try?\"",
+    "translation": "Yuta:\"É só isso!? Você nem tenta?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0135"
+  },
+  {
+    "id": "0x024dd",
+    "offset": 9437,
+    "type": "dialogue",
+    "original": "Taka:\"......\"",
+    "translation": "Taka:\"......\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0250f",
+    "offset": 9487,
+    "type": "dialogue",
+    "original": "Yuta:\"I wish I could have treated her better...\"",
+    "translation": "Yuta:\"Queria ter tratado ela melhor...\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0136"
+  },
+  {
+    "id": "0x02590",
+    "offset": 9616,
+    "type": "dialogue",
+    "original": "Taka:\"......\"",
+    "translation": "Taka:\"......\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02619",
+    "offset": 9753,
+    "type": "dialogue",
+    "original": "Yuta:\"You're so quiet.\"",
+    "translation": "Yuta:\"Você está tão quieto.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0137"
+  },
+  {
+    "id": "0x02668",
+    "offset": 9832,
+    "type": "dialogue",
+    "original": "Taka:\"Am I...\"",
+    "translation": "Taka:\"Estou...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0269c",
+    "offset": 9884,
+    "type": "dialogue",
+    "original": "Yuta:\"Kana...turned me down.\"",
+    "translation": "Yuta:\"A Kana... me deu um fora.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0138"
+  },
+  {
+    "id": "0x026f7",
+    "offset": 9975,
+    "type": "dialogue",
+    "original": "Taka:\"...She did, huh?\"",
+    "translation": "Taka:\"...Deu, é?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02779",
+    "offset": 10105,
+    "type": "dialogue",
+    "original": "Yuta:\"How come you're so...calm!?\"",
+    "translation": "Yuta:\"Como você consegue ficar tão... calmo!?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0139"
+  },
+  {
+    "id": "0x027e3",
+    "offset": 10211,
+    "type": "dialogue",
+    "original": "Yuta's shout echoes in the hallway.",
+    "translation": "O grito do Yuta ecoa pelo corredor.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02841",
+    "offset": 10305,
+    "type": "dialogue",
+    "original": "It's hard to see him this angry.",
+    "translation": "É difícil vê-lo com tanta raiva assim.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x028b4",
+    "offset": 10420,
+    "type": "dialogue",
+    "original": "Taka:\"...Calm down.\"",
+    "translation": "Taka:\"...Calma.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x028f4",
+    "offset": 10484,
+    "type": "dialogue",
+    "original": "Yuta:\"But...!\"",
+    "translation": "Yuta:\"Mas...!\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0140"
+  },
+  {
+    "id": "0x0294c",
+    "offset": 10572,
+    "type": "dialogue",
+    "original": "Yuta is so angry that he grabs me by the collar.",
+    "translation": "O Yuta está com tanta raiva que me agarra pelo colarinho.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x029df",
+    "offset": 10719,
+    "type": "dialogue",
+    "original": "Yuta:\"You're...Kana's brother, damn it!\"",
+    "translation": "Yuta:\"Você é... o irmão da Kana, droga!\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0141"
+  },
+  {
+    "id": "0x02a54",
+    "offset": 10836,
+    "type": "dialogue",
+    "original": "Taka:\"Yes...even if we're not blood relatives.\"",
+    "translation": "Taka:\"Sim... mesmo que não sejamos parentes de sangue.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02b06",
+    "offset": 11014,
+    "type": "dialogue",
+    "original": "Yuta:\"What...\"",
+    "translation": "Yuta:\"O quê...\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0142"
+  },
+  {
+    "id": "0x02b5e",
+    "offset": 11102,
+    "type": "dialogue",
+    "original": "He releases me.",
+    "translation": "Ele me solta.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02baf",
+    "offset": 11183,
+    "type": "dialogue",
+    "original": "?:\"Is that...true?\"",
+    "translation": "?:\"Isso é... verdade?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0259"
+  },
+  {
+    "id": "0x02c11",
+    "offset": 11281,
+    "type": "dialogue",
+    "original": "I hear a voice behind me.",
+    "translation": "Ouço uma voz atrás de mim.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02c5b",
+    "offset": 11355,
+    "type": "dialogue",
+    "original": "I know who it is.",
+    "translation": "Sei quem é.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02cf0",
+    "offset": 11504,
+    "type": "dialogue",
+    "original": "Taka:\"Yumi...\"",
+    "translation": "Taka:\"Yumi...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02d24",
+    "offset": 11556,
+    "type": "dialogue",
+    "original": "Yumi:\"You said...you're not Kana's real brother...\"",
+    "translation": "Yumi:\"Você disse... que não é o irmão de verdade da Kana...\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0260"
+  },
+  {
+    "id": "0x02dab",
+    "offset": 11691,
+    "type": "dialogue",
+    "original": "Taka:\"Yes, I mean it.\"",
+    "translation": "Taka:\"Sim, estou falando sério.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02def",
+    "offset": 11759,
+    "type": "dialogue",
+    "original": "Yuta:\"No...no way...\"",
+    "translation": "Yuta:\"Não... não pode ser...\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0143"
+  },
+  {
+    "id": "0x02e55",
+    "offset": 11861,
+    "type": "dialogue",
+    "original": "Yuta staggers and leans against the wall.",
+    "translation": "O Yuta cambaleia e se apoia na parede.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02f16",
+    "offset": 12054,
+    "type": "dialogue",
+    "original": "Yumi:\"Then...the girl you were talking about is...\"",
+    "translation": "Yumi:\"Então... a garota de quem você estava falando é...\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0261"
+  },
+  {
+    "id": "0x02f9d",
+    "offset": 12189,
+    "type": "dialogue",
+    "original": "Taka:\"......\"",
+    "translation": "Taka:\"......\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02fcf",
+    "offset": 12239,
+    "type": "dialogue",
+    "original": "Yumi:\"I knew it...I mean, you acted really strange for so long...\"",
+    "translation": "Yumi:\"Eu sabia... Quer dizer, você agiu muito estranho por tanto tempo...\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0262"
+  },
+  {
+    "id": "0x03075",
+    "offset": 12405,
+    "type": "dialogue",
+    "original": "Taka:\"What are you even doing here?\"",
+    "translation": "Taka:\"O que você está fazendo aqui?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x030d5",
+    "offset": 12501,
+    "type": "dialogue",
+    "original": "Yumi:\"...My father told me about Kana and...I thought I could see you...\"",
+    "translation": "Yumi:\"...Meu pai me contou sobre a Kana e... achei que pudesse ver você...\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0263"
+  },
+  {
+    "id": "0x031a4",
+    "offset": 12708,
+    "type": "dialogue",
+    "original": "Yumi is crying.",
+    "translation": "A Yumi está chorando.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x031f5",
+    "offset": 12789,
+    "type": "dialogue",
+    "original": "Yumi:\"I thought I could see you...\"",
+    "translation": "Yumi:\"Achei que pudesse ver você...\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0264"
+  },
+  {
+    "id": "0x0325c",
+    "offset": 12892,
+    "type": "dialogue",
+    "original": "Taka:\"......\"",
+    "translation": "Taka:\"......\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0328e",
+    "offset": 12942,
+    "type": "dialogue",
+    "original": "Yumi:\"It's Kana...isn't it?\"",
+    "translation": "Yumi:\"É a Kana... não é?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0265"
+  },
+  {
+    "id": "0x032e7",
+    "offset": 13031,
+    "type": "dialogue",
+    "original": "Taka:\"......\"",
+    "translation": "Taka:\"......\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03319",
+    "offset": 13081,
+    "type": "dialogue",
+    "original": "Yumi:\"It's Kana...you love her...\"",
+    "translation": "Yumi:\"É a Kana... você ama ela...\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0266"
+  },
+  {
+    "id": "0x033d5",
+    "offset": 13269,
+    "type": "dialogue",
+    "original": "Yuta turns pale.",
+    "translation": "O Yuta fica pálido.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03428",
+    "offset": 13352,
+    "type": "dialogue",
+    "original": "Yuta:\"Then...the guy Kana told me about is...\"",
+    "translation": "Yuta:\"Então... o cara de quem a Kana me falou é...\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0144"
+  },
+  {
+    "id": "0x034a5",
+    "offset": 13477,
+    "type": "dialogue",
+    "original": "Taka:\"......\"",
+    "translation": "Taka:\"......\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x034f2",
+    "offset": 13554,
+    "type": "dialogue",
+    "original": "Sometimes, silence says it all.",
+    "translation": "Às vezes, o silêncio diz tudo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03548",
+    "offset": 13640,
+    "type": "dialogue",
+    "original": "Yuta screams and grabs at me.",
+    "translation": "O Yuta grita e parte para cima de mim.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x035f1",
+    "offset": 13809,
+    "type": "dialogue",
+    "original": "Yuta:\"Uwaaah!\"",
+    "translation": "Yuta:\"Uaaah!\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0145"
+  },
+  {
+    "id": "0x0368b",
+    "offset": 13963,
+    "type": "dialogue",
+    "original": "An ashtray tumbles to the floor.",
+    "translation": "Um cinzeiro cai rolando no chão.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x036f9",
+    "offset": 14073,
+    "type": "dialogue",
+    "original": "Yuta takes a swing at me.",
+    "translation": "O Yuta tenta me acertar um soco.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03774",
+    "offset": 14196,
+    "type": "dialogue",
+    "original": "Yumi:\"Hey...stop, you two! Stop it!\"",
+    "translation": "Yumi:\"Ei... parem, vocês dois! Parem com isso!\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0267"
+  },
+  {
+    "id": "0x037f8",
+    "offset": 14328,
+    "type": "dialogue",
+    "original": "Everybody screams.",
+    "translation": "Todo mundo grita.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03834",
+    "offset": 14388,
+    "type": "dialogue",
+    "original": "I let Yuta punch me as much as he wants.",
+    "translation": "Deixo o Yuta me socar o quanto ele quiser.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0389c",
+    "offset": 14492,
+    "type": "dialogue",
+    "original": "I have no desire to defend myself.",
+    "translation": "Não tenho vontade nenhuma de me defender.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03913",
+    "offset": 14611,
+    "type": "dialogue",
+    "original": "Yuta:\"You! You son of a bitch!\"",
+    "translation": "Yuta:\"Seu! Seu filho da puta!\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0146"
+  },
+  {
+    "id": "0x0398d",
+    "offset": 14733,
+    "type": "dialogue",
+    "original": "Yuta sits astride me and continues punching me.",
+    "translation": "O Yuta monta em cima de mim e continua me socando.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03a03",
+    "offset": 14851,
+    "type": "dialogue",
+    "original": "Yumi's thrown off balance.",
+    "translation": "A Yumi perde o equilíbrio.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03a4f",
+    "offset": 14927,
+    "type": "dialogue",
+    "original": "I feel funny, somehow.",
+    "translation": "De certa forma, me sinto estranho.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03a93",
+    "offset": 14995,
+    "type": "dialogue",
+    "original": "Maybe it's easier for me to get killed like this.",
+    "translation": "Talvez seja mais fácil morrer assim mesmo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03b28",
+    "offset": 15144,
+    "type": "dialogue",
+    "original": "Yuta:\"Die! You disgraced Kana...\"",
+    "translation": "Yuta:\"Morre! Você desonrou a Kana...\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0147"
+  },
+  {
+    "id": "0x03b8b",
+    "offset": 15243,
+    "type": "dialogue",
+    "original": "Taka:\"...!\"",
+    "translation": "Taka:\"...!\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03c0a",
+    "offset": 15370,
+    "type": "dialogue",
+    "original": "Those words make me fly into a rage.",
+    "translation": "Essas palavras me fazem explodir de fúria.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03c6a",
+    "offset": 15466,
+    "type": "dialogue",
+    "original": "I start punching and kicking Yuta.",
+    "translation": "Começo a socar e chutar o Yuta.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03cc6",
+    "offset": 15558,
+    "type": "dialogue",
+    "original": "Yuta quickly quiets down.",
+    "translation": "O Yuta logo se aquieta.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03d2b",
+    "offset": 15659,
+    "type": "dialogue",
+    "original": "Taka:\"Disgrace Kana? I don't ever want to hear that again!\"",
+    "translation": "Taka:\"Desonrar a Kana? Nunca mais quero ouvir isso!\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03deb",
+    "offset": 15851,
+    "type": "dialogue",
+    "original": "I kick Yuta.",
+    "translation": "Chuto o Yuta.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03e1b",
+    "offset": 15899,
+    "type": "dialogue",
+    "original": "He hits the wall.",
+    "translation": "Ele bate na parede.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03e55",
+    "offset": 15957,
+    "type": "dialogue",
+    "original": "I see a doctor and some nurses running towards us.",
+    "translation": "Vejo um médico e algumas enfermeiras correndo na nossa direção.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03eec",
+    "offset": 16108,
+    "type": "dialogue",
+    "original": "Taka:\"Kana's only human... She's no angel! Don't you realize that Kana's never had a chance to experience the real world!?\"",
+    "translation": "Taka:\"A Kana é só humana... Ela não é nenhum anjo! Você não percebe que a Kana nunca teve a chance de viver o mundo real!?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04016",
+    "offset": 16406,
+    "type": "dialogue",
+    "original": "I keep slugging Yuta.",
+    "translation": "Continuo socando o Yuta.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04073",
+    "offset": 16499,
+    "type": "dialogue",
+    "original": "Taka:\"Don't call her disgraced! She needs every happy experience she can get!\"",
+    "translation": "Taka:\"Não diga que ela foi desonrada! Ela precisa de toda experiência feliz que puder ter!\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04143",
+    "offset": 16707,
+    "type": "dialogue",
+    "original": "People try to stop us.",
+    "translation": "As pessoas tentam nos separar.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x041a2",
+    "offset": 16802,
+    "type": "dialogue",
+    "original": "Taka:\"I just wanted to let Kana experience things like a normal person.\"",
+    "translation": "Taka:\"Eu só queria deixar a Kana viver as coisas como uma pessoa normal.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0424b",
+    "offset": 16971,
+    "type": "dialogue",
+    "original": "Yuta:\"...You incestuous bastard...\"",
+    "translation": "Yuta:\"...Seu bastardo incestuoso...\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0148"
+  },
+  {
+    "id": "0x042cd",
+    "offset": 17101,
+    "type": "dialogue",
+    "original": "Yuta spits out the words as he wipes blood off his lips.",
+    "translation": "O Yuta cospe as palavras enquanto limpa o sangue dos lábios.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04355",
+    "offset": 17237,
+    "type": "dialogue",
+    "original": "I'm beside myself with anger.",
+    "translation": "Fico fora de mim de tanta raiva.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x043bd",
+    "offset": 17341,
+    "type": "dialogue",
+    "original": "I scream and attack Yuta again.",
+    "translation": "Grito e avanço contra o Yuta de novo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04488",
+    "offset": 17544,
+    "type": "dialogue",
+    "original": "Ten minutes later, I'm sitting on a bench.",
+    "translation": "Dez minutos depois, estou sentado em um banco.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0450f",
+    "offset": 17679,
+    "type": "dialogue",
+    "original": "Yumi sits at the other end of the bench. It describes our relationship perfectly.",
+    "translation": "A Yumi se senta na outra ponta do banco. Isso descreve perfeitamente a nossa relação.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x045e5",
+    "offset": 17893,
+    "type": "dialogue",
+    "original": "Yumi:\"......\"",
+    "translation": "Yumi:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0268"
+  },
+  {
+    "id": "0x04620",
+    "offset": 17952,
+    "type": "dialogue",
+    "original": "Taka:\"......\"",
+    "translation": "Taka:\"......\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0466d",
+    "offset": 18029,
+    "type": "dialogue",
+    "original": "I put a wet handkerchief on my cheek and look down.",
+    "translation": "Coloco um lenço molhado na bochecha e olho para baixo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x046eb",
+    "offset": 18155,
+    "type": "dialogue",
+    "original": "It's Yumi's handkerchief.",
+    "translation": "É o lenço da Yumi.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04750",
+    "offset": 18256,
+    "type": "dialogue",
+    "original": "We remain silent.",
+    "translation": "Permanecemos em silêncio.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x047a5",
+    "offset": 18341,
+    "type": "dialogue",
+    "original": "Miki is treating Yuta's injuries.",
+    "translation": "A Miki está tratando os ferimentos do Yuta.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0481a",
+    "offset": 18458,
+    "type": "dialogue",
+    "original": "In a sense...Yuta and I are a lot alike.",
+    "translation": "De certa forma... o Yuta e eu somos muito parecidos.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0489d",
+    "offset": 18589,
+    "type": "dialogue",
+    "original": "We both love Kana, but in different ways.",
+    "translation": "Nós dois amamos a Kana, mas de jeitos diferentes.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04922",
+    "offset": 18722,
+    "type": "dialogue",
+    "original": "Yuta might be thinking the same thing right now.",
+    "translation": "O Yuta deve estar pensando a mesma coisa agora.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x049b5",
+    "offset": 18869,
+    "type": "dialogue",
+    "original": "I was...we were fools to start fighting.",
+    "translation": "Eu fui... nós fomos idiotas de começar a brigar.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04a1d",
+    "offset": 18973,
+    "type": "dialogue",
+    "original": "My mouth still hurts where he hit me.",
+    "translation": "Minha boca ainda dói onde ele me acertou.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04a9a",
+    "offset": 19098,
+    "type": "dialogue",
+    "original": "Taka:\"Ouch...!\"",
+    "translation": "Taka:\"Ai...!\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04ad0",
+    "offset": 19152,
+    "type": "dialogue",
+    "original": "Yumi:\"......\"",
+    "translation": "Yumi:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0269"
+  },
+  {
+    "id": "0x04b26",
+    "offset": 19238,
+    "type": "dialogue",
+    "original": "Yumi looks at me.",
+    "translation": "A Yumi olha para mim.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04b7b",
+    "offset": 19323,
+    "type": "dialogue",
+    "original": "Taka:\"I haven't fought with someone like that for a long time.\"",
+    "translation": "Taka:\"Faz tempo que eu não brigava com alguém assim.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04c2d",
+    "offset": 19501,
+    "type": "dialogue",
+    "original": "I murmur.",
+    "translation": "Eu murmuro.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04c57",
+    "offset": 19543,
+    "type": "dialogue",
+    "original": "Yumi's trying to say something.",
+    "translation": "A Yumi está tentando dizer alguma coisa.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04cad",
+    "offset": 19629,
+    "type": "dialogue",
+    "original": "Maybe this is the time to speak up.",
+    "translation": "Talvez seja a hora de falar.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04d26",
+    "offset": 19750,
+    "type": "dialogue",
+    "original": "Taka:\"...I'm sorry, Yumi.\"",
+    "translation": "Taka:\"...Desculpa, Yumi.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04d72",
+    "offset": 19826,
+    "type": "dialogue",
+    "original": "Yumi:\"What?\"",
+    "translation": "Yumi:\"O quê?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0270"
+  },
+  {
+    "id": "0x04dab",
+    "offset": 19883,
+    "type": "dialogue",
+    "original": "Taka:\"The way I left you...sorry.\"",
+    "translation": "Taka:\"O jeito que eu deixei você... desculpa.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04e07",
+    "offset": 19975,
+    "type": "dialogue",
+    "original": "Yumi:\"......\"",
+    "translation": "Yumi:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0271"
+  },
+  {
+    "id": "0x04e42",
+    "offset": 20034,
+    "type": "dialogue",
+    "original": "Taka:\"I thought it was the best way, but I guess it wasn't.\"",
+    "translation": "Taka:\"Achei que era o melhor jeito, mas acho que não foi.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04ed3",
+    "offset": 20179,
+    "type": "dialogue",
+    "original": "Yumi:\"Taka...\"",
+    "translation": "Yumi:\"Taka...\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0272"
+  },
+  {
+    "id": "0x04f10",
+    "offset": 20240,
+    "type": "dialogue",
+    "original": "Taka:\"Incestuous bastard, huh...\"",
+    "translation": "Taka:\"Bastardo incestuoso, é...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04f85",
+    "offset": 20357,
+    "type": "dialogue",
+    "original": "Yumi sits next to me.",
+    "translation": "A Yumi se senta ao meu lado.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04fe2",
+    "offset": 20450,
+    "type": "dialogue",
+    "original": "Yumi:\"Hey, Taka.\"",
+    "translation": "Yumi:\"Ei, Taka.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0273"
+  },
+  {
+    "id": "0x05025",
+    "offset": 20517,
+    "type": "dialogue",
+    "original": "Taka:\"Yeah?\"",
+    "translation": "Taka:\"Sim?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05055",
+    "offset": 20565,
+    "type": "dialogue",
+    "original": "Yumi:\"Do you really love...Kana?\"",
+    "translation": "Yumi:\"Você ama mesmo... a Kana?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0274"
+  },
+  {
+    "id": "0x050b8",
+    "offset": 20664,
+    "type": "dialogue",
+    "original": "Taka:\"Yes, I do.\"",
+    "translation": "Taka:\"Sim, eu amo.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x050f2",
+    "offset": 20722,
+    "type": "dialogue",
+    "original": "Yumi:\"What do you mean you guys aren't blood relatives?\"",
+    "translation": "Yumi:\"Como assim vocês não são parentes de sangue?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0275"
+  },
+  {
+    "id": "0x05184",
+    "offset": 20868,
+    "type": "dialogue",
+    "original": "Taka:\"That's true, too. But it doesn't matter.\"",
+    "translation": "Taka:\"Isso também é verdade. Mas não importa.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x051fa",
+    "offset": 20986,
+    "type": "dialogue",
+    "original": "Yumi:\"...Don't you like me?\"",
+    "translation": "Yumi:\"...Você não gosta de mim?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0276"
+  },
+  {
+    "id": "0x05253",
+    "offset": 21075,
+    "type": "dialogue",
+    "original": "Taka:\"I like you plenty.\"",
+    "translation": "Taka:\"Gosto bastante de você.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x052b8",
+    "offset": 21176,
+    "type": "dialogue",
+    "original": "Yumi:\"What did you think of me?\"",
+    "translation": "Yumi:\"O que você pensava de mim?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0277"
+  },
+  {
+    "id": "0x05319",
+    "offset": 21273,
+    "type": "dialogue",
+    "original": "Taka:\"What did I think of you?\"",
+    "translation": "Taka:\"O que eu pensava de você?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0536f",
+    "offset": 21359,
+    "type": "dialogue",
+    "original": "Yumi:\"After we started dating... What was I...to you?\"",
+    "translation": "Yumi:\"Depois que começamos a namorar... O que eu era... para você?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0278"
+  },
+  {
+    "id": "0x053fd",
+    "offset": 21501,
+    "type": "dialogue",
+    "original": "Taka:\"Well...I thought you were too good to be my girlfriend.\"",
+    "translation": "Taka:\"Bem... eu achava que você era boa demais para ser minha namorada.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05492",
+    "offset": 21650,
+    "type": "dialogue",
+    "original": "Yumi:\"......\"",
+    "translation": "Yumi:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0279"
+  },
+  {
+    "id": "0x054cd",
+    "offset": 21709,
+    "type": "dialogue",
+    "original": "Taka:\"You still remember those elementary school days?\"",
+    "translation": "Taka:\"Você ainda se lembra daqueles dias do ensino fundamental?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05553",
+    "offset": 21843,
+    "type": "dialogue",
+    "original": "Yumi:\"About that love letter?\"",
+    "translation": "Yumi:\"Daquela carta de amor?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0280"
+  },
+  {
+    "id": "0x055cb",
+    "offset": 21963,
+    "type": "dialogue",
+    "original": "This conversation sounds like a soap opera.",
+    "translation": "Essa conversa parece uma novela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05639",
+    "offset": 22073,
+    "type": "dialogue",
+    "original": "I weakly laugh.",
+    "translation": "Dou uma risada fraca.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0566f",
+    "offset": 22127,
+    "type": "dialogue",
+    "original": "Yumi seems to be enjoying this conversation.",
+    "translation": "A Yumi parece estar gostando dessa conversa.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x056fa",
+    "offset": 22266,
+    "type": "dialogue",
+    "original": "Yumi:\"Did I miss something?\"",
+    "translation": "Yumi:\"Eu perdi alguma coisa?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0281"
+  },
+  {
+    "id": "0x05753",
+    "offset": 22355,
+    "type": "dialogue",
+    "original": "Taka:\"Nope...ouch...\"",
+    "translation": "Taka:\"Não... ai...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05795",
+    "offset": 22421,
+    "type": "dialogue",
+    "original": "Yumi:\"Hey, watch it...\"",
+    "translation": "Yumi:\"Ei, cuidado...\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0282"
+  },
+  {
+    "id": "0x057ff",
+    "offset": 22527,
+    "type": "dialogue",
+    "original": "Yumi gently puts the handkerchief on the cut.",
+    "translation": "A Yumi encosta o lenço com delicadeza no corte.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0588c",
+    "offset": 22668,
+    "type": "dialogue",
+    "original": "Taka:\"...Thanks.\"",
+    "translation": "Taka:\"...Obrigado.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x058c6",
+    "offset": 22726,
+    "type": "dialogue",
+    "original": "Yumi:\"Don't mention it.\"",
+    "translation": "Yumi:\"Não há de quê.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0283"
+  },
+  {
+    "id": "0x05917",
+    "offset": 22807,
+    "type": "dialogue",
+    "original": "Taka:\"You forced me to go in the motel with you.\"",
+    "translation": "Taka:\"Você me obrigou a ir ao motel com você.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05991",
+    "offset": 22929,
+    "type": "dialogue",
+    "original": "Yumi:\"What are you talking about!?\"",
+    "translation": "Yumi:\"Do que você está falando!?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0284"
+  },
+  {
+    "id": "0x059f8",
+    "offset": 23032,
+    "type": "dialogue",
+    "original": "Taka:\"I thought you were pushy.\"",
+    "translation": "Taka:\"Achei você bem insistente.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05a50",
+    "offset": 23120,
+    "type": "dialogue",
+    "original": "Yumi:\"But I had no other choice...!\"",
+    "translation": "Yumi:\"Mas eu não tinha outra escolha...!\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0285"
+  },
+  {
+    "id": "0x05ab9",
+    "offset": 23225,
+    "type": "dialogue",
+    "original": "Taka:\"...It was fun, though. I could never have done that with someone I really hated.\"",
+    "translation": "Taka:\"...Mas foi bom. Eu nunca teria conseguido fazer aquilo com alguém que eu realmente odiasse.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05b9b",
+    "offset": 23451,
+    "type": "dialogue",
+    "original": "Yumi pauses.",
+    "translation": "A Yumi faz uma pausa.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05be6",
+    "offset": 23526,
+    "type": "dialogue",
+    "original": "Yumi:\"...Huh... Really?\"",
+    "translation": "Yumi:\"...Hã... Sério?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0286"
+  },
+  {
+    "id": "0x05c37",
+    "offset": 23607,
+    "type": "dialogue",
+    "original": "Taka:\"Yes, it was.\"",
+    "translation": "Taka:\"Sim, foi.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05c75",
+    "offset": 23669,
+    "type": "dialogue",
+    "original": "Yumi:\"Then...\"",
+    "translation": "Yumi:\"Então...\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0287"
+  },
+  {
+    "id": "0x05ccd",
+    "offset": 23757,
+    "type": "dialogue",
+    "original": "Yumi tells me this without hesitating.",
+    "translation": "A Yumi me diz isso sem hesitar:",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05d4c",
+    "offset": 23884,
+    "type": "dialogue",
+    "original": "Yumi:\"Why don't we try again?\"",
+    "translation": "Yumi:\"Por que a gente não tenta de novo?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0288"
+  },
+  {
+    "id": "0x05da9",
+    "offset": 23977,
+    "type": "dialogue",
+    "original": "Taka:\"......\"",
+    "translation": "Taka:\"......\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05ddb",
+    "offset": 24027,
+    "type": "dialogue",
+    "original": "Yumi:\"...We can do it. Why not?\"",
+    "translation": "Yumi:\"...Nós conseguimos. Por que não?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0289"
+  },
+  {
+    "id": "0x05e3c",
+    "offset": 24124,
+    "type": "dialogue",
+    "original": "Taka:\"......\"",
+    "translation": "Taka:\"......\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05e6e",
+    "offset": 24174,
+    "type": "dialogue",
+    "original": "Yumi:\"Kana's your sister...it's not good for you to be...\"",
+    "translation": "Yumi:\"A Kana é sua irmã... não faz bem para você ficar...\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0290"
+  },
+  {
+    "id": "0x05f04",
+    "offset": 24324,
+    "type": "dialogue",
+    "original": "Taka:\"......\"",
+    "translation": "Taka:\"......\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x05f36",
+    "offset": 24374,
+    "type": "dialogue",
+    "original": "Yumi:\"...Taka?\"",
+    "translation": "Yumi:\"...Taka?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0291"
+  },
+  {
+    "id": "0x05f90",
+    "offset": 24464,
+    "type": "dialogue",
+    "original": "Yumi's clinging to a faint hope.",
+    "translation": "A Yumi está se agarrando a uma fraca esperança.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0600d",
+    "offset": 24589,
+    "type": "dialogue",
+    "original": "Taka:\"No, I can't do it.\"",
+    "translation": "Taka:\"Não, eu não posso fazer isso.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x06057",
+    "offset": 24663,
+    "type": "dialogue",
+    "original": "Yumi:\"......\"",
+    "translation": "Yumi:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0292"
+  },
+  {
+    "id": "0x06092",
+    "offset": 24722,
+    "type": "dialogue",
+    "original": "Taka:\"Sorry, but...I can't love two girls at the same time.\"",
+    "translation": "Taka:\"Desculpa, mas... não consigo amar duas garotas ao mesmo tempo.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x06123",
+    "offset": 24867,
+    "type": "dialogue",
+    "original": "Yumi:\"But...\"",
+    "translation": "Yumi:\"Mas...\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0293"
+  },
+  {
+    "id": "0x0615e",
+    "offset": 24926,
+    "type": "dialogue",
+    "original": "Taka:\"Kana is everything to me. I realize that now.\"",
+    "translation": "Taka:\"A Kana é tudo para mim. Agora eu percebo isso.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x061de",
+    "offset": 25054,
+    "type": "dialogue",
+    "original": "Yumi:\"I see...\"",
+    "translation": "Yumi:\"Entendi...\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0294"
+  },
+  {
+    "id": "0x06238",
+    "offset": 25144,
+    "type": "dialogue",
+    "original": "Yumi sighs.",
+    "translation": "A Yumi suspira.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x06266",
+    "offset": 25190,
+    "type": "dialogue",
+    "original": "She sniffs.",
+    "translation": "Ela funga.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x062af",
+    "offset": 25263,
+    "type": "dialogue",
+    "original": "Yumi:\"...We really broke up...\"",
+    "translation": "Yumi:\"...A gente terminou mesmo...\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0295"
+  },
+  {
+    "id": "0x0630e",
+    "offset": 25358,
+    "type": "dialogue",
+    "original": "Taka:\"Sorry.\"",
+    "translation": "Taka:\"Desculpa.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0635b",
+    "offset": 25435,
+    "type": "dialogue",
+    "original": "I keep apologizing to Yumi today.",
+    "translation": "Não paro de pedir desculpas para a Yumi hoje.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x063b5",
+    "offset": 25525,
+    "type": "dialogue",
+    "original": "It's very easy to apologize.",
+    "translation": "É muito fácil pedir desculpas.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x06472",
+    "offset": 25714,
+    "type": "dialogue",
+    "original": "Time passes.",
+    "translation": "O tempo passa.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x064bd",
+    "offset": 25789,
+    "type": "dialogue",
+    "original": "Yumi's gone.",
+    "translation": "A Yumi foi embora.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0650c",
+    "offset": 25868,
+    "type": "dialogue",
+    "original": "That's it with Yumi, then.",
+    "translation": "Então acabou mesmo com a Yumi.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x06577",
+    "offset": 25975,
+    "type": "dialogue",
+    "original": "Taka:\"You left me a message on my answering machine.\"",
+    "translation": "Taka:\"Você deixou um recado na minha secretária eletrônica.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x065f9",
+    "offset": 26105,
+    "type": "dialogue",
+    "original": "Yumi:\"Yeah.\"",
+    "translation": "Yumi:\"É.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0296"
+  },
+  {
+    "id": "0x06632",
+    "offset": 26162,
+    "type": "dialogue",
+    "original": "Taka:\"When you called me...I was with Kana.\"",
+    "translation": "Taka:\"Quando você me ligou... eu estava com a Kana.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x066a2",
+    "offset": 26274,
+    "type": "dialogue",
+    "original": "Yumi:\"......\"",
+    "translation": "Yumi:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0297"
+  },
+  {
+    "id": "0x066dd",
+    "offset": 26333,
+    "type": "dialogue",
+    "original": "Taka:\"I love Kana...as a woman.\"",
+    "translation": "Taka:\"Eu amo a Kana... como mulher.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x06735",
+    "offset": 26421,
+    "type": "dialogue",
+    "original": "Yumi:\"......\"",
+    "translation": "Yumi:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Yum0298"
+  },
+  {
+    "id": "0x06770",
+    "offset": 26480,
+    "type": "dialogue",
+    "original": "Taka:\"I realized my feelings for Kana back in high school.\"",
+    "translation": "Taka:\"Percebi o que sentia pela Kana lá no ensino médio.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x06846",
+    "offset": 26694,
+    "type": "dialogue",
+    "original": "I tell Yumi.",
+    "translation": "Eu conto à Yumi.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x06876",
+    "offset": 26742,
+    "type": "dialogue",
+    "original": "I tell her everything about Kana.",
+    "translation": "Conto tudo sobre a Kana para ela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x068d0",
+    "offset": 26832,
+    "type": "dialogue",
+    "original": "It goes on and on...",
+    "translation": "E vai seguindo sem parar...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x06910",
+    "offset": 26896,
+    "type": "dialogue",
+    "original": "...even though I don't have that many memories with Kana.",
+    "translation": "...mesmo que eu não tenha tantas lembranças assim com a Kana.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x069b5",
+    "offset": 27061,
+    "type": "dialogue",
+    "original": "But my feelings for Kana well up the more I talk.",
+    "translation": "Mas os meus sentimentos pela Kana transbordam quanto mais eu falo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x06a2f",
+    "offset": 27183,
+    "type": "dialogue",
+    "original": "Kana and I have been each others's support for so long.",
+    "translation": "A Kana e eu fomos o apoio um do outro por tanto tempo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x06ad0",
+    "offset": 27344,
+    "type": "dialogue",
+    "original": "I don't know how long I talked.",
+    "translation": "Não sei por quanto tempo fiquei falando.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x06b26",
+    "offset": 27430,
+    "type": "dialogue",
+    "original": "I finish my story and look beside me.",
+    "translation": "Termino a minha história e olho para o lado.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x06bcf",
+    "offset": 27599,
+    "type": "dialogue",
+    "original": "Taka:\"......\"",
+    "translation": "Taka:\"......\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x06c1c",
+    "offset": 27676,
+    "type": "dialogue",
+    "original": "I touch the bench.",
+    "translation": "Toco no banco.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x06c73",
+    "offset": 27763,
+    "type": "dialogue",
+    "original": "...It's cold.",
+    "translation": "...Está frio.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x06ca5",
+    "offset": 27813,
+    "type": "dialogue",
+    "original": "Yumi must have left a long time ago.",
+    "translation": "A Yumi deve ter ido embora há muito tempo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x06d20",
+    "offset": 27936,
+    "type": "dialogue",
+    "original": "Taka:\"A situation like this would destroy even the strongest love.\"",
+    "translation": "Taka:\"Uma situação dessas destruiria até o amor mais forte.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x06dda",
+    "offset": 28122,
+    "type": "dialogue",
+    "original": "I cynically laugh at myself.",
+    "translation": "Dou uma risada cínica de mim mesmo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x06e49",
+    "offset": 28233,
+    "type": "dialogue",
+    "original": "This is the first time I've ever broken up with a girl.",
+    "translation": "Essa é a primeira vez que termino com uma garota.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0ea67",
+    "offset": 60007,
+    "type": "dialogue",
+    "original": "GDL ERROR. ABORT THIS PROCESS.",
+    "translation": "ERRO DE GDL. ABORTANDO ESTE PROCESSO."
+  }
+]

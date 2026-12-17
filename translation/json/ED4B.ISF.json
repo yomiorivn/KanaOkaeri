@@ -1,0 +1,185 @@
+[
+  {
+    "id": "0x00063",
+    "offset": 99,
+    "type": "dialogue",
+    "original": "Three days later.",
+    "translation": "Três dias depois.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x000e8",
+    "offset": 232,
+    "type": "dialogue",
+    "original": "I pick up the last of Kana's belongings and the potted plant and leave the room.",
+    "translation": "Pego o resto dos pertences da Kana e o vaso com a planta, e saio do quarto.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x001bc",
+    "offset": 444,
+    "type": "dialogue",
+    "original": "I'll probably never come back here.",
+    "translation": "Provavelmente nunca mais voltarei aqui.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0021a",
+    "offset": 538,
+    "type": "dialogue",
+    "original": "That thought makes feel like I'm sinking again.",
+    "translation": "Esse pensamento me faz sentir que estou afundando de novo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x002ab",
+    "offset": 683,
+    "type": "dialogue",
+    "original": "Taka:\"Oops, almost forgot something...\"",
+    "translation": "Taka:\"Opa, quase me esqueci de uma coisa...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0032c",
+    "offset": 812,
+    "type": "dialogue",
+    "original": "I look around the room.",
+    "translation": "Olho ao redor do quarto.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0038d",
+    "offset": 909,
+    "type": "dialogue",
+    "original": "The white empty room looks much larger than it did before.",
+    "translation": "O quarto branco e vazio parece muito maior do que antes.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00434",
+    "offset": 1076,
+    "type": "dialogue",
+    "original": "Kana has always been here.",
+    "translation": "A Kana sempre esteve aqui.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00480",
+    "offset": 1152,
+    "type": "dialogue",
+    "original": "Kana's death made an invisible hole in this room.",
+    "translation": "A morte da Kana abriu um buraco invisível nesse quarto.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00515",
+    "offset": 1301,
+    "type": "dialogue",
+    "original": "And in my heart as well.",
+    "translation": "E no meu coração também.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0055d",
+    "offset": 1373,
+    "type": "dialogue",
+    "original": "No wonder.",
+    "translation": "Não é de admirar.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00589",
+    "offset": 1417,
+    "type": "dialogue",
+    "original": "I lost part of myself.",
+    "translation": "Perdi parte de mim mesmo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x005e8",
+    "offset": 1512,
+    "type": "dialogue",
+    "original": "However, I don't feel any remorse or despair.",
+    "translation": "Porém, não sinto remorso nem desespero.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00675",
+    "offset": 1653,
+    "type": "dialogue",
+    "original": "Kana fought against her fate until the very last moment.",
+    "translation": "A Kana lutou contra o seu destino até o último instante.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x006fd",
+    "offset": 1789,
+    "type": "dialogue",
+    "original": "Now, I have to try harder to live my life.",
+    "translation": "Agora, eu tenho que me esforçar mais para viver a minha vida.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00784",
+    "offset": 1924,
+    "type": "dialogue",
+    "original": "Maybe it will take a week or so to organize my thoughts.",
+    "translation": "Talvez leve cerca de uma semana para organizar os meus pensamentos.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0080c",
+    "offset": 2060,
+    "type": "dialogue",
+    "original": "Or years...but it's OK, though. At least for now.",
+    "translation": "Ou anos... mas está tudo bem. Pelo menos por enquanto.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x008a1",
+    "offset": 2209,
+    "type": "dialogue",
+    "original": "Ok Taka, grab the potted plant and go home.",
+    "translation": "Vamos lá, Taka, pegue o vaso com a planta e vá para casa.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00956",
+    "offset": 2390,
+    "type": "dialogue",
+    "original": "Finally,",
+    "translation": "Por fim,",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0097e",
+    "offset": 2430,
+    "type": "dialogue",
+    "original": "I leave the all-too-familiar hospital.",
+    "translation": "deixo o hospital que conheço tão bem.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00a58",
+    "offset": 2648,
+    "type": "dialogue",
+    "original": "The bud of the Parnassus plant bloomed as the snow melted away.",
+    "translation": "O botão da flor-de-parnaso desabrochou enquanto a neve derretia.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00b20",
+    "offset": 2848,
+    "type": "dialogue",
+    "original": "                               - The End -",
+    "translation": "                               - Fim -",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x08723",
+    "offset": 34595,
+    "type": "dialogue",
+    "original": "GDL ERROR. ABORT THIS PROCESS.",
+    "translation": "ERRO DE GDL. ABORTAR ESTE PROCESSO."
+  }
+]

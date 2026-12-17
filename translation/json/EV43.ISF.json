@@ -1,0 +1,634 @@
+[
+  {
+    "id": "0x00047",
+    "offset": 71,
+    "type": "title",
+    "original": "College�EKana's Gaze",
+    "translation": "Faculdade - O Olhar de Kana"
+  },
+  {
+    "id": "0x0007e",
+    "offset": 126,
+    "type": "dialogue",
+    "original": "Well, as expected, Kana continues her cycle of going in and out of the hospital.",
+    "translation": "Bom, como esperado, a Kana continua no ciclo de entrar e sair do hospital.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00152",
+    "offset": 338,
+    "type": "dialogue",
+    "original": "No matter how well Kana gets, the fact is she is sick.",
+    "translation": "Não importa o quanto a Kana melhore, o fato é que ela está doente.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x001d6",
+    "offset": 470,
+    "type": "dialogue",
+    "original": "My mom and dad start to visit Kana more frequently.",
+    "translation": "Minha mãe e meu pai começam a visitar a Kana com mais frequência.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0026f",
+    "offset": 623,
+    "type": "dialogue",
+    "original": "Normally, we're not supposed to change patterns around Kana, but since she doesn't have much time left, my parents visit her more frequently.",
+    "translation": "Normalmente, não devíamos mudar a rotina perto da Kana, mas como ela não tem mais muito tempo, meus pais a visitam mais vezes.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x003a2",
+    "offset": 930,
+    "type": "dialogue",
+    "original": "Today, as I go to visit Kana, I see Yuta standing in front of her room.",
+    "translation": "Hoje, quando vou visitar a Kana, vejo o Yuta parado na frente do quarto dela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00449",
+    "offset": 1097,
+    "type": "dialogue",
+    "original": "Yuta looks different today. Yuta doesn't look as strong today.",
+    "translation": "O Yuta parece diferente hoje. O Yuta não parece tão forte hoje.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00535",
+    "offset": 1333,
+    "type": "dialogue",
+    "original": "Taka:\"Yuta!\"",
+    "translation": "Taka:\"Yuta!\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00565",
+    "offset": 1381,
+    "type": "dialogue",
+    "original": "Yuta:\"Oh, Taka...\"",
+    "translation": "Yuta:\"Ah, Taka...\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0166"
+  },
+  {
+    "id": "0x005aa",
+    "offset": 1450,
+    "type": "dialogue",
+    "original": "Taka:\"What's wrong?\"",
+    "translation": "Taka:\"O que houve?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x005ea",
+    "offset": 1514,
+    "type": "dialogue",
+    "original": "Yuta:\"Oh, well...\"",
+    "translation": "Yuta:\"Ah, bem...\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0167"
+  },
+  {
+    "id": "0x0062f",
+    "offset": 1583,
+    "type": "dialogue",
+    "original": "Taka:\"You came to see Kana right?\"",
+    "translation": "Taka:\"Veio ver a Kana, né?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0068b",
+    "offset": 1675,
+    "type": "dialogue",
+    "original": "Yuta:\"Yeah...\"",
+    "translation": "Yuta:\"É...\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0168"
+  },
+  {
+    "id": "0x0070f",
+    "offset": 1807,
+    "type": "dialogue",
+    "original": "He sounds uneasy.",
+    "translation": "Ele parece inquieto.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00749",
+    "offset": 1865,
+    "type": "dialogue",
+    "original": "I feel uneasy now.",
+    "translation": "Agora me sinto inquieto.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00785",
+    "offset": 1925,
+    "type": "dialogue",
+    "original": "Kana's friend...",
+    "translation": "O amigo da Kana...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x007d8",
+    "offset": 2008,
+    "type": "dialogue",
+    "original": "Yuta:\"You're hurting me.\"",
+    "translation": "Yuta:\"Você está me machucando.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0169"
+  },
+  {
+    "id": "0x00830",
+    "offset": 2096,
+    "type": "dialogue",
+    "original": "I was gripping Yuta's shoulder without realizing it.",
+    "translation": "Eu estava apertando o ombro do Yuta sem perceber.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x008b5",
+    "offset": 2229,
+    "type": "dialogue",
+    "original": "Yuta:\"You're stronger than you look.\"",
+    "translation": "Yuta:\"Você é mais forte do que parece.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0170"
+  },
+  {
+    "id": "0x0093b",
+    "offset": 2363,
+    "type": "dialogue",
+    "original": "Yuta speaks as I continue holding his shoulder.",
+    "translation": "O Yuta fala enquanto continuo segurando o ombro dele.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x009b1",
+    "offset": 2481,
+    "type": "dialogue",
+    "original": "Names pop up in my head.",
+    "translation": "Nomes surgem na minha cabeça.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x009f9",
+    "offset": 2553,
+    "type": "dialogue",
+    "original": "Kana.",
+    "translation": "Kana.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00a1b",
+    "offset": 2587,
+    "type": "dialogue",
+    "original": "Yumi.",
+    "translation": "Yumi.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00a3d",
+    "offset": 2621,
+    "type": "dialogue",
+    "original": "Yuta.",
+    "translation": "Yuta.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00a5f",
+    "offset": 2655,
+    "type": "dialogue",
+    "original": "Why are these three people running around in my head?",
+    "translation": "Por que essas três pessoas ficam girando na minha cabeça?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00afc",
+    "offset": 2812,
+    "type": "dialogue",
+    "original": "Taka:\"Kana, I'm coming in.\"",
+    "translation": "Taka:\"Kana, estou entrando.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00b91",
+    "offset": 2961,
+    "type": "dialogue",
+    "original": "As we enter, Kana smiles.",
+    "translation": "Quando entramos, a Kana sorri.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00be0",
+    "offset": 3040,
+    "type": "dialogue",
+    "original": "Kana:\"Hey Oniichan.\"",
+    "translation": "Kana:\"Oi, Oniichan.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1453"
+  },
+  {
+    "id": "0x00c29",
+    "offset": 3113,
+    "type": "dialogue",
+    "original": "Taka:\"Hey, I'm back. Today, I have a guest for you.\"",
+    "translation": "Taka:\"Oi, voltei. Hoje trouxe uma visita para você.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00ca9",
+    "offset": 3241,
+    "type": "dialogue",
+    "original": "Yuta:\"Wassup.\"",
+    "translation": "Yuta:\"E aí.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0171"
+  },
+  {
+    "id": "0x00ceb",
+    "offset": 3307,
+    "type": "dialogue",
+    "original": "Yuta pops his head in the room.",
+    "translation": "O Yuta coloca a cabeça para dentro do quarto.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00d5c",
+    "offset": 3420,
+    "type": "dialogue",
+    "original": "Yuta:\"How are you doing, Kana?\"",
+    "translation": "Yuta:\"Como você está, Kana?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0172"
+  },
+  {
+    "id": "0x00de7",
+    "offset": 3559,
+    "type": "dialogue",
+    "original": "Kana:\"Yuta...\"",
+    "translation": "Kana:\"Yuta...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1454"
+  },
+  {
+    "id": "0x00e24",
+    "offset": 3620,
+    "type": "dialogue",
+    "original": "Yuta:\"I came to visit you, is it okay?\"",
+    "translation": "Yuta:\"Vim te visitar, tudo bem?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0173"
+  },
+  {
+    "id": "0x00e98",
+    "offset": 3736,
+    "type": "dialogue",
+    "original": "Yuta is nervous, very unlike him.",
+    "translation": "O Yuta está nervoso, bem diferente do normal dele.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00ef7",
+    "offset": 3831,
+    "type": "dialogue",
+    "original": "Kana:\"Sure, thank you...\"",
+    "translation": "Kana:\"Claro, obrigada...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1455"
+  },
+  {
+    "id": "0x00f7b",
+    "offset": 3963,
+    "type": "dialogue",
+    "original": "Kana seems a bit uncomfortable having him here.",
+    "translation": "A Kana parece um pouco desconfortável com ele aqui.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0100c",
+    "offset": 4108,
+    "type": "dialogue",
+    "original": "Taka:\"Yuta, here's a chair.\"",
+    "translation": "Taka:\"Yuta, aqui tem uma cadeira.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0105c",
+    "offset": 4188,
+    "type": "dialogue",
+    "original": "Yuta:\"Thank you, and here...\"",
+    "translation": "Yuta:\"Obrigado, e aqui...\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0174"
+  },
+  {
+    "id": "0x010bc",
+    "offset": 4284,
+    "type": "dialogue",
+    "original": "Yuta hands us a fruit basket. This probably cost a fortune for a high school student.",
+    "translation": "O Yuta nos entrega uma cesta de frutas. Isso provavelmente custou uma fortuna para um estudante do ensino médio.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01184",
+    "offset": 4484,
+    "type": "dialogue",
+    "original": "Taka:\"Thanks.\"",
+    "translation": "Taka:\"Obrigado.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x011b8",
+    "offset": 4536,
+    "type": "dialogue",
+    "original": "Yuta:\"No problem.\"",
+    "translation": "Yuta:\"Que isso.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0175"
+  },
+  {
+    "id": "0x011fd",
+    "offset": 4605,
+    "type": "dialogue",
+    "original": "Taka:\"Didn't you want to talk to Kana?\"",
+    "translation": "Taka:\"Não queria conversar com a Kana?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01263",
+    "offset": 4707,
+    "type": "dialogue",
+    "original": "Yuta:\"Well...\"",
+    "translation": "Yuta:\"Bem...\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0176"
+  },
+  {
+    "id": "0x012bb",
+    "offset": 4795,
+    "type": "dialogue",
+    "original": "Yuta pulls his chair away, giving him distance between himself and Kana.",
+    "translation": "O Yuta afasta a cadeira, mantendo certa distância entre ele e a Kana.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01369",
+    "offset": 4969,
+    "type": "dialogue",
+    "original": "Yuta:\"How are you feeling?\"",
+    "translation": "Yuta:\"Como está se sentindo?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0177"
+  },
+  {
+    "id": "0x013c0",
+    "offset": 5056,
+    "type": "dialogue",
+    "original": "Kana:\"Well...\"",
+    "translation": "Kana:\"Bem...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1456"
+  },
+  {
+    "id": "0x01402",
+    "offset": 5122,
+    "type": "dialogue",
+    "original": "It's not an answer. It looks like Kana is still a bit afraid of Yuta.",
+    "translation": "Não é bem uma resposta. Parece que a Kana ainda tem um pouco de medo do Yuta.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x014c0",
+    "offset": 5312,
+    "type": "dialogue",
+    "original": "It looks like Yuta has unknowingly created a barrier between the two of them.",
+    "translation": "Parece que o Yuta criou sem querer uma barreira entre os dois.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01573",
+    "offset": 5491,
+    "type": "dialogue",
+    "original": "Yuta looks very serious.",
+    "translation": "O Yuta parece muito sério.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x015c0",
+    "offset": 5568,
+    "type": "dialogue",
+    "original": "Yuta:\"Lately in class...\"",
+    "translation": "Yuta:\"Ultimamente na aula...\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0178"
+  },
+  {
+    "id": "0x0162e",
+    "offset": 5678,
+    "type": "dialogue",
+    "original": "Yuta starts to talk.",
+    "translation": "O Yuta começa a falar.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0166e",
+    "offset": 5742,
+    "type": "dialogue",
+    "original": "About the class.",
+    "translation": "Sobre a turma.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x016a6",
+    "offset": 5798,
+    "type": "dialogue",
+    "original": "About TV.",
+    "translation": "Sobre TV.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x016d0",
+    "offset": 5840,
+    "type": "dialogue",
+    "original": "About entertainment.",
+    "translation": "Sobre entretenimento.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01710",
+    "offset": 5904,
+    "type": "dialogue",
+    "original": "About the weather.",
+    "translation": "Sobre o tempo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0174c",
+    "offset": 5964,
+    "type": "dialogue",
+    "original": "About his collection of T-shirts.",
+    "translation": "Sobre a coleção de camisetas dele.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x017a6",
+    "offset": 6054,
+    "type": "dialogue",
+    "original": "It's amazing how Yuta has so many different things to talk about.",
+    "translation": "É incrível como o Yuta tem tantos assuntos diferentes para conversar.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01841",
+    "offset": 6209,
+    "type": "dialogue",
+    "original": "I feel someone looking at me.",
+    "translation": "Sinto alguém olhando para mim.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x018bf",
+    "offset": 6335,
+    "type": "dialogue",
+    "original": "Kana looks over Yuta's shoulder.",
+    "translation": "A Kana olha por cima do ombro do Yuta.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01932",
+    "offset": 6450,
+    "type": "dialogue",
+    "original": "At first, I thought she was looking at Yuta.",
+    "translation": "No começo, achei que ela estivesse olhando para o Yuta.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x019a2",
+    "offset": 6562,
+    "type": "dialogue",
+    "original": "But, that wasn't the case.",
+    "translation": "Mas não era isso.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x019ee",
+    "offset": 6638,
+    "type": "dialogue",
+    "original": "Kana was looking at me.",
+    "translation": "A Kana estava olhando para mim.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01a39",
+    "offset": 6713,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1457"
+  },
+  {
+    "id": "0x01a8f",
+    "offset": 6799,
+    "type": "dialogue",
+    "original": "Yuta is smart.",
+    "translation": "O Yuta é esperto.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01ac3",
+    "offset": 6851,
+    "type": "dialogue",
+    "original": "He probably realizes Kana is not looking at him.",
+    "translation": "Ele provavelmente percebe que a Kana não está olhando para ele.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01b3b",
+    "offset": 6971,
+    "type": "dialogue",
+    "original": "But there's one thing he doesn't know.",
+    "translation": "Mas há uma coisa que ele não sabe.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01b9f",
+    "offset": 7071,
+    "type": "dialogue",
+    "original": "That Kana only has 6 months to live.",
+    "translation": "Que a Kana só tem seis meses de vida.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01bff",
+    "offset": 7167,
+    "type": "dialogue",
+    "original": "Then,",
+    "translation": "Então,",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01c21",
+    "offset": 7201,
+    "type": "dialogue",
+    "original": "If Yuta and Kana fall in love, Kana won't die without knowing what love is. This should make Kana happier.",
+    "translation": "Se o Yuta e a Kana se apaixonarem, a Kana não vai morrer sem saber o que é o amor. Isso deve deixar a Kana mais feliz.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01d2d",
+    "offset": 7469,
+    "type": "dialogue",
+    "original": "However, it wouldn't be very fair to Yuta.",
+    "translation": "Porém, não seria muito justo com o Yuta.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01d99",
+    "offset": 7577,
+    "type": "dialogue",
+    "original": "Still, I can't tell Yuta the truth.",
+    "translation": "Ainda assim, não posso contar a verdade para o Yuta.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01df7",
+    "offset": 7671,
+    "type": "dialogue",
+    "original": "Is it better for both of them if their relationship can progress?",
+    "translation": "Será melhor para os dois se o relacionamento deles puder avançar?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01e92",
+    "offset": 7826,
+    "type": "dialogue",
+    "original": "......",
+    "translation": "......",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01eb6",
+    "offset": 7862,
+    "type": "dialogue",
+    "original": "Something inside of me hurts when I think about this.",
+    "translation": "Algo dentro de mim dói quando penso nisso.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01f38",
+    "offset": 7992,
+    "type": "dialogue",
+    "original": "...I don't want to think about this.",
+    "translation": "...Não quero pensar nisso.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x09b30",
+    "offset": 39728,
+    "type": "dialogue",
+    "original": "GDL ERROR. ABORT THIS PROCESS.",
+    "translation": "ERRO DE GDL. ABORTAR ESTE PROCESSO."
+  }
+]

@@ -1,0 +1,1276 @@
+[
+  {
+    "id": "0x00057",
+    "offset": 87,
+    "type": "title",
+    "original": "Early Teens�EYuta's Comeback",
+    "translation": "Adolescência - A Volta de Yuta"
+  },
+  {
+    "id": "0x00096",
+    "offset": 150,
+    "type": "dialogue",
+    "original": "Boy:\"You're Kana's brother, right?\"",
+    "translation": "Garoto:\"Você é o irmão da Kana, não é?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0023"
+  },
+  {
+    "id": "0x00102",
+    "offset": 258,
+    "type": "dialogue",
+    "original": "An unfamiliar face comes to talk to me.",
+    "translation": "Um rosto desconhecido vem falar comigo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0016d",
+    "offset": 365,
+    "type": "dialogue",
+    "original": "Boy:\"You're doing a great job.\"",
+    "translation": "Garoto:\"Você está fazendo um ótimo trabalho.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0024"
+  },
+  {
+    "id": "0x001d1",
+    "offset": 465,
+    "type": "dialogue",
+    "original": "He looks young.",
+    "translation": "Ele parece jovem.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0020c",
+    "offset": 524,
+    "type": "dialogue",
+    "original": "But, he looks older than he probably is. I think he plays some sort of sports.",
+    "translation": "Mas parece mais velho do que provavelmente é. Acho que ele pratica algum esporte.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x002c1",
+    "offset": 705,
+    "type": "dialogue",
+    "original": "It seems like I met him before.",
+    "translation": "Parece que eu já o vi antes.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00332",
+    "offset": 818,
+    "type": "dialogue",
+    "original": "Taka:\"And, you are?\"",
+    "translation": "Taka:\"E você é?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00377",
+    "offset": 887,
+    "type": "dialogue",
+    "original": "The boy replies,",
+    "translation": "O garoto responde,",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x003b4",
+    "offset": 948,
+    "type": "dialogue",
+    "original": "Boy:\"Did you already forget?\"",
+    "translation": "Garoto:\"Já se esqueceu?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0025"
+  },
+  {
+    "id": "0x00414",
+    "offset": 1044,
+    "type": "dialogue",
+    "original": "He grabs something from his pocket.",
+    "translation": "Ele pega alguma coisa do bolso.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0048d",
+    "offset": 1165,
+    "type": "dialogue",
+    "original": "Boy:\"Bang!\"",
+    "translation": "Garoto:\"Bang!\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0026"
+  },
+  {
+    "id": "0x004c9",
+    "offset": 1225,
+    "type": "dialogue",
+    "original": "He takes out a gun...no, it's a toy gun.",
+    "translation": "Ele tira uma arma... não, é uma arma de brinquedo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00536",
+    "offset": 1334,
+    "type": "dialogue",
+    "original": "Taka:\"Oh it's you...sorry I forgot.\"",
+    "translation": "Taka:\"Ah, é você... desculpa, eu esqueci.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00596",
+    "offset": 1430,
+    "type": "dialogue",
+    "original": "Boy:\"Don't worry about it. It's not that big of a deal.\"",
+    "translation": "Garoto:\"Não esquenta com isso. Não é nada demais.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0027"
+  },
+  {
+    "id": "0x00643",
+    "offset": 1603,
+    "type": "dialogue",
+    "original": "Taka:\"What's your name?\"",
+    "translation": "Taka:\"Qual é o seu nome?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0068b",
+    "offset": 1675,
+    "type": "dialogue",
+    "original": "Boy:\"My name is Yuta.\"",
+    "translation": "Garoto:\"Meu nome é Yuta.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0028"
+  },
+  {
+    "id": "0x006d8",
+    "offset": 1752,
+    "type": "dialogue",
+    "original": "Taka:\"I'm Taka, are you Kana's classmate?\"",
+    "translation": "Taka:\"Eu sou Taka, você é colega de classe da Kana?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00744",
+    "offset": 1860,
+    "type": "dialogue",
+    "original": "Yuta:\"Yes, I've been in the same class as Kana since the 7th grade.\"",
+    "translation": "Yuta:\"Sim, estou na mesma turma da Kana desde a sétima série.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0029"
+  },
+  {
+    "id": "0x007ee",
+    "offset": 2030,
+    "type": "dialogue",
+    "original": "Taka:\"I see.\"",
+    "translation": "Taka:\"Entendi.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00820",
+    "offset": 2080,
+    "type": "dialogue",
+    "original": "Yuta:\"You're looking for Kana, right? Want me to go get her?\"",
+    "translation": "Yuta:\"Você está procurando a Kana, né? Quer que eu vá chamá-la?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0030"
+  },
+  {
+    "id": "0x008bc",
+    "offset": 2236,
+    "type": "dialogue",
+    "original": "Taka:\"I wouldn't want to burden you.\"",
+    "translation": "Taka:\"Não quero dar trabalho.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0091e",
+    "offset": 2334,
+    "type": "dialogue",
+    "original": "Yuta:\"Don't worry about it. Wait here.\"",
+    "translation": "Yuta:\"Não se preocupe. Espere aqui.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0031"
+  },
+  {
+    "id": "0x009d4",
+    "offset": 2516,
+    "type": "dialogue",
+    "original": "Yuta runs off.",
+    "translation": "Yuta sai correndo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00a0d",
+    "offset": 2573,
+    "type": "dialogue",
+    "original": "Taka:\"How nice of him.\"",
+    "translation": "Taka:\"Que gentil da parte dele.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00a58",
+    "offset": 2648,
+    "type": "dialogue",
+    "original": "Hmm. He doesn't seem like a bad fellow.",
+    "translation": "Hum. Ele não parece ser um mau sujeito.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00abe",
+    "offset": 2750,
+    "type": "dialogue",
+    "original": "After a while, Kana comes with Yuta. Kana is walking a distance from Yuta.",
+    "translation": "Depois de um tempo, a Kana chega com o Yuta. Ela está andando a certa distância dele.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00b6b",
+    "offset": 2923,
+    "type": "dialogue",
+    "original": "It looks like Kana is afraid of Yuta.",
+    "translation": "Parece que a Kana está com medo do Yuta.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00bcd",
+    "offset": 3021,
+    "type": "dialogue",
+    "original": "Yuta is carrying on a one-way conversation.",
+    "translation": "O Yuta está mantendo uma conversa de mão única.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00c9e",
+    "offset": 3230,
+    "type": "dialogue",
+    "original": "Yuta:\"Sorry to keep you waiting.\"",
+    "translation": "Yuta:\"Desculpa a demora.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0032"
+  },
+  {
+    "id": "0x00d01",
+    "offset": 3329,
+    "type": "dialogue",
+    "original": "Taka:\"No, thank you.\"",
+    "translation": "Taka:\"Não, eu que agradeço.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00d43",
+    "offset": 3395,
+    "type": "dialogue",
+    "original": "Yuta:\"Don't worry about it, but isn't it kind of out of the way? Lately, you've been coming here everyday.\"",
+    "translation": "Yuta:\"Que isso, mas não fica meio fora de mão? Ultimamente você tem vindo aqui todo dia.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0033"
+  },
+  {
+    "id": "0x00e3b",
+    "offset": 3643,
+    "type": "dialogue",
+    "original": "Taka:\"Yeah, but it's only been about 2 weeks: besides, it'll be Summer soon.\"",
+    "translation": "Taka:\"É, mas faz só umas duas semanas; além disso, logo chega o verão.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00eee",
+    "offset": 3822,
+    "type": "dialogue",
+    "original": "Yuta:\"Kana, are you going back to the hospital during the Summer?\"",
+    "translation": "Yuta:\"Kana, você vai voltar para o hospital durante o verão?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0034"
+  },
+  {
+    "id": "0x00f94",
+    "offset": 3988,
+    "type": "dialogue",
+    "original": "Kana:\"I don't know...\"",
+    "translation": "Kana:\"Não sei...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1053"
+  },
+  {
+    "id": "0x00fe1",
+    "offset": 4065,
+    "type": "dialogue",
+    "original": "Yuta:\"I see, you have it hard.\"",
+    "translation": "Yuta:\"Entendi, deve ser difícil para você.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0035"
+  },
+  {
+    "id": "0x01040",
+    "offset": 4160,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1054"
+  },
+  {
+    "id": "0x0107b",
+    "offset": 4219,
+    "type": "dialogue",
+    "original": "Yuta:\"Taka, to be honest, Kana doesn't have any friends.\"",
+    "translation": "Yuta:\"Taka, para falar a verdade, a Kana não tem nenhum amigo.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0036"
+  },
+  {
+    "id": "0x0112a",
+    "offset": 4394,
+    "type": "dialogue",
+    "original": "Well, that's what I thought.",
+    "translation": "Bom, era o que eu imaginava.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0117f",
+    "offset": 4479,
+    "type": "dialogue",
+    "original": "Taka:\"Is this true?\"",
+    "translation": "Taka:\"Isso é verdade?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x011bf",
+    "offset": 4543,
+    "type": "dialogue",
+    "original": "Kana:\"(Nods)\"",
+    "translation": "Kana:\"(Assente)\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1055"
+  },
+  {
+    "id": "0x011ff",
+    "offset": 4607,
+    "type": "dialogue",
+    "original": "She gets bullied around a lot: maybe that's why ordinary students don't come near her.",
+    "translation": "Ela sofre muito bullying: talvez seja por isso que os alunos comuns não chegam perto dela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x012df",
+    "offset": 4831,
+    "type": "dialogue",
+    "original": "Yuta:\"...Besides me.\"",
+    "translation": "Yuta:\"...Tirando eu.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0037"
+  },
+  {
+    "id": "0x0132a",
+    "offset": 4906,
+    "type": "dialogue",
+    "original": "Taka:\"...What?\"",
+    "translation": "Taka:\"...O quê?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01360",
+    "offset": 4960,
+    "type": "dialogue",
+    "original": "Yuta:\"If you don't mind, may I take Kana home?\"",
+    "translation": "Yuta:\"Se você não se importar, posso levar a Kana para casa?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0038"
+  },
+  {
+    "id": "0x013df",
+    "offset": 5087,
+    "type": "dialogue",
+    "original": "Taka:\"Well, Yuta...\"",
+    "translation": "Taka:\"Bem, Yuta...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0141f",
+    "offset": 5151,
+    "type": "dialogue",
+    "original": "Yuta:\"You don't have to be so polite in front of me.\"",
+    "translation": "Yuta:\"Não precisa falar tão formal comigo.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0039"
+  },
+  {
+    "id": "0x014aa",
+    "offset": 5290,
+    "type": "dialogue",
+    "original": "Taka:\"Alright, but you?\"",
+    "translation": "Taka:\"Tudo bem, mas você?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x014f2",
+    "offset": 5362,
+    "type": "dialogue",
+    "original": "Yuta:\"Yeah, you go to high school so it must be hard for you to come here everyday. Besides, we're not strangers and I walk by your guys' house everyday.\"",
+    "translation": "Yuta:\"É, você está no ensino médio, então deve ser difícil vir aqui todo dia. Além disso, não somos estranhos e eu passo na frente da casa de vocês todo dia.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0040"
+  },
+  {
+    "id": "0x0169f",
+    "offset": 5791,
+    "type": "dialogue",
+    "original": "Kana hides behind my back.",
+    "translation": "A Kana se esconde atrás das minhas costas.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x016f0",
+    "offset": 5872,
+    "type": "dialogue",
+    "original": "(grab)",
+    "translation": "(segura)",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01719",
+    "offset": 5913,
+    "type": "dialogue",
+    "original": "Kana grabs onto my uniform and looks at me.",
+    "translation": "A Kana segura no meu uniforme e olha para mim.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01787",
+    "offset": 6023,
+    "type": "dialogue",
+    "original": "I know what she's trying to say.",
+    "translation": "Eu sei o que ela está tentando dizer.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x017fd",
+    "offset": 6141,
+    "type": "choice",
+    "original": "Should I let him do it.",
+    "translation": "Devo deixar ele fazer isso."
+  },
+  {
+    "id": "0x01828",
+    "offset": 6184,
+    "type": "choice",
+    "original": "No.",
+    "translation": "Não."
+  },
+  {
+    "id": "0x018be",
+    "offset": 6334,
+    "type": "dialogue",
+    "original": "Kana:\"Oniichan!\"",
+    "translation": "Kana:\"Oniichan!\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1056"
+  },
+  {
+    "id": "0x01908",
+    "offset": 6408,
+    "type": "dialogue",
+    "original": "She has a tragic look on her face.",
+    "translation": "Ela está com uma expressão desolada no rosto.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0197f",
+    "offset": 6527,
+    "type": "dialogue",
+    "original": "I know how she feels...",
+    "translation": "Eu sei como ela se sente...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x019c5",
+    "offset": 6597,
+    "type": "dialogue",
+    "original": "Kana is most likely scared of the opposite sex her age.",
+    "translation": "A Kana provavelmente tem medo de garotos da idade dela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01a4b",
+    "offset": 6731,
+    "type": "dialogue",
+    "original": "However, I don't think running away will solve anything.",
+    "translation": "Mas não acho que fugir vá resolver alguma coisa.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01ad3",
+    "offset": 6867,
+    "type": "dialogue",
+    "original": "Then, something comes to mind.",
+    "translation": "Então, algo me vem à cabeça.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01b27",
+    "offset": 6951,
+    "type": "dialogue",
+    "original": "Everyone is scared of strangers.",
+    "translation": "Todo mundo tem medo de estranhos.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01b7f",
+    "offset": 7039,
+    "type": "dialogue",
+    "original": "You might get hurt, betrayed, and so on.",
+    "translation": "Você pode se machucar, ser traído e assim por diante.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01be7",
+    "offset": 7143,
+    "type": "dialogue",
+    "original": "But that's how everyone grows up.",
+    "translation": "Mas é assim que todo mundo cresce.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01c5c",
+    "offset": 7260,
+    "type": "dialogue",
+    "original": "Taka:\"Kana, I'm not telling you to go home with him everyday. Besides, Yuta is not a bad person.\"",
+    "translation": "Taka:\"Kana, não estou dizendo para ir para casa com ele todo dia. Além disso, o Yuta não é uma má pessoa.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01d73",
+    "offset": 7539,
+    "type": "dialogue",
+    "original": "Kana:\"But...\"",
+    "translation": "Kana:\"Mas...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1057"
+  },
+  {
+    "id": "0x01dae",
+    "offset": 7598,
+    "type": "dialogue",
+    "original": "Yuta:\"How about once a week?\"",
+    "translation": "Yuta:\"Que tal uma vez por semana?\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0041"
+  },
+  {
+    "id": "0x01e0e",
+    "offset": 7694,
+    "type": "dialogue",
+    "original": "I don't mind.",
+    "translation": "Eu não me importo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01e40",
+    "offset": 7744,
+    "type": "dialogue",
+    "original": "I don't mind at all.",
+    "translation": "Não me importo nem um pouco.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01e80",
+    "offset": 7808,
+    "type": "dialogue",
+    "original": "It's up to Kana...",
+    "translation": "Depende da Kana...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01ed7",
+    "offset": 7895,
+    "type": "dialogue",
+    "original": "Taka:\"Here.\"",
+    "translation": "Taka:\"Anda.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01f0c",
+    "offset": 7948,
+    "type": "dialogue",
+    "original": "I tap her elbow.",
+    "translation": "Dou um toque no cotovelo dela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01f85",
+    "offset": 8069,
+    "type": "dialogue",
+    "original": "Kana:\"...No\"",
+    "translation": "Kana:\"...Não\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1058"
+  },
+  {
+    "id": "0x01fbe",
+    "offset": 8126,
+    "type": "dialogue",
+    "original": "Taka:\"Kana!\"",
+    "translation": "Taka:\"Kana!\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01fee",
+    "offset": 8174,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1059"
+  },
+  {
+    "id": "0x02029",
+    "offset": 8233,
+    "type": "dialogue",
+    "original": "Taka:\"He's being nice to you.\"",
+    "translation": "Taka:\"Ele está sendo legal com você.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x020b9",
+    "offset": 8377,
+    "type": "dialogue",
+    "original": "Yuta:\"Well, I can understand why she doesn't want to.\"",
+    "translation": "Yuta:\"Bem, eu entendo por que ela não quer.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0042"
+  },
+  {
+    "id": "0x0214c",
+    "offset": 8524,
+    "type": "dialogue",
+    "original": "Yuta starts to speak.",
+    "translation": "O Yuta começa a falar.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x021a9",
+    "offset": 8617,
+    "type": "dialogue",
+    "original": "Taka:\"Really?\"",
+    "translation": "Taka:\"Sério?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x021dd",
+    "offset": 8669,
+    "type": "dialogue",
+    "original": "Yuta:\"A couple of years ago, I used to kind of pick on her when I saw her because she didn't come very often, ya know? Anyway, it looks like I've scared her and, well you get the point.\"",
+    "translation": "Yuta:\"Uns dois anos atrás, eu costumava implicar um pouco com ela quando a via, porque ela não vinha muito à escola, sabe? Enfim, parece que acabei assustando ela e, bom, você já entendeu.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0043"
+  },
+  {
+    "id": "0x02373",
+    "offset": 9075,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1060"
+  },
+  {
+    "id": "0x023ae",
+    "offset": 9134,
+    "type": "dialogue",
+    "original": "Yuta:\"It's not that I was bullying her: I was worried about her and...\"",
+    "translation": "Yuta:\"Não era que eu estivesse fazendo bullying com ela: eu estava preocupado com ela e...\" ",
+    "speaker_box": "0b000000",
+    "voice": "Yut0044"
+  },
+  {
+    "id": "0x02459",
+    "offset": 9305,
+    "type": "dialogue",
+    "original": "Well, I guess I got carried away.",
+    "translation": "Bem, acho que acabei me empolgando.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x024b8",
+    "offset": 9400,
+    "type": "dialogue",
+    "original": "Yuta chuckles.",
+    "translation": "O Yuta dá uma risadinha.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02507",
+    "offset": 9479,
+    "type": "dialogue",
+    "original": "Yuta:\"Aww, look at the time, I have to pick up the CD I reserved. You'll have to excuse me.\"",
+    "translation": "Yuta:\"Nossa, olha a hora, tenho que buscar o CD que reservei. Preciso ir andando.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0045"
+  },
+  {
+    "id": "0x025e1",
+    "offset": 9697,
+    "type": "dialogue",
+    "original": "Taka:\"Yeah, thanks Yuta.\"",
+    "translation": "Taka:\"É, valeu, Yuta.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0262b",
+    "offset": 9771,
+    "type": "dialogue",
+    "original": "Yuta:\"Don't worry about it, see you later, Kana!\"",
+    "translation": "Yuta:\"Que isso, até mais, Kana!\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0046"
+  },
+  {
+    "id": "0x026ae",
+    "offset": 9902,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1061"
+  },
+  {
+    "id": "0x02704",
+    "offset": 9988,
+    "type": "dialogue",
+    "original": "Yuta seems a bit disappointed because Kana is hiding behind me, but he smiles back.",
+    "translation": "O Yuta parece um pouco desapontado porque a Kana está escondida atrás de mim, mas ele sorri de volta.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x027c8",
+    "offset": 10184,
+    "type": "dialogue",
+    "original": "Yuta:\"Later.\"",
+    "translation": "Yuta:\"Até mais.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0047"
+  },
+  {
+    "id": "0x02834",
+    "offset": 10292,
+    "type": "dialogue",
+    "original": "Yuta skips away.",
+    "translation": "O Yuta sai saltitando.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02871",
+    "offset": 10353,
+    "type": "dialogue",
+    "original": "Taka:\"He's not that bad of a person.\"",
+    "translation": "Taka:\"Ele não é uma pessoa tão ruim.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x028d8",
+    "offset": 10456,
+    "type": "dialogue",
+    "original": "That's what I think of him, at least.",
+    "translation": "É o que eu acho dele, pelo menos.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02991",
+    "offset": 10641,
+    "type": "dialogue",
+    "original": "Taka:\"Does he still pick on you?\"",
+    "translation": "Taka:\"Ele ainda implica com você?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x029eb",
+    "offset": 10731,
+    "type": "dialogue",
+    "original": "Kana:\"(Shakes head)\"",
+    "translation": "Kana:\"(Balança a cabeça)\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1062"
+  },
+  {
+    "id": "0x02a34",
+    "offset": 10804,
+    "type": "dialogue",
+    "original": "Taka:\"Then he can't be a bad person...\"",
+    "translation": "Taka:\"Então ele não pode ser uma má pessoa...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02b0b",
+    "offset": 11019,
+    "type": "dialogue",
+    "original": "Yuta acts older than he is.",
+    "translation": "O Yuta age de forma mais madura do que a idade dele.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02b59",
+    "offset": 11097,
+    "type": "dialogue",
+    "original": "It looks like he cares about Kana.",
+    "translation": "Parece que ele se importa com a Kana.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02bb5",
+    "offset": 11189,
+    "type": "dialogue",
+    "original": "I place Kana on the back seat of my bike and begin to pedal towards home.",
+    "translation": "Coloco a Kana na garupa da minha bicicleta e começo a pedalar para casa.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02c60",
+    "offset": 11360,
+    "type": "dialogue",
+    "original": "Kana doesn't utter a word.",
+    "translation": "A Kana não diz uma palavra.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02cd4",
+    "offset": 11476,
+    "type": "dialogue",
+    "original": "Taka:\"Thanks for the offer, but...\"",
+    "translation": "Taka:\"Obrigado pela oferta, mas...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02d32",
+    "offset": 11570,
+    "type": "dialogue",
+    "original": "Yuta:\"Don't worry about it.\"",
+    "translation": "Yuta:\"Não esquenta.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0048"
+  },
+  {
+    "id": "0x02d90",
+    "offset": 11664,
+    "type": "dialogue",
+    "original": "Yuta backs away with a slight shrug.",
+    "translation": "O Yuta dá um passo para trás, dando de ombros de leve.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x02df5",
+    "offset": 11765,
+    "type": "dialogue",
+    "original": "Yuta:\"A couple of years ago, I used to kind of pick on her when I saw her because she didn't come very often, ya know? Anyway, it looks like I've scared her and, well you get the point.\"",
+    "translation": "Yuta:\"Uns dois anos atrás, eu costumava implicar um pouco com ela quando a via, porque ela não vinha muito à escola, sabe? Enfim, parece que acabei assustando ela e, bom, você já entendeu.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0049"
+  },
+  {
+    "id": "0x02f8b",
+    "offset": 12171,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1063"
+  },
+  {
+    "id": "0x02fe1",
+    "offset": 12257,
+    "type": "dialogue",
+    "original": "Yuta:\"It's not that I was bullying her. I was worried about her, and...\"",
+    "translation": "Yuta:\"Não era que eu estivesse fazendo bullying com ela. Eu estava preocupado com ela, e...\" ",
+    "speaker_box": "0b000000",
+    "voice": "Yut0050"
+  },
+  {
+    "id": "0x0308e",
+    "offset": 12430,
+    "type": "dialogue",
+    "original": "Well, I guess I got carried away, though.",
+    "translation": "Bem, acho que acabei me empolgando mesmo assim. ",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x030f3",
+    "offset": 12531,
+    "type": "dialogue",
+    "original": "Aww, look at the time, I have to pick up the CD I reserved. You'll have to excuse me.",
+    "translation": "Nossa, olha a hora, tenho que buscar o CD que reservei. Preciso ir andando.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x031b6",
+    "offset": 12726,
+    "type": "dialogue",
+    "original": "Taka:\"Yeah...\"",
+    "translation": "Taka:\"É...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x031ea",
+    "offset": 12778,
+    "type": "dialogue",
+    "original": "Yuta:\"Take care Kana.\"",
+    "translation": "Yuta:\"Se cuida, Kana.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0051"
+  },
+  {
+    "id": "0x03237",
+    "offset": 12855,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1064"
+  },
+  {
+    "id": "0x0328d",
+    "offset": 12941,
+    "type": "dialogue",
+    "original": "Yuta seems a bit disappointed because Kana is hiding behind me, but he smiles back.",
+    "translation": "O Yuta parece um pouco desapontado porque a Kana está escondida atrás de mim, mas ele sorri de volta.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03351",
+    "offset": 13137,
+    "type": "dialogue",
+    "original": "Yuta:\"Later.\"",
+    "translation": "Yuta:\"Até mais.\"",
+    "speaker_box": "0b000000",
+    "voice": "Yut0052"
+  },
+  {
+    "id": "0x033bd",
+    "offset": 13245,
+    "type": "dialogue",
+    "original": "Yuta skips away.",
+    "translation": "O Yuta sai saltitando.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03410",
+    "offset": 13328,
+    "type": "dialogue",
+    "original": "Taka:\"He's probably a good guy, but...\"",
+    "translation": "Taka:\"Ele provavelmente é um cara legal, mas...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0347b",
+    "offset": 13435,
+    "type": "dialogue",
+    "original": "That's what I think of him.",
+    "translation": "É o que eu acho dele.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03520",
+    "offset": 13600,
+    "type": "dialogue",
+    "original": "Taka:\"Is he bullying you or anything?\"",
+    "translation": "Taka:\"Ele está implicando com você ou algo assim?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03584",
+    "offset": 13700,
+    "type": "dialogue",
+    "original": "Kana:\"(Shakes head)\"",
+    "translation": "Kana:\"(Balança a cabeça)\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1065"
+  },
+  {
+    "id": "0x035cd",
+    "offset": 13773,
+    "type": "dialogue",
+    "original": "Taka:\"He's probably a good guy then...\"",
+    "translation": "Taka:\"Então ele provavelmente é um cara legal...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03638",
+    "offset": 13880,
+    "type": "dialogue",
+    "original": "Confusing.",
+    "translation": "Confuso.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x036d5",
+    "offset": 14037,
+    "type": "dialogue",
+    "original": "I put Kana on the back of my bike and begin to pedal towards home.",
+    "translation": "Coloco a Kana na garupa da minha bicicleta e começo a pedalar para casa.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03772",
+    "offset": 14194,
+    "type": "dialogue",
+    "original": "I have to climb a hill on the way home, but this bike is a new model with motor support, so it's not as hard as normal bikes.",
+    "translation": "Tenho que subir uma ladeira no caminho de volta, mas essa bicicleta é um modelo novo com motor elétrico auxiliar, então não é tão pesado quanto em uma bicicleta comum.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x038a0",
+    "offset": 14496,
+    "type": "dialogue",
+    "original": "Taka:\"Summer is almost here... Too bad you can't enjoy school longer, huh?\"",
+    "translation": "Taka:\"O verão está quase aí... Pena que você não pode aproveitar a escola por mais tempo, né?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0394f",
+    "offset": 14671,
+    "type": "dialogue",
+    "original": "Kana:\"Yeah.\"",
+    "translation": "Kana:\"É.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1066"
+  },
+  {
+    "id": "0x03988",
+    "offset": 14728,
+    "type": "dialogue",
+    "original": "Taka:\"Do you have any friends?\"",
+    "translation": "Taka:\"Você tem algum amigo?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x039de",
+    "offset": 14814,
+    "type": "dialogue",
+    "original": "Kana:\"No...\"",
+    "translation": "Kana:\"Não...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1067"
+  },
+  {
+    "id": "0x03a17",
+    "offset": 14871,
+    "type": "dialogue",
+    "original": "Taka:\"I see.\"",
+    "translation": "Taka:\"Entendi.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03a4e",
+    "offset": 14926,
+    "type": "dialogue",
+    "original": "Sigh.",
+    "translation": "Suspiro.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03a70",
+    "offset": 14960,
+    "type": "dialogue",
+    "original": "School is not just for study, it's a place to make friends, even getting into fights. School is a very important place to learn about human relationships. I learned that from my dad.",
+    "translation": "A escola não serve só para estudar, é um lugar para fazer amigos e até entrar em brigas. A escola é um lugar muito importante para aprender sobre relacionamentos humanos. Aprendi isso com o meu pai.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03c10",
+    "offset": 15376,
+    "type": "dialogue",
+    "original": "Taka:\"I think Yuta is a good boy.\"",
+    "translation": "Taka:\"Acho que o Yuta é um bom garoto.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03c6c",
+    "offset": 15468,
+    "type": "dialogue",
+    "original": "Kana:\"...You think so?\"",
+    "translation": "Kana:\"...Você acha?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1068"
+  },
+  {
+    "id": "0x03cbb",
+    "offset": 15547,
+    "type": "dialogue",
+    "original": "Taka:\"He sounds smart, and he's probably popular too?\"",
+    "translation": "Taka:\"Ele parece inteligente, e provavelmente é popular também?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03d3f",
+    "offset": 15679,
+    "type": "dialogue",
+    "original": "Kana:\"He studies hard, and he does have a lot of friends.\"",
+    "translation": "Kana:\"Ele estuda bastante, e tem muitos amigos mesmo.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1069"
+  },
+  {
+    "id": "0x03dd5",
+    "offset": 15829,
+    "type": "dialogue",
+    "original": "Taka:\"I thought so. Guys like him don't hang around with a specific group. He's the type that's liked by a lot of people.\"",
+    "translation": "Taka:\"Bem que eu pensei. Caras como ele não andam só com um grupinho específico. Ele é o tipo de pessoa de quem muita gente gosta.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03ee2",
+    "offset": 16098,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1070"
+  },
+  {
+    "id": "0x03f38",
+    "offset": 16184,
+    "type": "dialogue",
+    "original": "Taka:\"Why don't you accept him as a friend?\"",
+    "translation": "Taka:\"Por que você não aceita ele como amigo?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x03fa8",
+    "offset": 16296,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1071"
+  },
+  {
+    "id": "0x03fe8",
+    "offset": 16360,
+    "type": "dialogue",
+    "original": "She doesn't answer back.",
+    "translation": "Ela não responde.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04030",
+    "offset": 16432,
+    "type": "dialogue",
+    "original": "Our silence continues for a while.",
+    "translation": "Nosso silêncio continua por um tempo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x040a7",
+    "offset": 16551,
+    "type": "dialogue",
+    "original": "Kana:\"Hey.\"",
+    "translation": "Kana:\"Ei.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1072"
+  },
+  {
+    "id": "0x040e3",
+    "offset": 16611,
+    "type": "dialogue",
+    "original": "Kana opens her mouth.",
+    "translation": "A Kana abre a boca.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04140",
+    "offset": 16704,
+    "type": "dialogue",
+    "original": "Taka:\"Yeah?\"",
+    "translation": "Taka:\"Oi?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04170",
+    "offset": 16752,
+    "type": "dialogue",
+    "original": "Kana:\"May I go to your high school?\"",
+    "translation": "Kana:\"Posso estudar no seu colégio?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1073"
+  },
+  {
+    "id": "0x041d9",
+    "offset": 16857,
+    "type": "dialogue",
+    "original": "Taka:\"Sure, but we'll only be able to stay together for one year.\"",
+    "translation": "Taka:\"Claro, mas só vamos poder ficar juntos por um ano.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04276",
+    "offset": 17014,
+    "type": "dialogue",
+    "original": "Kana:\"Yeah, one year is fine.\"",
+    "translation": "Kana:\"Sim, um ano está bom.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1074"
+  },
+  {
+    "id": "0x042d3",
+    "offset": 17107,
+    "type": "dialogue",
+    "original": "Taka:\"Then, you're going to have to study harder.\"",
+    "translation": "Taka:\"Então você vai ter que estudar mais.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0434f",
+    "offset": 17231,
+    "type": "dialogue",
+    "original": "Kana:\"Yeah, I want you to be my tutor.\"",
+    "translation": "Kana:\"Sim, quero que você seja o meu professor particular.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1075"
+  },
+  {
+    "id": "0x043be",
+    "offset": 17342,
+    "type": "dialogue",
+    "original": "Taka:\"Hahaha, I don't think I'm stupid or smart, but...sure, I'll teach you.\"",
+    "translation": "Taka:\"Hahaha, não me acho nem burro nem inteligente, mas... claro, eu te ensino.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04490",
+    "offset": 17552,
+    "type": "dialogue",
+    "original": "Kana hugs me tightly.",
+    "translation": "A Kana me abraça bem forte.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x044d7",
+    "offset": 17623,
+    "type": "dialogue",
+    "original": "Kana:\"Promise?\"",
+    "translation": "Kana:\"Promete?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan1076"
+  },
+  {
+    "id": "0x04516",
+    "offset": 17686,
+    "type": "dialogue",
+    "original": "Taka:\"Yeah, I promise.\"",
+    "translation": "Taka:\"Sim, eu prometo.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x04561",
+    "offset": 17761,
+    "type": "dialogue",
+    "original": "We finally arrive home.",
+    "translation": "Finalmente chegamos em casa.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0c13f",
+    "offset": 49471,
+    "type": "dialogue",
+    "original": "GDL ERROR. ABORT THIS PROCESS.",
+    "translation": "ERRO DE GDL. ABORTANDO ESTE PROCESSO."
+  }
+]

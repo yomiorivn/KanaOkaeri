@@ -1,0 +1,30 @@
+[
+  {
+    "id": "0x0004f",
+    "offset": 79,
+    "type": "title",
+    "original": "The Beginning",
+    "translation": "O Começo"
+  },
+  {
+    "id": "0x00079",
+    "offset": 121,
+    "type": "choice",
+    "original": "I had a little sister.",
+    "translation": "Eu tinha uma irmã mais nova."
+  },
+  {
+    "id": "0x000a3",
+    "offset": 163,
+    "type": "choice",
+    "original": "I have a little sister.",
+    "translation": "Eu tenho uma irmã mais nova."
+  },
+  {
+    "id": "0x07c66",
+    "offset": 31846,
+    "type": "dialogue",
+    "original": "GDL ERROR. ABORT THIS PROCESS.",
+    "translation": "ERRO DE GDL. ABORTANDO ESTE PROCESSO."
+  }
+]

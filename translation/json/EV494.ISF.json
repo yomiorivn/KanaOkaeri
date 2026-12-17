@@ -1,0 +1,334 @@
+[
+  {
+    "id": "0x00047",
+    "offset": 71,
+    "type": "title",
+    "original": "College�EReturning to the Hospital",
+    "translation": "Faculdade - Volta ao Hospital"
+  },
+  {
+    "id": "0x0008c",
+    "offset": 140,
+    "type": "dialogue",
+    "original": "Taka:\"If there were a god who would grant any wish...what would you pray for, Kana?\"",
+    "translation": "Taka:\"Se existisse um deus que realizasse qualquer desejo... pelo que você rezaria, Kana?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00168",
+    "offset": 360,
+    "type": "dialogue",
+    "original": "She looks surprised at my sudden question, but she starts to think.",
+    "translation": "Ela parece surpresa com a minha pergunta repentina, mas começa a pensar.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00222",
+    "offset": 546,
+    "type": "dialogue",
+    "original": "Kana can be awake only for a short period of time now.",
+    "translation": "Agora a Kana só consegue ficar acordada por pouco tempo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x002c1",
+    "offset": 705,
+    "type": "dialogue",
+    "original": "That's because she caught a cold...",
+    "translation": "Isso porque ela pegou um resfriado...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0033a",
+    "offset": 826,
+    "type": "dialogue",
+    "original": "Colds don't affect healthy people too much...",
+    "translation": "Resfriados não afetam muito as pessoas saudáveis...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x003ac",
+    "offset": 940,
+    "type": "dialogue",
+    "original": "However, for Kana, it can be a trigger.",
+    "translation": "No entanto, para a Kana, pode ser um gatilho.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0042d",
+    "offset": 1069,
+    "type": "dialogue",
+    "original": "A trigger for renal insufficiency, complications, and infections...",
+    "translation": "Um gatilho para insuficiência renal, complicações e infecções...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x004e7",
+    "offset": 1255,
+    "type": "dialogue",
+    "original": "Not many people know just how scary these medical terms can be when they are combined together.",
+    "translation": "Pouca gente sabe o quão assustadores esses termos médicos podem ser quando se combinam.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x005be",
+    "offset": 1470,
+    "type": "dialogue",
+    "original": "An escalator is slowly carrying Kana to death.",
+    "translation": "Uma escada rolante está levando a Kana lentamente para a morte.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0064d",
+    "offset": 1613,
+    "type": "dialogue",
+    "original": "What if her cold turns into pneumonia?",
+    "translation": "E se o resfriado dela virar uma pneumonia?",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x006cc",
+    "offset": 1740,
+    "type": "dialogue",
+    "original": "She wouldn't be able to survive...",
+    "translation": "Ela não conseguiria sobreviver...",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00743",
+    "offset": 1859,
+    "type": "dialogue",
+    "original": "Kana:\"God...?\"",
+    "translation": "Kana:\"Deus...?\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2048"
+  },
+  {
+    "id": "0x00780",
+    "offset": 1920,
+    "type": "dialogue",
+    "original": "Taka:\"Yeah...it's just an assumption.\"",
+    "translation": "Taka:\"É... é só uma suposição.\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x007e4",
+    "offset": 2020,
+    "type": "dialogue",
+    "original": "Kana:\"I...\"",
+    "translation": "Kana:\"Eu...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2049"
+  },
+  {
+    "id": "0x00836",
+    "offset": 2102,
+    "type": "dialogue",
+    "original": "Kana thinks for a long time.",
+    "translation": "A Kana pensa por muito tempo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00886",
+    "offset": 2182,
+    "type": "dialogue",
+    "original": "She looks like she's seriously thinking about it.",
+    "translation": "Ela parece estar pensando nisso muito a sério.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00900",
+    "offset": 2304,
+    "type": "dialogue",
+    "original": "Finally, she opens her mouth.",
+    "translation": "Por fim, ela abre a boca.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x0096d",
+    "offset": 2413,
+    "type": "dialogue",
+    "original": "Kana:\"I want to live...\"",
+    "translation": "Kana:\"Eu quero viver...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2050"
+  },
+  {
+    "id": "0x009d9",
+    "offset": 2521,
+    "type": "dialogue",
+    "original": "Tears drop from her eyes.",
+    "translation": "Lágrimas escorrem dos olhos dela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00a3e",
+    "offset": 2622,
+    "type": "dialogue",
+    "original": "Kana:\"I want to live...longer.\"",
+    "translation": "Kana:\"Eu quero viver... mais tempo.\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2051"
+  },
+  {
+    "id": "0x00ab8",
+    "offset": 2744,
+    "type": "dialogue",
+    "original": "Kana cries.",
+    "translation": "A Kana chora.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00b01",
+    "offset": 2817,
+    "type": "dialogue",
+    "original": "Death is painful for everybody.",
+    "translation": "A morte é dolorosa para todo mundo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00b57",
+    "offset": 2903,
+    "type": "dialogue",
+    "original": "It's scary for everybody.",
+    "translation": "É assustadora para todo mundo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00ba1",
+    "offset": 2977,
+    "type": "dialogue",
+    "original": "Death is always unknown for people and that makes people afraid.",
+    "translation": "A morte é sempre um mistério para as pessoas, e isso deixa as pessoas com medo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00c3a",
+    "offset": 3130,
+    "type": "dialogue",
+    "original": "Kana hasn't even lived for twenty years.",
+    "translation": "A Kana não viveu nem vinte anos.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00cbd",
+    "offset": 3261,
+    "type": "dialogue",
+    "original": "Taka:\"Really...\"",
+    "translation": "Taka:\"Realmente...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00d10",
+    "offset": 3344,
+    "type": "dialogue",
+    "original": "I stretch out my hand and touch her cheek as I usually do.",
+    "translation": "Estico a mão e toco o rosto dela, como sempre faço.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00d9d",
+    "offset": 3485,
+    "type": "dialogue",
+    "original": "I wipe her tears with my finger.",
+    "translation": "Enxugo as lágrimas dela com o dedo.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00df5",
+    "offset": 3573,
+    "type": "dialogue",
+    "original": "Kana cries even harder.",
+    "translation": "A Kana chora ainda mais forte.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00e56",
+    "offset": 3670,
+    "type": "dialogue",
+    "original": "Taka:\"Hey...\"",
+    "translation": "Taka:\"Ei...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00e88",
+    "offset": 3720,
+    "type": "dialogue",
+    "original": "Kana:\"Because...\"",
+    "translation": "Kana:\"Porque...\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2052"
+  },
+  {
+    "id": "0x00ef7",
+    "offset": 3831,
+    "type": "dialogue",
+    "original": "Taka:\"Don't cry...\"",
+    "translation": "Taka:\"Não chora...\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00f50",
+    "offset": 3920,
+    "type": "dialogue",
+    "original": "Holding my hand, Kana tries to stop crying.",
+    "translation": "Segurando a minha mão, a Kana tenta parar de chorar.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x00fbe",
+    "offset": 4030,
+    "type": "dialogue",
+    "original": "She even tries to smile, but it doesn't look like a smile at all.",
+    "translation": "Ela até tenta sorrir, mas não parece nem um pouco um sorriso.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01074",
+    "offset": 4212,
+    "type": "dialogue",
+    "original": "Taka:\"I'll go eat something. Are you going to be okay by yourself...?\"",
+    "translation": "Taka:\"Vou comer alguma coisa. Você vai ficar bem sozinha...?\"",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01134",
+    "offset": 4404,
+    "type": "dialogue",
+    "original": "I pat her head.",
+    "translation": "Faço carinho na cabeça dela.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01185",
+    "offset": 4485,
+    "type": "dialogue",
+    "original": "Kana:\"......\"",
+    "translation": "Kana:\"......\"",
+    "speaker_box": "0b000000",
+    "voice": "Kan2053"
+  },
+  {
+    "id": "0x011db",
+    "offset": 4571,
+    "type": "dialogue",
+    "original": "Kana nods her head again and again.",
+    "translation": "A Kana assente com a cabeça várias e várias vezes.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x01262",
+    "offset": 4706,
+    "type": "dialogue",
+    "original": "By this time, I've already made up my mind.",
+    "translation": "A essa altura, eu já tomei a minha decisão.",
+    "speaker_box": "0b000000"
+  },
+  {
+    "id": "0x08e68",
+    "offset": 36456,
+    "type": "dialogue",
+    "original": "GDL ERROR. ABORT THIS PROCESS.",
+    "translation": "ERRO DE GDL. ABORTAR ESTE PROCESSO."
+  }
+]

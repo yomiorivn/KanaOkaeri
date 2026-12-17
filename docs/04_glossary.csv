@@ -1,0 +1,32 @@
+termo_original,categoria,significado_contexto,traducao_recomendada,alternativas_possiveis,observacoes_consistencia
+Taka Todo,Personagem,Protagonista e narrador em 1ª pessoa,Taka Todo,Taka,Manter nome próprio original
+Kana Todo,Personagem,Irmã mais nova de Taka (8 a 18 anos),Kana Todo,Kana,Manter nome próprio original
+Yumi Kashima,Personagem,Amiga de infância e interesse romântico de Taka,Yumi Kashima,Yumi,Manter nome próprio original
+Mikiko (Miki),Personagem,Veterana/colega universitária ("Queen Mikiko"),Mikiko / Miki,"Rainha Mikiko (para ""Queen Mikiko"")",Manter nome próprio; traduzir título "Queen" como "Rainha"
+Yuta,Personagem,Amigo de Kana e Taka desde a pré-adolescência,Yuta,-,Manter nome próprio original
+Sumako Kirihara,Personagem,Paciente do hospice e mãe de Cana,Sumako Kirihara,Sumako,Manter nome próprio original
+Cana Kirihara,Personagem,Filha pequena de Sumako (5-6 anos),Cana Kirihara,Cana,Manter grafia com C ("Cana") para distinguir de "Kana"
+Ikuro,Personagem,Amigo de infância de Taka,Ikuro,-,Manter nome próprio original
+Tomoki,Personagem,Amigo de infância de Taka,Tomoki,-,Manter nome próprio original
+Masa,Personagem,Amigo de infância de Taka,Masa,-,Manter nome próprio original
+Ogasa,Personagem,Médico/coordenador de transplantes (ED5),Ogasa,Dr. Ogasa (se contexto exigir),Manter sobrenome original
+Dr. Kashima,Personagem,Pai de Yumi (médico),Dr. Kashima,-,Usar "Dr." antes do sobrenome
+Teacher,Personagem,Docente escolar (na infância: sala do Taka = Professora; sala da Kana em EV26 = Professor),Professora / Professor,-,Na infância (EV21-EV26): sala do Taka usar "Professora"; sala da Kana (EV26) usar "Professor". Nos demais arcos confirmar gênero pela cena/dublagem
+Dad / Father,Tratamento,Pai de Taka e Kana,Pai / Papai (infância),"Pai, Senhor (formal)",Usar "Papai" na infância quando apropriado; "Pai" na juventude
+Mom / Mother,Tratamento,Mãe de Taka e Kana,Mãe / Mamãe (infância),Mãe,Usar "Mamãe" na infância quando apropriado; "Mãe" na juventude
+Oniichan,Tratamento,Como Kana chama Taka (68+ ocorrências),Maninho / Irmãozão / Oniichan,"Pendente de decisão (ver 09_unresolved_questions.md)",Manter decisão uniforme em todos os 60 scripts
+Futaba High School,Local,Escola de ensino médio frequentada por Taka e desejada por Kana,Colégio Futaba,Escola Secundária Futaba,Manter "Futaba" sem traduzir
+Hospice,Local,Unidade de cuidados paliativos (EV342),Hospice / Casa de Cuidados Paliativos,Clínica de Cuidados Paliativos,Definir termo único antes da tradução
+Dialysis,Termo Médico,Tratamento renal frequente de Kana,Diálise,Hemodiálise,Usar "diálise" salvo quando o texto especificar "hemodiálise"
+Organ transplant,Termo Médico,Transplante de rim/fígado,Transplante de órgãos,Transplante,Manter precisão clínica
+Immune repression medicine,Termo Médico,Medicação pós-transplante (ED3),Imunossupressor / Medicamento imunossupressor,Remédio imunossupressor,Preferir "imunossupressor" na fala do médico
+ABO/HLA blood matching,Termo Médico,Compatibilidade sanguínea e genética (ED5),Compatibilidade sanguínea ABO/HLA,Tipagem ABO/HLA,Manter siglas ABO e HLA intactas
+Apoptosis,Termo Médico/Título,Título de EV47A (morte celular programada),Apoptose,-,Manter termo científico em EV47A
+The Big Four,Grupo/Título,Grupo dos 4 amigos na infância (EV26),Os Quatro Grandes,O Quarteto,Manter capitalização consistente
+The Beginning,Título Capítulo,Título de EV00,O Começo,O Início,Máx. 79 bytes em op 0xf7
+The First Farewell,Título Capítulo,Título de ED1,A Primeira Despedida,-,Máx. 79 bytes em op 0xf7
+Recollection,Título Capítulo,Título de ED2,Recordação,Lembranças,Máx. 79 bytes em op 0xf7
+Out of the Maze,Título Capítulo,Título de ED3,Saindo do Labirinto,Fora do Labirinto,Máx. 79 bytes em op 0xf7
+Snow,Título Capítulo,Título de ED4,Neve,-,Máx. 79 bytes em op 0xf7
+Memories,Título Capítulo,Título de ED5B,Memórias,Lembranças,Máx. 79 bytes em op 0xf7
+Live Now,Título Capítulo,Título de ED6,Viva Agora,Viver o Agora,Máx. 79 bytes em op 0xf7
