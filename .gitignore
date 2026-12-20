@@ -1,8 +1,10 @@
 # Ignorar arquivos pesados/binários do jogo original
 DATA
 GGD
+GGD.bak
 ISF
 ISF.bak
+extracted_images/
 SE
 VOICE
 WMSC
